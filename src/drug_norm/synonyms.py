@@ -1,0 +1,236 @@
+"""Deterministic ingredient synonym resolver."""
+
+import re
+import unicodedata
+
+INGREDIENT_SYNONYMS = {
+    "PARACETAMOL": "ACETAMINOPHEN",
+    "ACETAMINOPHEN": "ACETAMINOPHEN",
+    "APAP": "ACETAMINOPHEN",
+    "TYLENOL": "ACETAMINOPHEN",
+    "ASA": "ACETYLSALICYLIC ACID",
+    "ASPIRIN": "ACETYLSALICYLIC ACID",
+    "ACETYLSALICYLIC ACID": "ACETYLSALICYLIC ACID",
+    "VITAMIN C": "ASCORBIC ACID",
+    "VIT C": "ASCORBIC ACID",
+    "ASCORBATE": "ASCORBIC ACID",
+    "SODIUM ASCORBATE": "ASCORBIC ACID",
+    "ASCORBIC ACID": "ASCORBIC ACID",
+    "VITAMIN A": "RETINOL",
+    "RETINOL": "RETINOL",
+    "RETINYL PALMITATE": "RETINOL",
+    "VITAMIN D": "CHOLECALCIFEROL",
+    "VITAMIN D3": "CHOLECALCIFEROL",
+    "CHOLECALCIFEROL": "CHOLECALCIFEROL",
+    "VITAMIN D2": "ERGOCALCIFEROL",
+    "ERGOCALCIFEROL": "ERGOCALCIFEROL",
+    "VITAMIN E": "TOCOPHEROL",
+    "TOCOPHEROL": "TOCOPHEROL",
+    "TOCOPHERYL ACETATE": "TOCOPHEROL",
+    "VITAMIN K": "PHYTONADIONE",
+    "PHYTONADIONE": "PHYTONADIONE",
+    "VITAMIN B1": "THIAMINE",
+    "THIAMINE": "THIAMINE",
+    "THIAMINE HYDROCHLORIDE": "THIAMINE",
+    "VITAMIN B2": "RIBOFLAVIN",
+    "RIBOFLAVIN": "RIBOFLAVIN",
+    "VITAMIN B3": "NIACIN",
+    "NIACIN": "NIACIN",
+    "NIACINAMIDE": "NIACIN",
+    "NICOTINAMIDE": "NIACIN",
+    "VITAMIN B5": "PANTOTHENIC ACID",
+    "PANTOTHENIC ACID": "PANTOTHENIC ACID",
+    "CALCIUM PANTOTHENATE": "PANTOTHENIC ACID",
+    "VITAMIN B6": "PYRIDOXINE",
+    "PYRIDOXINE": "PYRIDOXINE",
+    "PYRIDOXINE HYDROCHLORIDE": "PYRIDOXINE",
+    "VITAMIN B7": "BIOTIN",
+    "VITAMIN H": "BIOTIN",
+    "BIOTIN": "BIOTIN",
+    "VITAMIN B9": "FOLIC ACID",
+    "FOLIC ACID": "FOLIC ACID",
+    "FOLATE": "FOLIC ACID",
+    "FOLINIC ACID": "FOLINIC ACID",
+    "LEUCOVORIN": "FOLINIC ACID",
+    "VITAMIN B12": "CYANOCOBALAMIN",
+    "CYANOCOBALAMIN": "CYANOCOBALAMIN",
+    "HYDROXOCOBALAMIN": "CYANOCOBALAMIN",
+    "MECOBALAMIN": "CYANOCOBALAMIN",
+    "SALBUTAMOL": "ALBUTEROL",
+    "ALBUTEROL": "ALBUTEROL",
+    "ADRENALINE": "EPINEPHRINE",
+    "EPINEPHRINE": "EPINEPHRINE",
+    "NORADRENALINE": "NOREPINEPHRINE",
+    "NOREPINEPHRINE": "NOREPINEPHRINE",
+    "LIGNOCAINE": "LIDOCAINE",
+    "LIDOCAINE": "LIDOCAINE",
+    "FRUSEMIDE": "FUROSEMIDE",
+    "FUROSEMIDE": "FUROSEMIDE",
+    "GLUCOPHAGE": "METFORMIN",
+    "METFORMIN": "METFORMIN",
+    "ADVIL": "IBUPROFEN",
+    "BRUFEN": "IBUPROFEN",
+    "IBUPROFEN": "IBUPROFEN",
+    "VOLTAREN": "DICLOFENAC",
+    "DICLOFENAC": "DICLOFENAC",
+    "LASIX": "FUROSEMIDE",
+    "ZANTAC": "RANITIDINE",
+    "RANITIDINE": "RANITIDINE",
+    "COUMADIN": "WARFARIN",
+    "WARFARIN": "WARFARIN",
+    "PLAVIX": "CLOPIDOGREL",
+    "CLOPIDOGREL": "CLOPIDOGREL",
+    "LIPITOR": "ATORVASTATIN",
+    "ATORVASTATIN": "ATORVASTATIN",
+    "CRESTOR": "ROSUVASTATIN",
+    "ROSUVASTATIN": "ROSUVASTATIN",
+    "NORVASC": "AMLODIPINE",
+    "AMLODIPINE": "AMLODIPINE",
+    "CONCOR": "BISOPROLOL",
+    "BISOPROLOL": "BISOPROLOL",
+    "TENORMIN": "ATENOLOL",
+    "ATENOLOL": "ATENOLOL",
+    "ZESTRIL": "LISINOPRIL",
+    "LISINOPRIL": "LISINOPRIL",
+    "COZAAR": "LOSARTAN",
+    "LOSARTAN": "LOSARTAN",
+    "EUTHYROX": "LEVOTHYROXINE",
+    "SYNTHROID": "LEVOTHYROXINE",
+    "LEVOTHYROXINE": "LEVOTHYROXINE",
+    "LANTUS": "INSULIN GLARGINE",
+    "INSULIN GLARGINE": "INSULIN GLARGINE",
+    "NOVORAPID": "INSULIN ASPART",
+    "INSULIN ASPART": "INSULIN ASPART",
+    "CO-AMOXICLAV": "AMOXICILLIN/CLAVULANIC ACID",
+    "AUGMENTIN": "AMOXICILLIN/CLAVULANIC ACID",
+    "CO-CODAMOL": "ACETAMINOPHEN/CODEINE",
+    "CO-DYDRAMOL": "ACETAMINOPHEN/DIHYDROCODEINE",
+    "OMEGA 3": "OMEGA-3 FATTY ACIDS",
+    "OMEGA-3": "OMEGA-3 FATTY ACIDS",
+    "OMEGA 3 FATTY ACIDS": "OMEGA-3 FATTY ACIDS",
+    "OMEGA-3 FATTY ACIDS": "OMEGA-3 FATTY ACIDS",
+    "FISH OIL": "OMEGA-3 FATTY ACIDS",
+    "COD LIVER OIL": "OMEGA-3 FATTY ACIDS",
+    "5-HTP": "5-HYDROXYTRYPTOPHAN",
+    "5-HYDROXYTRYPTOPHAN": "5-HYDROXYTRYPTOPHAN",
+    "5-MTHF": "METHYLFOLATE",
+    "METHYLTETRAHYDROFOLATE": "METHYLFOLATE",
+    "METHYLFOLATE": "METHYLFOLATE",
+    "COENZYME Q10": "COENZYME Q10",
+    "COQ10": "COENZYME Q10",
+    "UBIQUINONE": "COENZYME Q10",
+    "L-CARNITINE": "L-CARNITINE",
+    "CARNITINE": "L-CARNITINE",
+    "L-GLUTAMINE": "GLUTAMINE",
+    "GLUTAMINE": "GLUTAMINE",
+    "L-ARGININE": "ARGININE",
+    "ARGININE": "ARGININE",
+    "L-CITRULLINE": "CITRULLINE",
+    "CITRULLINE": "CITRULLINE",
+    "TAURINE": "TAURINE",
+    "GLUCOSAMINE": "GLUCOSAMINE",
+    "GLUCOSAMINE SULFATE": "GLUCOSAMINE",
+    "CHONDROITIN": "CHONDROITIN",
+    "CHONDROITIN SULFATE": "CHONDROITIN",
+    "MSM": "METHYLSULFONYLMETHANE",
+    "METHYLSULFONYLMETHANE": "METHYLSULFONYLMETHANE",
+    "HMB": "BETA-HYDROXY BETA-METHYLBUTYRATE",
+    "CLA": "CONJUGATED LINOLEIC ACID",
+    "BCAA": "BRANCHED-CHAIN AMINO ACIDS",
+    "WHEY PROTEIN": "WHEY",
+    "WHEY": "WHEY",
+    "EVENING PRIMROSE OIL": "EVENING PRIMROSE OIL",
+    "LUTEIN": "LUTEIN",
+    "BILBERRY": "BILBERRY",
+    "MELATONIN": "MELATONIN",
+    "SELENIUM": "SELENIUM",
+    "CALCIUM CARBONATE": "CALCIUM",
+    "CALCIUM CITRATE": "CALCIUM",
+    "CALCIUM GLUCONATE": "CALCIUM",
+    "CALCIUM LACTATE": "CALCIUM",
+    "CALCIUM": "CALCIUM",
+    "MAGNESIUM OXIDE": "MAGNESIUM",
+    "MAGNESIUM SULFATE": "MAGNESIUM",
+    "MAGNESIUM HYDROXIDE": "MAGNESIUM",
+    "MAGNESIUM": "MAGNESIUM",
+    "FERROUS SULFATE": "IRON",
+    "FERROUS FUMARATE": "IRON",
+    "IRON SUCROSE": "IRON",
+    "IRON": "IRON",
+    "ZINC SULFATE": "ZINC",
+    "ZINC GLUCONATE": "ZINC",
+    "ZINC OXIDE": "ZINC",
+    "ZINC": "ZINC",
+    "SODIUM CHLORIDE": "SODIUM CHLORIDE",
+    "SODIUM BICARBONATE": "SODIUM BICARBONATE",
+    "POTASSIUM CHLORIDE": "POTASSIUM CHLORIDE",
+}
+
+SALT_SUFFIXES = (
+    "DIHYDROCHLORIDE",
+    "HYDROCHLORIDE",
+    "HYDROBROMIDE",
+    "MESYLATE",
+    "BESYLATE",
+    "TOSYLATE",
+    "MALEATE",
+    "TARTRATE",
+    "FUMARATE",
+    "SUCCINATE",
+    "ACETATE",
+    "PHOSPHATE",
+    "BROMIDE",
+    "LACTATE",
+    "NITRATE",
+    "HCL",
+)
+
+_SPLIT_RE = re.compile(r"\s*/\s*|\s*\+\s*|\s+AND\s+", re.I)
+_CLEAN_RE = re.compile(r"[^A-Z0-9%+\-/ ]+")
+_AS_RE = re.compile(r"\(\s*AS\s+[^)]+\)", re.I)
+
+
+def _norm_key(value):
+    text = "" if value is None else str(value)
+    text = unicodedata.normalize("NFKC", text).upper()
+    text = _AS_RE.sub(" ", text)
+    text = text.replace("&", " AND ")
+    text = _CLEAN_RE.sub(" ", text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def _strip_salt(key):
+    for suffix in SALT_SUFFIXES:
+        if key.endswith(" " + suffix) and len(key) > len(suffix) + 1:
+            return key[: -(len(suffix) + 1)].strip()
+    return key
+
+
+def normalize_ingredient(value):
+    key = _norm_key(value)
+    if not key:
+        return ""
+    if key in INGREDIENT_SYNONYMS:
+        return INGREDIENT_SYNONYMS[key]
+    stripped = _strip_salt(key)
+    if stripped in INGREDIENT_SYNONYMS:
+        return INGREDIENT_SYNONYMS[stripped]
+    return stripped
+
+
+def _canonical_parts(value):
+    canonical = normalize_ingredient(value)
+    if not canonical:
+        return []
+    parts = [p for p in _SPLIT_RE.split(canonical) if p.strip()]
+    return [_norm_key(p) for p in parts if _norm_key(p)]
+
+
+def normalize_ingredients(ingredient_set):
+    out = set()
+    for item in ingredient_set or ():
+        text = "" if item is None else str(item)
+        for part in _SPLIT_RE.split(text):
+            for canonical in _canonical_parts(part):
+                out.add(canonical)
+    return out

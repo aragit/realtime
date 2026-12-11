@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tamin Drug Unification — Stakeholder Briefing</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { ink: "#0f172a", sea: "#0369a1", teal: "#0d9488", leaf: "#059669" },
+          fontFamily: {
+            sans: ["DM Sans", "Segoe UI", "system-ui", "sans-serif"],
+            mono: ["JetBrains Mono", "ui-monospace", "monospace"],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    html { scroll-behavior: smooth; }
+    .card { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 12px 40px -12px rgb(15 23 42 / 0.12); }
+    .as-is { background: linear-gradient(135deg, #fef2f2 0%, #fff7ed 100%); border-color: #fecaca; }
+    .resolved { background: linear-gradient(135deg, #ecfdf5 0%, #f0fdfa 100%); border-color: #a7f3d0; }
+    .badge-fixed { background: #d1fae5; color: #065f46; }
+    .badge-partial { background: #fef3c7; color: #92400e; }
+    .badge-intent { background: #e0e7ff; color: #3730a3; }
+    pre.ex { font-family: "JetBrains Mono", monospace; font-size: 0.72rem; line-height: 1.5; white-space: pre-wrap; word-break: break-word; }
+    .toc a { transition: color 0.15s; }
+    .toc a:hover { color: #0369a1; }
+    .hero-grid {
+      background-image:
+        radial-gradient(ellipse 80% 50% at 50% -20%, rgb(14 165 233 / 0.18), transparent),
+        radial-gradient(ellipse 60% 40% at 100% 0%, rgb(13 148 136 / 0.12), transparent);
+    }
+    table.sample { font-size: 0.7rem; }
+    table.sample th { background: #f1f5f9; }
+    .layer-num {
+      width: 2rem; height: 2rem;
+      display: flex; align-items: center; justify-content: center;
+      border-radius: 9999px; font-weight: 700; font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-ink font-sans antialiased">
+
+  <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
+      <div class="flex items-center gap-3">
+        <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-sea text-sm font-bold text-white">T</span>
+        <div>
+          <p class="text-sm font-semibold leading-tight">Tamin Unification</p>
+          <p class="text-xs text-slate-500">Stakeholder briefing · Issues → Solution</p>
+        </div>
+      </div>
+      <nav class="toc hidden gap-4 text-sm text-slate-600 lg:flex">
+        <a href="#story">Story</a>
+        <a href="#cat1">Codes</a>
+        <a href="#cat2">Format</a>
+        <a href="#cat3">Brand</a>
+        <a href="#cat4">Trash</a>
+        <a href="#cat5">UI</a>
+        <a href="#deliverables">Deliverables</a>
+        <a href="#eval">Evaluation</a>
+        <a href="#status">Status</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-grid border-b border-slate-200">
+    <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
+      <p class="mb-3 text-sm font-semibold uppercase tracking-wider text-sea">Stakeholder briefing</p>
+      <h1 class="max-w-3xl text-3xl font-bold tracking-tight text-ink sm:text-4xl lg:text-5xl">
+        From 59,368 chaotic insurance rows to a deterministic clinical catalog
+      </h1>
+      <p class="mt-5 max-w-2xl text-lg text-slate-600">
+        This page replaces slides. It walks every major defect in the raw Tamin drug list,
+        shows <strong class="font-semibold text-ink">exactly how the pipeline resolved it</strong>,
+        and hands the app team the files they need—with real sample rows.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <span class="rounded-full bg-white px-4 py-1.5 text-sm font-medium text-slate-700 shadow-sm ring-1 ring-slate-200">59,368 rows conserved</span>
+        <span class="rounded-full bg-emerald-50 px-4 py-1.5 text-sm font-medium text-emerald-800 ring-1 ring-emerald-200">Structural invariants PASS</span>
+        <span class="rounded-full bg-sky-50 px-4 py-1.5 text-sm font-medium text-sky-900 ring-1 ring-sky-200">Codes kept as strings</span>
+        <span class="rounded-full bg-amber-50 px-4 py-1.5 text-sm font-medium text-amber-900 ring-1 ring-amber-200">Open items flagged honestly</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+    <h2 class="text-2xl font-bold">The one-minute story</h2>
+    <p class="mt-2 max-w-3xl text-slate-600">
+      Iranian insurer <strong>Tamin</strong> provided a large drug extract. Doctors could not search it reliably:
+      the same medicine appeared many times, cleaners sat next to antibiotics, and codes broke when leading zeros were lost.
+      We built a <strong>deterministic funnel</strong>: normalize → identity key → scope → handoff files.
+      Coverage / tariff never decides “is this the same drug?”
+    </p>
+
+    <div class="mt-8 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+      <div class="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-wider text-sea">EDA on original dirty data</p>
+          <p class="mt-1 text-slate-600 text-sm">Measured anomalies in the source extract (before the pipeline).</p>
+        </div>
+        <p class="text-3xl font-bold text-ink">59,368 <span class="text-base font-medium text-slate-500">rows</span></p>
+      </div>
+      <div class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-xl bg-rose-50 p-4 ring-1 ring-rose-100">
+          <p class="text-2xl font-bold text-rose-800">3,175</p>
+          <p class="mt-1 text-xs font-medium text-rose-900/80">Missing generic code entirely</p>
+        </div>
+        <div class="rounded-xl bg-rose-50 p-4 ring-1 ring-rose-100">
+          <p class="text-2xl font-bold text-rose-800">2,965</p>
+          <p class="mt-1 text-xs font-medium text-rose-900/80">Parent/child structural bug</p>
+        </div>
+        <div class="rounded-xl bg-rose-50 p-4 ring-1 ring-rose-100">
+          <p class="text-2xl font-bold text-rose-800">3,883</p>
+          <p class="mt-1 text-xs font-medium text-rose-900/80">Same name, multiple Tamin codes</p>
+        </div>
+        <div class="rounded-xl bg-rose-50 p-4 ring-1 ring-rose-100">
+          <p class="text-2xl font-bold text-rose-800">1,647</p>
+          <p class="mt-1 text-xs font-medium text-rose-900/80">Codes with leading zeros (risk)</p>
+        </div>
+        <div class="rounded-xl bg-amber-50 p-4 ring-1 ring-amber-100">
+          <p class="text-2xl font-bold text-amber-900">10,336</p>
+          <p class="mt-1 text-xs font-medium text-amber-900/80">Brand names in brackets</p>
+        </div>
+        <div class="rounded-xl bg-amber-50 p-4 ring-1 ring-amber-100">
+          <p class="text-2xl font-bold text-amber-900">1,877</p>
+          <p class="mt-1 text-xs font-medium text-amber-900/80">Complex multi-ingredient rows</p>
+        </div>
+        <div class="rounded-xl bg-slate-100 p-4 ring-1 ring-slate-200">
+          <p class="text-2xl font-bold text-slate-800">1,629</p>
+          <p class="mt-1 text-xs font-medium text-slate-700">Cleaning products in the list</p>
+        </div>
+        <div class="rounded-xl bg-slate-100 p-4 ring-1 ring-slate-200">
+          <p class="text-2xl font-bold text-slate-800">10,169</p>
+          <p class="mt-1 text-xs font-medium text-slate-700">Cosmetics mixed with drugs</p>
+        </div>
+      </div>
+      <p class="mt-4 text-xs text-slate-500">Also: 17 mixed Persian/English rows · 289 food items · zero-padding on codes like <code class="rounded bg-slate-100 px-1">00003</code>, <code class="rounded bg-slate-100 px-1">00270</code>.</p>
+    </div>
+
+    <div class="mt-8 grid gap-4 sm:grid-cols-3">
+      <div class="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200">
+        <p class="text-3xl font-bold text-rose-600">Dirty</p>
+        <p class="mt-2 text-sm text-slate-600">Duplicates, blank codes, case noise, brands, bleach &amp; shampoo mixed with real drugs.</p>
+      </div>
+      <div class="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200">
+        <p class="text-3xl font-bold text-sea">Pipeline</p>
+        <p class="mt-2 text-sm text-slate-600">Name + form identity, string codes, scope rules, full conservation, automated tests &amp; eval.</p>
+      </div>
+      <div class="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-slate-200">
+        <p class="text-3xl font-bold text-leaf">Handoff</p>
+        <p class="mt-2 text-sm text-slate-600"><code class="text-xs">mapping</code> + <code class="text-xs">master</code> + <code class="text-xs">variant</code> + <code class="text-xs">oos</code> — doctor search vs billing codes separated cleanly.</p>
+      </div>
+    </div>
+
+    <div class="mt-8 rounded-2xl border border-slate-200 bg-white p-6">
+      <p class="text-sm font-semibold text-slate-500">How to read every card below</p>
+      <div class="mt-4 grid gap-3 sm:grid-cols-2">
+        <div class="flex items-start gap-3 rounded-xl as-is border p-3">
+          <span class="mt-0.5 rounded bg-rose-100 px-2 py-0.5 text-xs font-bold text-rose-800">AS-IS</span>
+          <p class="text-sm text-slate-700">What was wrong in the original Tamin extract (or downstream UI).</p>
+        </div>
+        <div class="flex items-start gap-3 rounded-xl resolved border p-3">
+          <span class="mt-0.5 rounded bg-emerald-100 px-2 py-0.5 text-xs font-bold text-emerald-800">RESOLVED</span>
+          <p class="text-sm text-slate-700">What the pipeline does now, with a concrete example.</p>
+        </div>
+      </div>
+      <div class="mt-4 flex flex-wrap gap-2 text-xs">
+        <span class="badge-fixed rounded-full px-2.5 py-1 font-semibold">Fixed</span>
+        <span class="badge-partial rounded-full px-2.5 py-1 font-semibold">Partial — meeting decision</span>
+        <span class="badge-intent rounded-full px-2.5 py-1 font-semibold">By design (not a bug)</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="cat1" class="border-t border-slate-200 bg-white">
+    <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <p class="text-sm font-semibold uppercase tracking-wider text-sea">Category 1</p>
+      <h2 class="mt-1 text-2xl font-bold sm:text-3xl">Code &amp; structural issues</h2>
+      <p class="mt-2 text-slate-600">Problems with how Tamin identifies products for billing vs clinical sameness.</p>
+
+      <article class="card mt-10 overflow-hidden rounded-2xl border border-slate-200 bg-slate-50/50">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-white px-5 py-4">
+          <h3 class="text-lg font-semibold">1. Missing generic codes (<code class="text-sm">gSrvCode</code>)</h3>
+          <span class="badge-fixed rounded-full px-2.5 py-1 text-xs font-semibold">Fixed</span>
+        </div>
+        <div class="grid gap-0 lg:grid-cols-2">
+          <div class="as-is border-b p-5 lg:border-b-0 lg:border-r">
+            <p class="text-xs font-bold uppercase tracking-wide text-rose-700">As-is</p>
+            <p class="mt-2 text-sm text-slate-700">Tamin left the clinical generic code blank (~3,175 rows). Systems that only group by that code cannot attach the row.</p>
+            <pre class="ex mt-4 rounded-lg bg-white/80 p-3 ring-1 ring-rose-100">tamin_wsSrvCode : 81144
+name            : 5-HTP CAPSULE ORAL 100 mg
+gSrvCode        : (blank or unreliable)</pre>
+          </div>
+          <div class="resolved p-5">
+            <p class="text-xs font-bold uppercase tracking-wide text-emerald-700">Resolved</p>
+            <p class="mt-2 text-sm text-slate-700">Identity does <strong>not</strong> require Tamin’s generic code. We key on <strong>normalized name + form</strong>. We never invent a fake generic by copying the insurance code.</p>
+            <pre class="ex mt-4 rounded-lg bg-white/80 p-3 ring-1 ring-emerald-100">81144 → canonical_id C4_…
+gSrvCode stays honest (blank if blank)
+Search works from the name key</pre>
+          </div>
+        </div>
+      </article>
+
+      <article class="card mt-6 overflow-hidden rounded-2xl border border-slate-200 bg-slate-50/50">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-white px-5 py-4">
+          <h3 class="text-lg font-semibold">2. Parent / child structural bug</h3>
+          <span class="badge-fixed rounded-full px-2.5 py-1 text-xs font-semibold">Fixed</span>
+        </div>
+        <div class="grid gap-0 lg:grid-cols-2">
+          <div class="as-is border-b p-5 lg:border-b-0 lg:border-r">
+            <p class="text-xs font-bold uppercase tracking-wide text-rose-700">As-is · ~2,965 cases</p>
+            <pre class="ex mt-3 rounded-lg bg-white/80 p-3 ring-1 ring-rose-100">50181  (18F) FLUDEOXYGLUCOSE …   gSrvCode: blank
+66715  (18F) FLUDEOXYGLUCOSE …   gSrvCode: 50181
+
+→ Doctor sees 2 hits</pre>
+          </div>
+          <div class="resolved p-5">
+            <p class="text-xs font-bold uppercase tracking-wide text-emerald-700">Resolved</p>
+            <pre class="ex mt-3 rounded-lg bg-white/80 p-3 ring-1 ring-emerald-100">50181  ──┐
+66715  ──┴→  canonical C4_000001
+             cluster_size = 2
+
+Search: 1 hit · Billing: both WS codes valid</pre>
+          </div>
+        </div>
+      </article>
+
+      <article class="card mt-6 overflow-hidden rounded-2xl border border-slate-200 bg-slate-50/50">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-white px-5 py-4">
+          <h3 class="text-lg font-semibold">3. Exact duplicate names, multiple Tamin codes</h3>
+          <span class="badge-fixed rounded-full px-2.5 py-1 text-xs font-semibold">Fixed</span>
+        </div>
+        <div class="grid gap-0 lg:grid-cols-2">
+          <div class="as-is border-b p-5 lg:border-b-0 lg:border-r">
+            <p class="text-xs font-bold uppercase tracking-wide text-rose-700">As-is · ~3,883 multi-code names</p>
+            <pre class="ex mt-3 rounded-lg bg-white/80 p-3 ring-1 ring-rose-100">00003  ACETAMINOPHEN 100 mg/1mL 15 mL
+       SOLUTION, DROPS ORAL
+
+60002  (identical text)
+
+→ Same product, two rows</pre>
+          </div>
+          <div class="resolved p-5">
+            <p class="text-xs font-bold uppercase tracking-wide text-emerald-700">Resolved</p>
+            <pre class="ex mt-3 rounded-lg bg-white/80 p-3 ring-1 ring-emerald-100">00003  ──┐
+60002  ──┴→  C4_049062
+
+Doctor: one drops product
+Finance: 00003 and 60002 both valid</pre>
+          </div>
+        </div>
+      </article>
+
+      <article class="card mt-6 overflow-hidden rounded-2xl border border-slate-200 bg-slate-50/50">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-white px-5 py-4">
+          <h3 class="text-lg font-semibold">4. Zero-padding trap</h3>
+          <span class="badge-fixed rounded-full px-2.5 py-1 text-xs font-semibold">Fixed</span>
+        </div>
+        <div class="grid gap-0 lg:grid-cols-2">
+          <div class="as-is border-b p-5 lg:border-b-0 lg:border-r">
+            <p class="text-xs font-bold uppercase tracking-wide text-rose-700">As-is · ~1,647 zero-padded codes</p>
+            <pre class="ex mt-3 rounded-lg bg-white/80 p-3 ring-1 ring-rose-100">"00003"  →  int 3   → join fails
+"00270"  →  int 270 → join fails</pre>
+          </div>
+          <div class="resolved p-5">
+            <p class="text-xs font-bold uppercase tracking-wide text-emerald-700">Resolved</p>
+            <pre class="ex mt-3 rounded-lg bg-white/80 p-3 ring-1 ring-emerald-100">tamin_wsSrvCode = "00270"  (string always)
+invariants: code_00270_present = true</pre>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="cat2" class="border-t border-slate-200">
+    <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <p class="text-sm font-semibold uppercase tracking-wider text-sea">Category 2</p>
+      <h2 class="mt-1 text-2xl font-bold sm:text-3xl">Formatting &amp; typographical errors</h2>
+
+      <article class="card mt-10 overflow-hidden rounded-2xl border border-slate-200 bg-white">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 px-5 py-4">
+          <h3 class="text-lg font-semibold">5. Case-sensitivity in units</h3>
+          <span class="badge-fixed rounded-full px-2.5 py-1 text-xs font-semibold">Fixed</span>
+        </div>
+        <div class="grid gap-0 lg:grid-cols-2">
+          <div class="as-is border-b p-5 lg:border-b-0 lg:border-r">
+            <pre class="ex mt-2 rounded-lg bg-white/80 p-3 ring-1 ring-rose-100">92297  ACDIN GEL TOPICAL 15 g
+98686  ACDIN GEL TOPICAL 15 G
+→ two products under naive match</pre>
+          </div>
+          <div class="resolved p-5">
+            <pre class="ex mt-2 rounded-lg bg-white/80 p-3 ring-1 ring-emerald-100">normalize: G / g → g
+Both → canonical C4_000233</pre>
+          </div>
+        </div>
+      </article>
+
+      <article class="card mt-6 overflow-hidden rounded-2xl border border-slate-200 bg-white">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 px-5 py-4">
+          <h3 class="text-lg font-semibold">6. Mixed languages (Persian / English)</h3>
+          <span class="badge-partial rounded-full px-2.5 py-1 text-xs font-semibold">Partial</span>
+        </div>
+        <div class="grid gap-0 lg:grid-cols-2">
+          <div class="as-is border-b p-5 lg:border-b-0 lg:border-r">
+            <pre class="ex mt-2 rounded-lg bg-white/80 p-3 ring-1 ring-rose-100">(exipen) قلم تزریق انسولین
+→ insulin pen, mixed script</pre>
+          </div>
+          <div class="resolved p-5">
+            <p class="text-sm text-slate-700">Row is <strong>never dropped</strong>. Scope can mark device. Deep Persian synonym search remains limited residual UX work.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="card mt-6 overflow-hidden rounded-2xl border border-slate-200 bg-white">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 px-5 py-4">
+          <h3 class="text-lg font-semibold">7. Synonymous ingredient names</h3>
+          <span class="badge-partial rounded-full px-2.5 py-1 text-xs font-semibold">Partial</span>
+        </div>
+        <div class="grid gap-0 lg:grid-cols-2">
+          <div class="as-is border-b p-5 lg:border-b-0 lg:border-r">
+            <pre class="ex mt-2 rounded-lg bg-white/80 p-3 ring-1 ring-rose-100">ACETAMINOPHEN 500 mg TABLET
+PARACETAMOL 500 mg TABLET</pre>
+          </div>
+          <div class="resolved p-5">
+            <p class="text-sm text-slate-700">Identical normalized strings merge. Full INN synonymy only where a map exists—we do <strong>not</strong> claim global coverage in v4.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="cat3" class="border-t border-slate-200 bg-white">
+    <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <p class="text-sm font-semibold uppercase tracking-wider text-sea">Category 3</p>
+      <h2 class="mt-1 text-2xl font-bold sm:text-3xl">Brand vs generic clutter</h2>
+
+      <article class="card mt-10 overflow-hidden rounded-2xl border border-slate-200 bg-slate-50/50">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-white px-5 py-4">
+          <h3 class="text-lg font-semibold">8. Brand names in brackets · ~10,336 rows</h3>
+          <span class="badge-partial rounded-full px-2.5 py-1 text-xs font-semibold">Partial</span>
+        </div>
+        <div class="grid gap-0 lg:grid-cols-2">
+          <div class="as-is border-b p-5 lg:border-b-0 lg:border-r">
+            <pre class="ex mt-2 rounded-lg bg-white/80 p-3 ring-1 ring-rose-100">ABIRATERONE … [ZYTIGA]
+ABIRATERONE … [VIVABI]
+ABIRATERONE … [XEBRON]</pre>
+          </div>
+          <div class="resolved p-5">
+            <pre class="ex mt-2 rounded-lg bg-white/80 p-3 ring-1 ring-emerald-100">19011  ABIRATERONE 250 mg  ─┐
+66252  ABIRATERONE 250 mg  ─┴→ C4_048797
+
+Exact text merges; different brand
+wording may stay separate (precision)</pre>
+          </div>
+        </div>
+      </article>
+
+      <article class="card mt-6 overflow-hidden rounded-2xl border border-slate-200 bg-slate-50/50">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-white px-5 py-4">
+          <h3 class="text-lg font-semibold">9. Strength variations</h3>
+          <span class="badge-intent rounded-full px-2.5 py-1 text-xs font-semibold">By design</span>
+        </div>
+        <div class="grid gap-0 lg:grid-cols-2">
+          <div class="as-is border-b p-5 lg:border-b-0 lg:border-r">
+            <pre class="ex mt-2 rounded-lg bg-white/80 p-3 ring-1 ring-rose-100">ABEMACICLIB  50 / 100 / 150 / 200 mg</pre>
+          </div>
+          <div class="resolved p-5">
+            <p class="text-sm text-slate-700">Each strength is its <strong>own</strong> canonical. Merging 50 with 100 would be clinically wrong. Optional parent links the molecule family for navigation only.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="card mt-6 overflow-hidden rounded-2xl border border-slate-200 bg-slate-50/50">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-white px-5 py-4">
+          <h3 class="text-lg font-semibold">10–11. Pack sizes &amp; complex combinations</h3>
+          <span class="badge-partial rounded-full px-2.5 py-1 text-xs font-semibold">Mixed</span>
+        </div>
+        <div class="grid gap-0 lg:grid-cols-2">
+          <div class="as-is border-b p-5 lg:border-b-0 lg:border-r">
+            <p class="text-sm text-slate-700">Pack in the name (60 vs 120 mL) and multi-ingredient cocktails create many unique strings.</p>
+          </div>
+          <div class="resolved p-5">
+            <p class="text-sm text-slate-700">Pack usually stays separate (avoids wrong merges). Combos are one whole product—never split into single ingredients. Cleaners leave search via <strong>scope</strong>.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="cat4" class="border-t border-slate-200">
+    <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <p class="text-sm font-semibold uppercase tracking-wider text-sea">Category 4</p>
+      <h2 class="mt-1 text-2xl font-bold sm:text-3xl">Out-of-scope contamination</h2>
+
+      <div class="mt-10 grid gap-6 lg:grid-cols-3">
+        <article class="card rounded-2xl border border-slate-200 bg-white p-5">
+          <div class="flex items-center justify-between">
+            <h3 class="font-semibold">12. Cleaning</h3>
+            <span class="badge-partial rounded-full px-2 py-0.5 text-[10px] font-semibold">Mostly fixed</span>
+          </div>
+          <pre class="ex mt-3 rounded-lg bg-rose-50 p-2 ring-1 ring-rose-100">DISHWASHER GEL
+BLEACHING LIQUID</pre>
+          <pre class="ex mt-2 rounded-lg bg-emerald-50 p-2 ring-1 ring-emerald-100">category: cleaning_product
+is_searchable: false
+Eval: cleaning/food = 0</pre>
+          <p class="mt-3 text-xs text-amber-800 bg-amber-50 rounded-lg p-2"><strong>45</strong> softener-brand residuals still searchable → meeting decision.</p>
+        </article>
+        <article class="card rounded-2xl border border-slate-200 bg-white p-5">
+          <div class="flex items-center justify-between">
+            <h3 class="font-semibold">13. Cosmetics</h3>
+            <span class="badge-partial rounded-full px-2 py-0.5 text-[10px] font-semibold">Partial</span>
+          </div>
+          <pre class="ex mt-3 rounded-lg bg-rose-50 p-2 ring-1 ring-rose-100">3DCOOL SHAMPOO
+beauty creams (~10k in EDA)</pre>
+          <pre class="ex mt-2 rounded-lg bg-emerald-50 p-2 ring-1 ring-emerald-100">Beauty → hidden / oos.csv
+Medicated → drug when classified</pre>
+          <p class="mt-3 text-xs text-amber-800 bg-amber-50 rounded-lg p-2">~1,991 still searchable “cosmetic” → policy.</p>
+        </article>
+        <article class="card rounded-2xl border border-slate-200 bg-white p-5">
+          <div class="flex items-center justify-between">
+            <h3 class="font-semibold">14–15. Food &amp; supplements</h3>
+            <span class="badge-partial rounded-full px-2 py-0.5 text-[10px] font-semibold">Mixed</span>
+          </div>
+          <pre class="ex mt-3 rounded-lg bg-rose-50 p-2 ring-1 ring-rose-100">Cheese powder · IMMUNSUPPORT+</pre>
+          <pre class="ex mt-2 rounded-lg bg-emerald-50 p-2 ring-1 ring-emerald-100">Food: not searchable
+Keyword vitamins: promoted
+Brand-only: hard</pre>
+          <p class="mt-3 text-xs text-amber-800 bg-amber-50 rounded-lg p-2"><strong>504</strong> keyword-like rows still hidden → policy.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cat5" class="border-t border-slate-200 bg-white">
+    <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <p class="text-sm font-semibold uppercase tracking-wider text-sea">Category 5</p>
+      <h2 class="mt-1 text-2xl font-bold sm:text-3xl">UI / system blindspots</h2>
+
+      <article class="card mt-10 overflow-hidden rounded-2xl border border-slate-200 bg-slate-50/50">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-white px-5 py-4">
+          <h3 class="text-lg font-semibold">16. Silent UI fakes (81144)</h3>
+          <span class="badge-fixed rounded-full px-2.5 py-1 text-xs font-semibold">Fixed</span>
+        </div>
+        <div class="grid gap-0 lg:grid-cols-2">
+          <div class="as-is border-b p-5 lg:border-b-0 lg:border-r">
+            <pre class="ex mt-2 rounded-lg bg-white/80 p-3 ring-1 ring-rose-100">Raw: gSrvCode blank
+Bad UI: showed gSrvCode = 81144
+        (copied from wsSrvCode)</pre>
+          </div>
+          <div class="resolved p-5">
+            <pre class="ex mt-2 rounded-lg bg-white/80 p-3 ring-1 ring-emerald-100">Pipeline never sets
+generic = tamin_wsSrvCode
+Handoff stays honest</pre>
+          </div>
+        </div>
+      </article>
+
+      <article class="card mt-6 overflow-hidden rounded-2xl border border-slate-200 bg-slate-50/50">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-white px-5 py-4">
+          <h3 class="text-lg font-semibold">17. Over-merging (5-HTP vs 5-HTP+B6)</h3>
+          <span class="badge-fixed rounded-full px-2.5 py-1 text-xs font-semibold">Mostly fixed</span>
+        </div>
+        <div class="grid gap-0 lg:grid-cols-2">
+          <div class="as-is border-b p-5 lg:border-b-0 lg:border-r">
+            <pre class="ex mt-2 rounded-lg bg-white/80 p-3 ring-1 ring-rose-100">Loose graph → same parent (wrong)</pre>
+          </div>
+          <div class="resolved p-5">
+            <pre class="ex mt-2 rounded-lg bg-white/80 p-3 ring-1 ring-emerald-100">Identity = full name + form
+Different ingredient text
+→ different canonical_id</pre>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="deliverables" class="border-t border-slate-200 bg-slate-50">
+    <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <p class="text-sm font-semibold uppercase tracking-wider text-sea">App team handoff</p>
+      <h2 class="mt-1 text-2xl font-bold sm:text-3xl">Deliverables — what to load and how</h2>
+      <p class="mt-2 max-w-3xl text-slate-600">
+        Four core CSVs plus a pharmacist review sheet. Every original Tamin code is accounted for;
+        conservation is complete.
+      </p>
+
+      <div class="mt-8 rounded-2xl border border-slate-200 bg-white p-6">
+        <p class="text-sm font-semibold text-slate-500">How the files connect</p>
+        <pre class="ex mt-4 rounded-xl bg-slate-900 p-5 text-slate-100 overflow-x-auto">Doctor types in search box
+        │
+        ▼
+   master.csv   ←── preferred_name, is_searchable = TRUE
+   (concepts)       category, strength, form, cluster_size
+        │
+        │  canonical_id
+        ▼
+  mapping.csv   ←── every tamin_wsSrvCode → one canonical_id
+  (59,368 rows)     match_method, covStatus, registry code
+        │
+        ├── variant.csv   (pack / brand per code)
+        │
+        └── oos.csv       (explicit non-searchable audit set)
+
+Billing: join claim.tamin_code → mapping.tamin_wsSrvCode → canonical_id</pre>
+      </div>
+
+      <article class="mt-10 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+        <div class="border-b border-slate-200 bg-sky-50 px-5 py-4">
+          <h3 class="text-lg font-semibold text-sky-950">1. <code>mapping.csv</code> — the bridge (59,368 rows)</h3>
+          <p class="mt-1 text-sm text-sky-900/80">One row per Tamin insurance code. Use for search joins and billing.</p>
+        </div>
+        <div class="p-5">
+          <p class="text-sm font-medium text-slate-700 mb-2">Key columns</p>
+          <ul class="text-sm text-slate-600 list-disc list-inside space-y-1 mb-4">
+            <li><code>tamin_wsSrvCode</code> — original code (string, zero-padded)</li>
+            <li><code>canonical_id</code> — clinical concept (e.g. C4_049062)</li>
+            <li><code>is_searchable</code> — show in doctor search?</li>
+            <li><code>category</code> — drug / supplement / cosmetic / cleaning_product / …</li>
+            <li><code>match_method</code> — how it was unified (canonical, W1_gSrvCode, …)</li>
+            <li><code>covStatus</code> — insurance coverage (display only; not used for identity)</li>
+          </ul>
+          <p class="text-xs font-semibold uppercase text-slate-500 mb-2">Sample rows</p>
+          <div class="overflow-x-auto rounded-lg ring-1 ring-slate-200">
+            <table class="sample w-full text-left">
+              <thead>
+                <tr>
+                  <th class="px-3 py-2">tamin_wsSrvCode</th>
+                  <th class="px-3 py-2">raw_tamin_name</th>
+                  <th class="px-3 py-2">canonical_id</th>
+                  <th class="px-3 py-2">category</th>
+                  <th class="px-3 py-2">is_searchable</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100">
+                <tr>
+                  <td class="px-3 py-2 font-mono">00003</td>
+                  <td class="px-3 py-2">ACETAMINOPHEN 100 mg/1mL 15 mL SOLUTION, DROPS ORAL</td>
+                  <td class="px-3 py-2 font-mono text-sea">C4_049062</td>
+                  <td class="px-3 py-2">drug</td>
+                  <td class="px-3 py-2 text-emerald-700 font-medium">TRUE</td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2 font-mono">98686</td>
+                  <td class="px-3 py-2">ACDIN GEL TOPICAL 15 G</td>
+                  <td class="px-3 py-2 font-mono text-sea">C4_000233</td>
+                  <td class="px-3 py-2">drug</td>
+                  <td class="px-3 py-2 text-emerald-700 font-medium">TRUE</td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2 font-mono">19011</td>
+                  <td class="px-3 py-2">ABIRATERONE ACETATE 250 mg TABLET ORAL</td>
+                  <td class="px-3 py-2 font-mono text-sea">C4_048797</td>
+                  <td class="px-3 py-2">drug</td>
+                  <td class="px-3 py-2 text-emerald-700 font-medium">TRUE</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="mt-4 rounded-lg bg-slate-900 p-4">
+            <p class="text-xs text-slate-400 mb-2">App query pattern</p>
+            <pre class="ex text-emerald-300">-- Doctor search index
+SELECT preferred_name, canonical_id
+FROM master
+WHERE is_searchable = TRUE
+  AND preferred_name ILIKE :q;
+
+-- Resolve billing code after pick
+SELECT tamin_wsSrvCode, covStatus
+FROM mapping
+WHERE canonical_id = :chosen_id;</pre>
+          </div>
+        </div>
+      </article>
+
+      <article class="mt-8 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+        <div class="border-b border-slate-200 bg-emerald-50 px-5 py-4">
+          <h3 class="text-lg font-semibold text-emerald-950">2. <code>master.csv</code> — search concepts (~49,719 rows)</h3>
+          <p class="mt-1 text-sm text-emerald-900/80">One row per clinical concept. This is what the search box should hit.</p>
+        </div>
+        <div class="p-5">
+          <ul class="text-sm text-slate-600 list-disc list-inside space-y-1 mb-4">
+            <li><code>canonical_id</code>, <code>preferred_name</code>, <code>ingredients</code>, <code>strength</code>, <code>form</code>, <code>route</code></li>
+            <li><code>cluster_size</code> — how many Tamin codes rolled into this concept</li>
+            <li><code>parent_concept_id</code> — optional family link (same molecule, different strengths)</li>
+            <li><code>is_searchable</code> + <code>category</code></li>
+          </ul>
+          <div class="overflow-x-auto rounded-lg ring-1 ring-slate-200">
+            <table class="sample w-full text-left">
+              <thead>
+                <tr>
+                  <th class="px-3 py-2">canonical_id</th>
+                  <th class="px-3 py-2">preferred_name</th>
+                  <th class="px-3 py-2">cluster_size</th>
+                  <th class="px-3 py-2">is_searchable</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100">
+                <tr>
+                  <td class="px-3 py-2 font-mono">C4_000001</td>
+                  <td class="px-3 py-2">(18F) FLUDEOXYGLUCOSE 10 mCi INJECTION…</td>
+                  <td class="px-3 py-2 font-mono">2</td>
+                  <td class="px-3 py-2 text-emerald-700 font-medium">TRUE</td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2 font-mono">C4_000233</td>
+                  <td class="px-3 py-2">ACDIN GEL TOPICAL 15 g</td>
+                  <td class="px-3 py-2 font-mono">≥1</td>
+                  <td class="px-3 py-2 text-emerald-700 font-medium">TRUE</td>
+                </tr>
+                <tr>
+                  <td class="px-3 py-2 font-mono">C4_000029</td>
+                  <td class="px-3 py-2">4 ECO DISHWASHER GEL TOPICAL 1 L</td>
+                  <td class="px-3 py-2 font-mono">1</td>
+                  <td class="px-3 py-2 text-rose-600 font-medium">FALSE · cleaning</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </article>
+
+      <div class="mt-8 grid gap-6 lg:grid-cols-2">
+        <article class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+          <div class="border-b border-slate-200 bg-violet-50 px-5 py-4">
+            <h3 class="font-semibold text-violet-950">3. <code>variant.csv</code></h3>
+            <p class="mt-1 text-sm text-violet-900/80">Pack size, brand label, form qualifier per Tamin code.</p>
+          </div>
+          <div class="p-5">
+            <pre class="ex rounded-lg bg-slate-50 p-3 ring-1 ring-slate-200">C4_049062 , 00003 , 100mg/1mL , 15mL , …
+C4_000233 , 98686 ,         , 15g  , …</pre>
+            <p class="mt-3 text-sm text-slate-600">Use when the UI shows “available packs / brands” after the doctor picks a concept.</p>
+          </div>
+        </article>
+        <article class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+          <div class="border-b border-slate-200 bg-rose-50 px-5 py-4">
+            <h3 class="font-semibold text-rose-950">4. <code>oos.csv</code></h3>
+            <p class="mt-1 text-sm text-rose-900/80">Explicit out-of-scope / non-searchable audit register.</p>
+          </div>
+          <div class="p-5">
+            <pre class="ex rounded-lg bg-slate-50 p-3 ring-1 ring-slate-200">01369  SULFUR 10% SOAP     cleaning_product  FALSE
+20000  2004 CREAM ANTI…    cosmetic          FALSE
+92296  AB E PANIR GE…      food              FALSE</pre>
+            <p class="mt-3 text-sm text-slate-600">Do not put these in the default drug search. Keep for audit and optional “non-drug” admin views.</p>
+          </div>
+        </article>
+      </div>
+
+      <article class="mt-8 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+        <div class="border-b border-slate-200 bg-amber-50 px-5 py-4">
+          <h3 class="font-semibold text-amber-950">5. <code>pharmacist_spotcheck.csv</code> — clinical sign-off sample</h3>
+          <p class="mt-1 text-sm text-amber-900/80">Stratified sample (same-name collapses, ODT splits, large clusters, random searchable). Columns <code>reviewer_ok</code> / <code>reviewer_notes</code> are empty until pharmacy reviews.</p>
+        </div>
+        <div class="p-5 text-sm text-slate-600">
+          <p>Strata include: <code>same_name_collapsed</code>, <code>odt_split</code>, <code>large_cluster</code>, <code>random_searchable_drug</code>, <code>bucket_review_or_U</code>. After the meeting, pharmacy fills the sheet; that becomes the clinical acceptance record.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="eval" class="border-t border-slate-200 bg-white">
+    <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <p class="text-sm font-semibold uppercase tracking-wider text-sea">Quality system</p>
+      <h2 class="mt-1 text-2xl font-bold sm:text-3xl">Evaluation layers</h2>
+      <p class="mt-2 max-w-3xl text-slate-600">
+        Multiple independent checks—from hard invariants to (planned) LLM-as-judge clinical review.
+        Structural gates already pass on the delivered catalog.
+      </p>
+
+      <div class="mt-10 space-y-4">
+        <div class="flex gap-4 rounded-2xl border border-slate-200 bg-slate-50 p-5">
+          <div class="layer-num bg-emerald-600 text-white shrink-0">1</div>
+          <div>
+            <h3 class="font-semibold">Structural invariants (automated · PASS)</h3>
+            <p class="mt-1 text-sm text-slate-600">Conservation of all 59,368 codes · unique source codes · master cluster sizes sum to mapping · zero mixed-category concepts · zero searchable cleaning/food under the metric · string code sample <code>00270</code> present.</p>
+            <p class="mt-2 text-xs font-mono text-emerald-800 bg-emerald-50 inline-block rounded px-2 py-1">invariants.json → passed: true · failed: []</p>
+          </div>
+        </div>
+        <div class="flex gap-4 rounded-2xl border border-slate-200 bg-slate-50 p-5">
+          <div class="layer-num bg-sky-600 text-white shrink-0">2</div>
+          <div>
+            <h3 class="font-semibold">Scope metrics</h3>
+            <p class="mt-1 text-sm text-slate-600">Searchable mix by category (drug ~27.9k, supplement ~2.1k, …). Cleaning/food searchable = 0. Disclosed residuals: softener brands = 45; keyword promotions still hidden = 504.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 rounded-2xl border border-slate-200 bg-slate-50 p-5">
+          <div class="layer-num bg-indigo-600 text-white shrink-0">3</div>
+          <div>
+            <h3 class="font-semibold">Registry / format-reference metrics (informational)</h3>
+            <p class="mt-1 text-sm text-slate-600"><code>26.pdf</code> is a naming-format reference, not a live master. ~14.6% of mapping rows carry a registry code; ~2.8% of master concepts. Low % is expected and is not a fail under that assumption.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 rounded-2xl border border-slate-200 bg-slate-50 p-5">
+          <div class="layer-num bg-violet-600 text-white shrink-0">4</div>
+          <div>
+            <h3 class="font-semibold">Pair audit</h3>
+            <p class="mt-1 text-sm text-slate-600">Flags high-similarity name pairs and same-name identity. Most queue rows are <strong>same canonical, two Tamin codes</strong> (successful merges). Hard residual: a small number of registry-code multi-canonical groups for post-meeting inspection—not mass same-name failures.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 rounded-2xl border border-slate-200 bg-slate-50 p-5">
+          <div class="layer-num bg-amber-600 text-white shrink-0">5</div>
+          <div>
+            <h3 class="font-semibold">Pharmacist stratified spotcheck</h3>
+            <p class="mt-1 text-sm text-slate-600">Human clinical review on same-name collapses, ODT vs standard form, large clusters, and random searchable drugs. Sheet is generated; <code>reviewer_ok</code> is the acceptance gate after the meeting.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 rounded-2xl border border-dashed border-teal-300 bg-teal-50/50 p-5">
+          <div class="layer-num bg-teal-600 text-white shrink-0">6</div>
+          <div>
+            <h3 class="font-semibold">LLM-as-a-Judge <span class="ml-2 rounded-full bg-teal-100 px-2 py-0.5 text-xs font-medium text-teal-800">designed · next phase</span></h3>
+            <p class="mt-1 text-sm text-slate-600">
+              Not required to ship structural quality, but planned as a scalable clinical QA layer on top of invariants:
+            </p>
+            <ul class="mt-2 text-sm text-slate-600 list-disc list-inside space-y-1">
+              <li><strong>Scope judge</strong> — given name + category + is_searchable, is this appropriate for a prescription search?</li>
+              <li><strong>Merge judge</strong> — should these two rows share one canonical? (precision-focused; refuse unsafe strength merges)</li>
+              <li><strong>Canonical name judge</strong> — is preferred_name clear for a clinician?</li>
+            </ul>
+            <p class="mt-2 text-sm text-slate-600">
+              Method: stratified samples (same strata as pharmacist sheet) → structured JSON verdicts with chain-of-thought →
+              dual-model agreement → human adjudication on disagreements. Scores calibrate against pharmacist labels, not replace them.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="status" class="border-t border-slate-200 bg-slate-900 text-slate-100">
+    <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+      <h2 class="text-2xl font-bold text-white">Meeting status board</h2>
+      <p class="mt-2 max-w-2xl text-slate-400">Engineering milestone is done. Clinical “final” waits on decisions below.</p>
+
+      <div class="mt-8 overflow-x-auto rounded-xl ring-1 ring-slate-700">
+        <table class="w-full min-w-[640px] text-left text-sm">
+          <thead class="bg-slate-800 text-slate-300">
+            <tr>
+              <th class="px-4 py-3 font-medium">Topic</th>
+              <th class="px-4 py-3 font-medium">Status</th>
+              <th class="px-4 py-3 font-medium">Note</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-700">
+            <tr><td class="px-4 py-3">Conservation 59,368</td><td class="px-4 py-3 text-emerald-400">Done</td><td class="px-4 py-3 text-slate-400">Invariants PASS</td></tr>
+            <tr><td class="px-4 py-3">Same-name duplicates (~3.8k names)</td><td class="px-4 py-3 text-emerald-400">Done</td><td class="px-4 py-3 text-slate-400">One concept, many WS codes</td></tr>
+            <tr><td class="px-4 py-3">Zero-padding / string codes</td><td class="px-4 py-3 text-emerald-400">Done</td><td class="px-4 py-3 text-slate-400">00270 preserved</td></tr>
+            <tr><td class="px-4 py-3">Unit case (g/G)</td><td class="px-4 py-3 text-emerald-400">Done</td><td class="px-4 py-3 text-slate-400">ACDIN example</td></tr>
+            <tr><td class="px-4 py-3">Food &amp; cleaning in search</td><td class="px-4 py-3 text-emerald-400">Done</td><td class="px-4 py-3 text-slate-400">Metric = 0</td></tr>
+            <tr><td class="px-4 py-3">No fake gSrvCode in pipeline</td><td class="px-4 py-3 text-emerald-400">Done</td><td class="px-4 py-3 text-slate-400">Honest blanks</td></tr>
+            <tr><td class="px-4 py-3">Softener residual</td><td class="px-4 py-3 text-amber-400">Open</td><td class="px-4 py-3 text-slate-400">45 codes — decide then fix</td></tr>
+            <tr><td class="px-4 py-3">Keyword supplements hidden</td><td class="px-4 py-3 text-amber-400">Open</td><td class="px-4 py-3 text-slate-400">504 rows — policy</td></tr>
+            <tr><td class="px-4 py-3">Searchable cosmetics</td><td class="px-4 py-3 text-amber-400">Open</td><td class="px-4 py-3 text-slate-400">~1,991 — beauty vs medicated</td></tr>
+            <tr><td class="px-4 py-3">Pharmacist sign-off</td><td class="px-4 py-3 text-amber-400">Pending</td><td class="px-4 py-3 text-slate-400">Spotcheck sheet ready</td></tr>
+            <tr><td class="px-4 py-3">LLM-as-judge layer</td><td class="px-4 py-3 text-sky-400">Designed</td><td class="px-4 py-3 text-slate-400">Next phase after policy lock</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="mt-10 text-center text-sm text-slate-500">
+        Pipeline: deterministic · Coverage never drives identity · Residuals change only after meeting decision
+      </p>
+    </div>
+  </section>
+
+  <footer class="border-t border-slate-800 bg-slate-950 py-6 text-center text-xs text-slate-500">
+    Tamin Drug Unification — stakeholder briefing · Use this page instead of slides
+  </footer>
+</body>
+</html>

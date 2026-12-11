@@ -1,0 +1,189 @@
+{
+  "generated_at": "2026-12-09T18:49:58.938142",
+  "inputs": [
+    "out_v5_phase4_release/mapping.csv",
+    "out_v5_phase5/clinical_concepts_named.csv",
+    "out_v5_phase5/name_review_queue.csv",
+    "out_v5_phase5/product_variants_named.csv",
+    "out_v5_phase5_2/combination_review_queue.csv",
+    "out_v5_phase5_2b_reconciliation/component_strength_impact.csv",
+    "out_v5_phase5_2b_reconciliation/reconciliation_summary.json"
+  ],
+  "notes": {
+    "ws_grain": "unique tamin_wsSrvCode from out_v5_phase4_release/mapping.csv (csv-parsed due to unquoted commas; deduped by WS)",
+    "concept_grain": "unique stable_clinical_concept_id (CCV2_); bucket precedence REVIEW > (all CLEAN => CLEAN) > mixed/NOT_RESOLVED => NOT_RESOLVED across drug WS rows",
+    "drug_scope": "category == 'drug' (case-normalized)",
+    "mapping_rows": 59368,
+    "mapping_unique_ws": 59368,
+    "mapping_unique_stable_ids": 39877,
+    "named_concepts_rows": 39877,
+    "name_review_queue_rows": 35419,
+    "component_strength_impact_rows": 59368,
+    "combination_review_queue_rows": 11236,
+    "data_quality_note": "mapping.csv has unquoted commas in raw_tamin_name causing pandas misalignment; parsed with csv.DictReader(utf-8-sig)."
+  },
+  "category_inventory_ws": [
+    {
+      "category_norm": "cleaning_product",
+      "ws_rows": 1500,
+      "ws_unique": 1500,
+      "concepts": 976
+    },
+    {
+      "category_norm": "cosmetic",
+      "ws_rows": 14011,
+      "ws_unique": 14011,
+      "concepts": 12632
+    },
+    {
+      "category_norm": "device",
+      "ws_rows": 82,
+      "ws_unique": 82,
+      "concepts": 80
+    },
+    {
+      "category_norm": "drug",
+      "ws_rows": 36811,
+      "ws_unique": 36811,
+      "concepts": 20701
+    },
+    {
+      "category_norm": "food",
+      "ws_rows": 135,
+      "ws_unique": 135,
+      "concepts": 114
+    },
+    {
+      "category_norm": "radiopharmaceutical",
+      "ws_rows": 12,
+      "ws_unique": 12,
+      "concepts": 10
+    },
+    {
+      "category_norm": "supplement",
+      "ws_rows": 5794,
+      "ws_unique": 5794,
+      "concepts": 5136
+    },
+    {
+      "category_norm": "vaccine_biologic",
+      "ws_rows": 1023,
+      "ws_unique": 1023,
+      "concepts": 319
+    }
+  ],
+  "category_inventory_concepts_by_mapping_dedup_stable": {
+    "cleaning_product": 968,
+    "cosmetic": 12616,
+    "device": 80,
+    "drug": 20660,
+    "food": 113,
+    "radiopharmaceutical": 10,
+    "supplement": 5128,
+    "vaccine_biologic": 302
+  },
+  "drug_only": {
+    "concepts": {
+      "CLEAN_RESOLVED": 3984,
+      "PHARMACIST_REVIEW": 16601,
+      "NOT_RESOLVED": 116,
+      "TOTAL_DRUG": 20701
+    },
+    "ws_codes": {
+      "CLEAN_RESOLVED": 14902,
+      "PHARMACIST_REVIEW": 21612,
+      "NOT_RESOLVED": 297,
+      "TOTAL_DRUG": 36811
+    },
+    "rates_concepts": {
+      "clean_pct": 19.2454,
+      "review_pct": 80.1942,
+      "not_resolved_pct": 0.5604
+    },
+    "rates_ws": {
+      "clean_pct": 40.4825,
+      "review_pct": 58.7107,
+      "not_resolved_pct": 0.8068
+    }
+  },
+  "top_review_reasons_ws_drug": [
+    [
+      "naming_status=needs_review",
+      19820
+    ],
+    [
+      "in_name_review_queue",
+      19820
+    ],
+    [
+      "in_combination_review_queue_ws",
+      3004
+    ],
+    [
+      "primary_class=SORT_CORRUPTS_PAIRING",
+      1804
+    ]
+  ],
+  "top_name_review_queue_reasons_drug": [
+    [
+      "missing strength",
+      15261
+    ],
+    [
+      "missing strength; missing dosage form; missing route",
+      389
+    ],
+    [
+      "missing strength; missing route",
+      366
+    ],
+    [
+      "missing route",
+      116
+    ],
+    [
+      "missing dosage form; missing route",
+      68
+    ],
+    [
+      "category not drug; missing strength",
+      25
+    ],
+    [
+      "category not drug; missing strength; missing route",
+      12
+    ],
+    [
+      "category not drug",
+      4
+    ],
+    [
+      "missing ingredient",
+      1
+    ],
+    [
+      "missing ingredient; missing strength",
+      1
+    ]
+  ],
+  "multi_ingredient_drug": {
+    "total_concepts": 0,
+    "by_primary_class_and_bucket": []
+  },
+  "doctor_search_bar_estimate": {
+    "clean_drug_concepts_only": 3984,
+    "clean_plus_review_drug_concepts": 20585,
+    "non_drug_excluded": true,
+    "note": "Search bar uses stable_clinical_concept_id (CCV2_) as primary grain; WS rows are billing variants."
+  },
+  "assertions": {
+    "concept_buckets_sum_to_total_drug": true,
+    "ws_buckets_sum_to_total_drug": true,
+    "no_unclassified_drug_concepts": true,
+    "no_unclassified_drug_ws": true,
+    "concept_sum": 20701,
+    "ws_sum": 36811,
+    "total_drug_concepts": 20701,
+    "total_drug_ws": 36811
+  }
+}

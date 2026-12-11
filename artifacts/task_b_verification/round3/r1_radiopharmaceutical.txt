@@ -1,0 +1,16 @@
+Reconstructed round2/r1_radiopharmaceutical.txt (file was absent on disk).
+The four names below are exactly the four names used in the round2 R1 query.
+Final answers are read from out_v2_full/rows_audited.csv, not from scope_summary.json.
+
+NAME: (18F) FLUDEOXYGLUCOSE 10 mCi INJECTION, SOLUTION PARENTERAL
+  row_id=0 wsSrvCode=50181 gSrvCode=50181 scope=radiopharmaceutical bucket=A scope_disposition=in_scope_drug scope_reason=<empty> matched_rule_name=<empty> r1_detail_reason=radiopharmaceutical source=out_v2_full/rows_audited.csv
+  row_id=1 wsSrvCode=66715 gSrvCode=50181 scope=radiopharmaceutical bucket=A scope_disposition=in_scope_drug scope_reason=<empty> matched_rule_name=<empty> r1_detail_reason=radiopharmaceutical source=out_v2_full/rows_audited.csv
+
+NAME: 18F-FBP 5 mCi INJECTION, SOLUTION PARENTERAL
+  row_id=9 wsSrvCode=74162 gSrvCode=53548 scope=radiopharmaceutical bucket=A scope_disposition=in_scope_drug scope_reason=<empty> matched_rule_name=<empty> r1_detail_reason=radiopharmaceutical source=out_v2_full/rows_audited.csv
+
+NAME: 153 Sm-EDTMP 150 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL
+  row_id=8 wsSrvCode=74148 gSrvCode=53544 scope=radiopharmaceutical bucket=A scope_disposition=in_scope_drug scope_reason=<empty> matched_rule_name=<empty> r1_detail_reason=radiopharmaceutical source=out_v2_full/rows_audited.csv
+
+NAME: AC-225-DOTATATE 0.2 mCi INJECTION, SOLUTION PARENTERAL
+  row_id=251 wsSrvCode=74144 gSrvCode=53553 scope=radiopharmaceutical bucket=A scope_disposition=in_scope_drug scope_reason=<empty> matched_rule_name=<empty> r1_detail_reason=radiopharmaceutical source=out_v2_full/rows_audited.csv

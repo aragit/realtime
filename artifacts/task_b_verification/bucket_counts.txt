@@ -1,0 +1,6 @@
+bucket_A_before: 29357
+bucket_A_after: 32290
+bucket_B_before: 288
+bucket_B_after: 319
+bucket_C_before: 3160
+bucket_C_after: 195

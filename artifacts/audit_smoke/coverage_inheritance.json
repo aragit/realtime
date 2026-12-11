@@ -1,0 +1,25 @@
+{
+  "by_role": {
+    "parent_row(ws==g)": {
+      "rows": 6,
+      "informative_share": 0.8333333333333334,
+      "srvBimSw_counts": {
+        "2": 3,
+        "1": 2,
+        "<EMPTY>": 1
+      }
+    }
+  },
+  "children_in_parented_groups": 0,
+  "pairs_both_informative": 0,
+  "agreement_rate": null,
+  "confusion": {},
+  "children_empty_with_informative_parent_(fillable)": 0,
+  "fill_value_distribution": {},
+  "sibling_unanimity_rate_(groups>=2_informative_children)": null,
+  "groups_total": 6,
+  "groups_with_parent_row": 6,
+  "decision": "insufficient_evidence",
+  "decision_reason": "only 0 child/parent pairs have BOTH values informative (need >= 200); the association H1 can be described but H2 (agreement) cannot be validated.",
+  "semantic_warning": "Empty srvBimSw/covStatus means 'Tamin did not declare', which is NOT the same as 'covered'. Even when the data test passes, treat inherited values as inferred and confirm the rule with the insurer."
+}

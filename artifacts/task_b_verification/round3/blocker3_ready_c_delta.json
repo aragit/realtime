@@ -1,0 +1,40 @@
+{
+  "prior_ready_c_high_proposal": 1202,
+  "current_ready_c_high_proposal": 15,
+  "delta_total": 1187,
+  "transitions": {
+    "became_ready_l2_variant": 1179,
+    "became_in_scope_drug_no_concept": 0,
+    "became_needs_review": 8,
+    "became_out_of_scope": 0,
+    "dropped_or_other": 0,
+    "sum": 1187
+  },
+  "needs_review_breakdown": {
+    "quarantined_bucket_B": 8
+  },
+  "unchanged_ready_c_high_proposal": 15,
+  "prior_accounted_total": 1202,
+  "old_status_counts": {
+    "unverified_bucket_U": 25520,
+    "out_of_scope": 15977,
+    "ready_l2_variant": 14250,
+    "needs_review_c_medium": 1641,
+    "ready_c_high_proposal": 1202,
+    "quarantined_bucket_B": 288,
+    "needs_review_c_unresolved": 280,
+    "held_bucket_D": 173,
+    "needs_review_c_tfidf": 37
+  },
+  "current_status_counts": {
+    "unverified_bucket_U": 25607,
+    "ready_l2_variant": 17084,
+    "out_of_scope": 15977,
+    "quarantined_bucket_B": 319,
+    "held_bucket_D": 186,
+    "needs_review_c_unresolved": 148,
+    "needs_review_c_medium": 29,
+    "ready_c_high_proposal": 15,
+    "needs_review_c_tfidf": 3
+  }
+}

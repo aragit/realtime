@@ -1,0 +1,148 @@
+{
+  "generated_at": "2026-12-09T18:49:58.938142",
+  "audit_timestamp": "2026-12-09T19:30:00.000000",
+  "file_checksums": {
+    "tamin.csv.gz": "697bdab6cd5a66cf1edded89244aac2f7a3c4943e47b2430a585aaf8c2e30eea",
+    "mapping.csv": "82d29c61f8d04785ff53eb970975e4a0d839fb34dac93e9c4935a117794fe781",
+    "clinical_concepts_named.csv": "02d02c737729d11bb6b1730dcb10e590babcacc8bc94569375831ac8c6d5e49a",
+    "name_review_queue.csv": "baa7220561f5524d0a0e9406d2df170bac840ce92925c63c40c2345ca7fa1cc8",
+    "product_variants_named.csv": "1df6583395de790c74a2b48f4066c8f117e7cff0432ad07b7357751c5189edb0",
+    "combination_review_queue.csv": "3dbb47cff6ee5ba7430edf9ebe84a9fd50f3f10bb4d1fea8f8e8de1adf123e9d",
+    "component_strength_impact.csv": "5aacc92b50a87c27c535fba779881a4cd9af4b0df7b0c8cbec56faf0e55f3862",
+    "reconciliation_summary.json": "2b3f883f3e61502bd445525f7ffe16182389887539a70c09e0ea2a456b8d57c9"
+  },
+  "master_population": {
+    "total_ws_records": 59368,
+    "unique_ws_records": 59368,
+    "drug_ws": 36811,
+    "non_drug_ws": 22557,
+    "sum_check": true
+  },
+  "category_inventory_ws": {
+    "cleaning_product": {
+      "ws_rows": 1500,
+      "ws_unique": 1500,
+      "concepts": 976
+    },
+    "cosmetic": {
+      "ws_rows": 14011,
+      "ws_unique": 14011,
+      "concepts": 12632
+    },
+    "device": {
+      "ws_rows": 82,
+      "ws_unique": 82,
+      "concepts": 80
+    },
+    "drug": {
+      "ws_rows": 36811,
+      "ws_unique": 36811,
+      "concepts": 20701
+    },
+    "food": {
+      "ws_rows": 135,
+      "ws_unique": 135,
+      "concepts": 114
+    },
+    "radiopharmaceutical": {
+      "ws_rows": 12,
+      "ws_unique": 12,
+      "concepts": 10
+    },
+    "supplement": {
+      "ws_rows": 5794,
+      "ws_unique": 5794,
+      "concepts": 5136
+    },
+    "vaccine_biologic": {
+      "ws_rows": 1023,
+      "ws_unique": 1023,
+      "concepts": 319
+    }
+  },
+  "category_inventory_concepts": {
+    "cleaning_product": 976,
+    "cosmetic": 12632,
+    "device": 80,
+    "drug": 20701,
+    "food": 114,
+    "radiopharmaceutical": 10,
+    "supplement": 5136,
+    "vaccine_biologic": 319
+  },
+  "drug_only_ws_buckets": {
+    "CLEAN_RESOLVED": 14902,
+    "PHARMACIST_REVIEW": 21612,
+    "NOT_RESOLVED": 297
+  },
+  "drug_only_concept_buckets": {
+    "CLEAN_RESOLVED": 3984,
+    "PHARMACIST_REVIEW": 16601,
+    "NOT_RESOLVED": 116
+  },
+  "ws_bucket_assertions": {
+    "sum_to_total_drug": true,
+    "no_unclassified": true
+  },
+  "concept_bucket_assertions": {
+    "sum_to_total_drug": true,
+    "no_unclassified": true
+  },
+  "multi_ingredient_drug": {
+    "total_ws_records": 1804,
+    "total_concepts": 366,
+    "non_drug_ws_records": 37,
+    "by_ws_bucket": {
+      "PHARMACIST_REVIEW": 1804
+    },
+    "by_primary_class": {
+      "SORT_CORRUPTS_PAIRING": 1804
+    },
+    "by_concept_bucket": {
+      "PHARMACIST_REVIEW": 366
+    },
+    "pairing_corrupted_concepts": 366,
+    "pairing_preserved_concepts": 0,
+    "ws_requiring_pharmacist_review": 1804,
+    "concepts_requiring_pharmacist_review": 366
+  },
+  "doctor_search_bar_metrics": {
+    "clean_only_drug_concepts": 3984,
+    "clean_plus_review_drug_concepts": 20585,
+    "not_resolved_drug_concepts_excluded": 116,
+    "clean_only_drug_ws": 14902,
+    "clean_plus_review_drug_ws": 36514,
+    "not_resolved_drug_ws_excluded": 297,
+    "note": "Search bar uses stable_clinical_concept_id (CCV2_) as primary grain; WS rows are billing variants. REVIEW-badged drugs are NOT clinically verified."
+  },
+  "shared_concepts_across_categories": 88,
+  "missing_or_invalid_concept_ids": {
+    "missing_stable_clinical_concept_id": 0,
+    "non_ccv2_stable_clinical_concept_id": 0
+  },
+  "comparison_with_previous_kpi": {
+    "non_drug_ws_match": false,
+    "clean_resolved_ws_match": true,
+    "pharmacist_review_ws_match": true,
+    "not_resolved_ws_match": true,
+    "total_drug_ws_match": true,
+    "clean_resolved_concepts_match": true,
+    "pharmacist_review_concepts_match": true,
+    "not_resolved_concepts_match": true,
+    "total_drug_concepts_match": true,
+    "multi_ing_concepts_match": false
+  },
+  "validation": {
+    "total_ws_records_eq_59368": true,
+    "unique_ws_records_eq_59368": true,
+    "drug_ws_plus_non_drug_ws_eq_total": true,
+    "ws_buckets_sum_to_total_drug": true,
+    "concept_buckets_sum_to_total_drug": true,
+    "no_duplicated_ws_in_output": true,
+    "no_duplicated_concepts_in_output": true,
+    "no_unclassified_drug_ws": true,
+    "no_unclassified_drug_concepts": true,
+    "reconciled_multi_ingredient_counts": true,
+    "existing_output_checksums_unchanged": true
+  }
+}

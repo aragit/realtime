@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drug-norm"
+version = "0.1.0"
+description = "Deterministic EDA and L2 audit tooling for insurer drug lists and the IRC registry"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "pandas>=2.0",
+  "numpy>=1.24",
+  "openpyxl>=3.1",
+  "pdfplumber>=0.10",
+  "networkx>=3.0",
+]
+
+[project.optional-dependencies]
+link = ["scikit-learn>=1.2"]
+test = ["pytest>=7.4"]
+
+[project.scripts]
+drug-norm = "drug_norm.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

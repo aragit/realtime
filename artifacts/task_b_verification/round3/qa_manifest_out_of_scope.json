@@ -1,0 +1,30 @@
+{
+  "source_file": "out_v2_full/out_of_scope_register.csv",
+  "regenerated_from": "actual classifier output",
+  "total": 15977,
+  "by_reason": {
+    "cleaning_product": 518,
+    "cosmetic": 13111,
+    "device": 45,
+    "food": 3,
+    "radiopharmaceutical": 0,
+    "supplement": 2300,
+    "unknown_non_drug": 0,
+    "vaccine_biologic": 0,
+    "veterinary": 0
+  },
+  "by_confidence_bucket": {
+    "0.9-1.0": 15977,
+    "0.5-0.9": 0,
+    "<0.5": 0,
+    "unknown": 0
+  },
+  "unknown_non_drug_ratio": 0.0,
+  "r1_radiopharmaceutical_out_of_scope": 0,
+  "r1_detail_matches_total": 148,
+  "r1_detail_matches_by_disposition": {
+    "in_scope_drug": 143,
+    "needs_review": 5
+  },
+  "note": "The R1 detail classifier would label 148 rows radiopharmaceutical, but all 148 are in_scope_drug (143) or needs_review (5); none are out_of_scope. The 0 radiopharmaceutical count in the out-of-scope register is therefore correct for that register."
+}

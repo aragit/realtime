@@ -1,0 +1,9 @@
+total_rows: 59368
+in_scope_drug: 32290
+out_of_scope: 15977
+needs_review: 11101
+partition_sum_check: 59368
+unknown_non_drug_count: 0
+unknown_non_drug_ratio: 0.0
+out_of_scope_by_reason: {"cleaning_product": 518, "cosmetic": 13111, "device": 45, "food": 3, "radiopharmaceutical": 0, "supplement": 2300, "unknown_non_drug": 0, "vaccine_biologic": 0, "veterinary": 0}
+negative_case_preserved: ["CLOTRIMAZOLE", "HYDROCORTISONE", "ABIRATERONE", "ACETAMINOPHEN 500", "INSULIN GLARGINE", "ABACAVIR"]

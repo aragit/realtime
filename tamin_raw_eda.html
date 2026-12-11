@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tamin Drug Catalog — Raw EDA</title>
+<meta name="description" content="Exploratory data analysis of the original Tamin drug catalog workbook.">
+<style>
+:root{
+  --bg:#f4f6fa;--surface:#fff;--surface-2:#f8fafc;--ink:#17243a;--muted:#66758b;
+  --line:#e4e9f1;--navy:#13243d;--blue:#4169e1;--teal:#159b8a;--amber:#d58b23;
+  --red:#d45e62;--violet:#8170d5;--shadow:0 12px 34px rgba(27,48,79,.07);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}
+button,select,input{font:inherit}
+.app{min-height:100vh}
+.topbar{height:68px;background:rgba(255,255,255,.92);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,4vw,60px);position:sticky;top:0;z-index:20;backdrop-filter:blur(14px)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:-.02em;color:var(--navy)}
+.brand-mark{height:34px;width:34px;border-radius:11px;background:linear-gradient(145deg,#213c69,#4169e1);color:white;display:grid;place-items:center;font-size:15px;font-weight:800;box-shadow:0 5px 14px rgba(65,105,225,.2)}
+.brand small{display:block;color:var(--muted);font-size:10px;font-weight:650;letter-spacing:.13em;text-transform:uppercase;margin-top:1px}
+.top-meta{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:12px}
+.pill{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 11px;font-size:11px;font-weight:700;color:#516179;white-space:nowrap}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--teal);display:inline-block}
+.layout{display:grid;grid-template-columns:220px minmax(0,1fr);max-width:1600px;margin:0 auto}
+.sidebar{padding:30px 16px 40px 24px;position:sticky;top:68px;height:calc(100vh - 68px);overflow:auto;border-right:1px solid var(--line)}
+.side-label{font-size:10px;font-weight:800;color:#9aa6b8;text-transform:uppercase;letter-spacing:.14em;padding:0 12px;margin:10px 0}
+.side-nav{display:grid;gap:4px}
+.side-nav a{padding:9px 12px;border-radius:10px;font-size:12px;color:#627187;display:flex;align-items:center;gap:10px;transition:.18s}
+.side-nav a:hover,.side-nav a.active{background:#eaf0ff;color:#3158c8;font-weight:700}
+.nav-index{font-size:10px;color:#9aa8bb;width:16px}
+.side-foot{margin:34px 8px 0;padding:14px;border:1px solid var(--line);border-radius:13px;background:rgba(255,255,255,.7);font-size:11px;color:var(--muted)}
+.side-foot strong{display:block;color:var(--ink);font-size:12px;margin-bottom:5px}
+main{min-width:0;padding:34px clamp(18px,3.8vw,56px) 72px}
+.hero{display:flex;justify-content:space-between;align-items:flex-start;gap:28px;margin:8px 0 28px}
+.eyebrow{display:flex;align-items:center;gap:8px;color:#4565b7;font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin-bottom:12px}
+.eyebrow:before{content:"";width:20px;height:2px;background:#4169e1;border-radius:4px}
+h1{font-size:clamp(29px,3.5vw,43px);line-height:1.12;letter-spacing:-.045em;margin:0;color:var(--navy);font-weight:780}
+.hero p{max-width:720px;color:var(--muted);margin:13px 0 0;font-size:14px}
+.source-card{min-width:235px;max-width:280px;background:var(--navy);color:white;border-radius:16px;padding:16px 18px;box-shadow:var(--shadow)}
+.source-card .mini-label{font-size:9px;letter-spacing:.15em;text-transform:uppercase;color:#9eafca;font-weight:800}
+.source-card strong{display:block;margin:7px 0 4px;font-size:14px}
+.source-card span{font-size:11px;color:#c1cde0}
+.kpi-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:22px 0 18px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:17px 18px;box-shadow:0 4px 14px rgba(27,48,79,.025);min-width:0}
+.kpi-label{font-size:11px;color:var(--muted);font-weight:650}
+.kpi-value{font-size:clamp(23px,2.1vw,30px);letter-spacing:-.045em;font-weight:800;color:var(--navy);margin:6px 0 3px;font-variant-numeric:tabular-nums}
+.kpi-foot{font-size:10px;color:#92a0b2}
+.callout{display:flex;gap:14px;align-items:flex-start;padding:17px 19px;border:1px solid #dce5fa;background:#edf3ff;border-radius:15px;margin:16px 0 32px}
+.callout-icon{height:30px;width:30px;flex:0 0 30px;border-radius:9px;background:#dce7ff;color:#355bcb;display:grid;place-items:center;font-weight:800}
+.callout strong{font-size:13px;color:#1f3f91}
+.callout p{margin:4px 0 0;color:#526582;font-size:12px}
+.section{scroll-margin-top:88px;margin:30px 0}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;margin:0 0 14px}
+.section-kicker{font-size:9px;letter-spacing:.15em;color:#8190a4;text-transform:uppercase;font-weight:800}
+h2{font-size:21px;letter-spacing:-.025em;margin:4px 0 0;color:var(--navy)}
+.section-desc{font-size:12px;color:var(--muted);margin:5px 0 0}
+.card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 21px;box-shadow:var(--shadow);min-width:0}
+.card-title{font-size:13px;font-weight:750;color:var(--navy);margin:0 0 4px}
+.card-sub{font-size:11px;color:var(--muted);margin:0 0 16px}
+.coverage-layout{display:grid;grid-template-columns:180px minmax(0,1fr);gap:24px;align-items:center}
+.donut-wrap{display:grid;place-items:center}
+.donut{width:158px;height:158px;border-radius:50%;background:conic-gradient(var(--teal) 0 5.5%,var(--amber) 5.5% 58.48%,#bcc6d4 58.48% 58.52%,#dce4ef 58.52% 100%);position:relative;display:grid;place-items:center}
+.donut:after{content:"";position:absolute;inset:23px;border-radius:50%;background:#fff}
+.donut-center{position:relative;z-index:1;text-align:center}
+.donut-center strong{display:block;font-size:26px;letter-spacing:-.05em;color:var(--navy)}
+.donut-center span{font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:.12em}
+.legend{display:grid;gap:13px}
+.legend-row{display:grid;grid-template-columns:11px minmax(0,1fr) auto;gap:9px;align-items:center}
+.swatch{width:9px;height:9px;border-radius:3px}
+.legend-name{font-size:12px;color:#43536a}
+.legend-value{text-align:right;font-size:12px;font-weight:750;font-variant-numeric:tabular-nums}
+.legend-value small{display:block;font-size:9px;color:#94a1b3;font-weight:600}
+.bar-list{display:grid;gap:14px}
+.bar-top{display:flex;justify-content:space-between;gap:12px;font-size:11px;margin-bottom:6px}
+.bar-top span:first-child{color:#53647c}
+.bar-top strong{color:var(--navy);font-variant-numeric:tabular-nums}
+.track{height:8px;border-radius:99px;background:#edf1f6;overflow:hidden}
+.fill{height:100%;border-radius:99px}
+.note{font-size:10px;color:#8b99ac;margin-top:14px}
+.stat-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.mini-stat{background:var(--surface-2);border:1px solid #edf0f5;border-radius:12px;padding:12px}
+.mini-stat strong{font-size:20px;letter-spacing:-.04em;display:block;color:var(--navy)}
+.mini-stat span{font-size:10px;color:var(--muted)}
+.progress-track{height:12px;border-radius:100px;background:#edf1f6;overflow:hidden;display:flex;margin:14px 0 9px}
+.progress-track span{height:100%}
+.progress-legend{display:flex;flex-wrap:wrap;gap:12px;font-size:10px;color:var(--muted)}
+.progress-legend i{width:8px;height:8px;border-radius:2px;display:inline-block;margin-right:5px}
+.metrics-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.metric-box{background:var(--surface-2);border:1px solid #edf0f5;border-radius:13px;padding:14px}
+.metric-box strong{display:block;font-size:21px;letter-spacing:-.04em;color:var(--navy)}
+.metric-box span{font-size:10px;color:var(--muted)}
+.metric-box em{font-size:9px;color:#94a1b3;font-style:normal;display:block;margin-top:5px}
+.insight{margin-top:13px;border-left:3px solid var(--blue);background:#f3f6ff;padding:11px 13px;border-radius:0 10px 10px 0;color:#5e6f8a;font-size:11px}
+.insight b{color:#294b9c}
+.callout-warn{border-left-color:var(--amber);background:#fff8ec}
+.two-col{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}
+.record-table-wrap{overflow:auto;border:1px solid var(--line);border-radius:13px}
+table{width:100%;border-collapse:collapse;font-size:11px;min-width:720px}
+thead th{background:#f7f9fc;color:#687890;text-align:left;font-size:9px;text-transform:uppercase;letter-spacing:.08em;padding:11px 12px;white-space:nowrap;border-bottom:1px solid var(--line)}
+tbody td{padding:10px 12px;border-bottom:1px solid #eef1f5;color:#46566d;vertical-align:top}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#fafcff}
+td.name{min-width:280px;max-width:450px;color:#273852}
+code{font:10px ui-monospace,SFMono-Regular,Consolas,monospace;color:#34569b;background:#eef3ff;padding:3px 5px;border-radius:5px}
+.empty-code{color:#bd6d23;background:#fff3df}
+.status{font-size:9px;border-radius:99px;padding:4px 7px;display:inline-block;white-space:nowrap}
+.status.blank{background:#fff3df;color:#a5651b}
+.status.covered{background:#e4f6f1;color:#137b69}
+.status.nocover{background:#fff0eb;color:#ad5c40}
+.status.unknown{background:#eef1f6;color:#67768b}
+.table-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:15px 0}
+.control{border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 11px;color:#4f5f76;font-size:11px;outline:none}
+.control:focus{border-color:#9bb2f4;box-shadow:0 0 0 3px #eaf0ff}
+.search{min-width:210px;flex:1}
+.btn{border:1px solid #d6dfef;background:#fff;color:#3657a6;padding:9px 12px;border-radius:10px;font-size:11px;font-weight:700;cursor:pointer;transition:.15s}
+.btn:hover{background:#eff4ff;border-color:#bbcafa}
+.result-count{font-size:10px;color:#8b99ac;margin-left:auto}
+.tag-list{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+.tag{font-size:10px;padding:6px 9px;border-radius:8px;background:#f1f4f9;color:#65758a}
+.tag b{color:#243d68}
+.scope-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.scope-item{border:1px solid var(--line);border-radius:13px;padding:14px;background:#fff}
+.scope-item .scope-num{font-size:23px;font-weight:800;letter-spacing:-.04em;color:var(--navy)}
+.scope-item .scope-label{font-size:11px;font-weight:750;color:#41536d;margin:4px 0}
+.scope-item p{font-size:10px;color:#8a98ab;margin:0}
+.policy{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.policy-box{padding:14px;border-radius:13px;border:1px solid var(--line);background:#fff}
+.policy-box h3{margin:0 0 8px;font-size:11px;color:var(--navy)}
+.policy-box p{margin:0;color:var(--muted);font-size:10px}
+.policy-box.keep{border-color:#d6eee7;background:#f5fbf9}
+.policy-box.keep h3{color:#147b68}
+.policy-box.review{border-color:#f1e3cc;background:#fffaf2}
+.policy-box.review h3{color:#9a681e}
+.method-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.method{background:#fff;border:1px solid var(--line);border-radius:13px;padding:14px}
+.method .num{font-size:9px;font-weight:800;letter-spacing:.12em;color:#4169e1}
+.method h3{font-size:11px;margin:5px 0;color:var(--navy)}
+.method p{font-size:10px;color:var(--muted);margin:0}
+.footer{border-top:1px solid var(--line);margin-top:36px;padding:18px 0 0;display:flex;justify-content:space-between;gap:20px;color:#9aa6b5;font-size:10px}
+.hide{display:none!important}
+@media(max-width:1100px){
+ .kpi-grid{grid-template-columns:repeat(3,1fr)}
+ .scope-grid{grid-template-columns:repeat(2,1fr)}
+ .layout{grid-template-columns:190px minmax(0,1fr)}
+}
+@media(max-width:800px){
+ .layout{display:block}.sidebar{display:none}main{padding:24px 18px 55px}
+ .hero{display:block}.source-card{margin-top:18px;max-width:none}
+ .kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .card-grid,.two-col{grid-template-columns:1fr}
+ .coverage-layout{grid-template-columns:135px minmax(0,1fr);gap:14px}
+ .donut{width:128px;height:128px}.donut:after{inset:19px}
+ .stat-row{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .metrics-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .method-grid{grid-template-columns:1fr}
+ .top-meta .pill:last-child{display:none}
+}
+@media(max-width:520px){
+ .topbar{padding:0 16px}.top-meta{font-size:10px}
+ .kpi-grid{gap:8px}.kpi{padding:13px}.kpi-value{font-size:23px}
+ .coverage-layout{grid-template-columns:1fr}.donut-wrap{padding:5px}
+ .legend{grid-template-columns:1fr 1fr}
+ .scope-grid{grid-template-columns:1fr 1fr}
+ .policy{grid-template-columns:1fr}
+ .section-head{display:block}
+ .result-count{width:100%;margin-left:0}
+}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="topbar">
+  <div class="brand"><div class="brand-mark">T</div><div>TAMIN DATA<small>Catalog intelligence</small></div></div>
+  <div class="top-meta"><span class="pill"><i class="dot"></i> RAW SOURCE ANALYSIS</span><span class="pill">Workbook • 2 sheets</span><span class="pill">05 DEC 2026</span></div>
+</header>
+<div class="layout">
+<aside class="sidebar">
+  <div class="side-label">EDA sections</div>
+  <nav class="side-nav">
+    <a class="active" href="#overview"><span class="nav-index">01</span>Overview</a>
+    <a href="#coverage"><span class="nav-index">02</span>Coverage profile</a>
+    <a href="#codes"><span class="nav-index">03</span>Code integrity</a>
+    <a href="#generic"><span class="nav-index">04</span>Generic-code gaps</a>
+    <a href="#duplicates"><span class="nav-index">05</span>Duplicate names</a>
+    <a href="#text"><span class="nav-index">06</span>Name quality</a>
+    <a href="#scope"><span class="nav-index">07</span>Clinical scope signals</a>
+    <a href="#explorer"><span class="nav-index">08</span>Evidence explorer</a>
+    <a href="#method"><span class="nav-index">09</span>Method & caveats</a>
+  </nav>
+  <div class="side-foot"><strong>Source workbook</strong>Tamin-drugs.xlsx<br>Sheet: داروهای تأمین<br>59,368 data rows + header<br><br><span>Summary sheet totals reconcile with the raw sheet.</span></div>
+</aside>
+<main>
+<section id="overview">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Exploratory data analysis · AS-IS</div>
+      <h1>Tamin Drug Catalog<br>Raw Data Profile</h1>
+      <p>A source-level view of structure, coverage, identifiers, duplicate names and naming patterns in the original Tamin workbook — before normalization or canonical resolution.</p>
+    </div>
+    <div class="source-card"><div class="mini-label">Analyzed source</div><strong>Tamin-drugs.xlsx</strong><span>داروهای تأمین · 59,368 records · 5 columns</span><span style="display:block;margin-top:9px">Workbook summary totals independently reconciled</span></div>
+  </div>
+  <div class="kpi-grid">
+    <div class="kpi"><div class="kpi-label">Total records</div><div class="kpi-value">59,368</div><div class="kpi-foot">Rows in the source sheet</div></div>
+    <div class="kpi"><div class="kpi-label">Unique Tamin codes</div><div class="kpi-value">59,368</div><div class="kpi-foot">100% unique · no blanks</div></div>
+    <div class="kpi"><div class="kpi-label">Unique raw names</div><div class="kpi-value">55,484</div><div class="kpi-foot">Exact string uniqueness</div></div>
+    <div class="kpi"><div class="kpi-label">Blank generic codes</div><div class="kpi-value">3,175</div><div class="kpi-foot">5.35% of all records</div></div>
+    <div class="kpi"><div class="kpi-label">Blank coverage status</div><div class="kpi-value">24,624</div><div class="kpi-foot">41.48% not declared</div></div>
+  </div>
+  <div class="callout"><div class="callout-icon">↗</div><div><strong>Highest-value review opportunity: generic-code completeness</strong><p>Of 3,175 blank <code>gSrvCode</code> rows, 2,965 (93.4%) have an exact-name sibling with one distinct populated generic code in this workbook. These are strong mapping candidates — not automatic corrections. The remaining 210 have no exact-name sibling.</p></div></div>
+</section>
+
+<section class="section" id="coverage">
+  <div class="section-head"><div><div class="section-kicker">01 · Field distribution</div><h2>Coverage is a four-state field</h2><p class="section-desc">The workbook contains covered, not covered, unknown and not-declared records.</p></div></div>
+  <div class="card-grid">
+    <div class="card">
+      <div class="card-title">Coverage status distribution</div><div class="card-sub">Based on <code>srvBimSw</code>; denominator = 59,368 rows</div>
+      <div class="coverage-layout">
+        <div class="donut-wrap"><div class="donut"><div class="donut-center"><strong>58.5%</strong><span>coded status</span></div></div></div>
+        <div class="legend">
+          <div class="legend-row"><i class="swatch" style="background:var(--teal)"></i><div class="legend-name">Covered · 1</div><div class="legend-value">3,264<small>5.50%</small></div></div>
+          <div class="legend-row"><i class="swatch" style="background:var(--amber)"></i><div class="legend-name">Not covered · 2</div><div class="legend-value">31,455<small>52.98%</small></div></div>
+          <div class="legend-row"><i class="swatch" style="background:#bcc6d4"></i><div class="legend-name">Unknown · 0</div><div class="legend-value">25<small>0.04%</small></div></div>
+          <div class="legend-row"><i class="swatch" style="background:#dce4ef"></i><div class="legend-name">Not declared · blank</div><div class="legend-value">24,624<small>41.48%</small></div></div>
+        </div>
+      </div>
+      <div class="note">The four counts sum to the full 59,368 rows. The workbook's Persian status labels match their corresponding codes in every row.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Declared coverage vs. missing declaration</div><div class="card-sub">A blank status must not be interpreted as “not covered”.</div>
+      <div class="bar-list">
+        <div><div class="bar-top"><span>Coverage declared (codes 0 / 1 / 2)</span><strong>34,744 · 58.52%</strong></div><div class="track"><div class="fill" style="width:58.52%;background:var(--blue)"></div></div></div>
+        <div><div class="bar-top"><span>Coverage not declared (blank)</span><strong>24,624 · 41.48%</strong></div><div class="track"><div class="fill" style="width:41.48%;background:#cbd5e1"></div></div></div>
+      </div>
+      <div class="stat-row">
+        <div class="mini-stat"><strong>0</strong><span>Code-label mismatches</span></div>
+        <div class="mini-stat"><strong>4</strong><span>Observed states</span></div>
+        <div class="mini-stat"><strong>41.5%</strong><span>Blank declaration share</span></div>
+      </div>
+      <div class="insight"><b>Data interpretation:</b> preserve “not declared” as its own state. Do not silently map it to either covered or not covered.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="codes">
+  <div class="section-head"><div><div class="section-kicker">02 · Identifier integrity</div><h2>Identifier columns are string-sensitive</h2><p class="section-desc">Tamin IDs are unique in this sheet, but leading zeros, mixed code lengths and cross-column references need preservation and validation.</p></div></div>
+  <div class="card-grid">
+    <div class="card">
+      <div class="card-title">Tamin service code (<code>wsSrvCode</code>)</div><div class="card-sub">The source key is complete and unique within the worksheet.</div>
+      <div class="metrics-grid">
+        <div class="metric-box"><strong>59,368</strong><span>Non-blank codes</span></div>
+        <div class="metric-box"><strong>59,368</strong><span>Distinct codes</span></div>
+        <div class="metric-box"><strong>1,647</strong><span>Start with zero</span><em>2.77% of records</em></div>
+      </div>
+      <div class="progress-track"><span style="width:100%;background:var(--teal)"></span></div>
+      <div class="progress-legend"><span><i style="background:var(--teal)"></i>100% populated and unique</span></div>
+      <div class="tag-list"><span class="tag"><b>53,413</b> five-digit wsSrvCode values</span><span class="tag"><b>5,955</b> six-digit values</span><span class="tag"><b>6,953</b> populated gSrvCode values start with zero</span></div><div class="insight">Keep identifiers as <b>text</b>. Numeric conversion can destroy leading zeros such as <code>00003</code>, <code>02015</code> and <code>09245</code>.</div>
+    </div>
+    <div class="card">
+      <div class="card-title">Generic code reference check (<code>gSrvCode</code>)</div><div class="card-sub">Compared only against the set of Tamin codes in this same worksheet.</div>
+      <div class="metrics-grid">
+        <div class="metric-box"><strong>56,193</strong><span>Populated rows</span></div>
+        <div class="metric-box"><strong>45,752</strong><span>Distinct generic values</span></div>
+        <div class="metric-box"><strong>519</strong><span>Rows with no in-sheet match</span><em>276 distinct values</em></div>
+      </div>
+      <div class="progress-track"><span style="width:94.65%;background:var(--teal)"></span><span style="width:5.35%;background:#e5a84f"></span></div>
+      <div class="progress-legend"><span><i style="background:var(--teal)"></i>94.65% populated</span><span><i style="background:#e5a84f"></i>5.35% blank</span></div>
+      <div class="insight callout-warn">The 519 unmatched references are <b>review signals, not proven invalid codes</b>: the authoritative generic-code dictionary may exist outside this worksheet.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="generic">
+  <div class="section-head"><div><div class="section-kicker">03 · Completeness & linkage</div><h2>Missing generic codes have strong sibling evidence</h2><p class="section-desc">Exact raw-name matching separates likely-fill candidates from rows that need a different resolution path.</p></div></div>
+  <div class="card">
+    <div class="card-title">Breakdown of the 3,175 blank <code>gSrvCode</code> rows</div><div class="card-sub">Grouped by exact <code>نام دارو</code> equality within the same source sheet.</div>
+    <div class="progress-track" style="height:16px"><span style="width:93.3858%;background:var(--teal)"></span><span style="width:6.6142%;background:#e5a84f"></span></div>
+    <div class="progress-legend"><span><i style="background:var(--teal)"></i>Exact-name sibling has one distinct code · 2,965 (93.4%)</span><span><i style="background:#e5a84f"></i>No exact-name sibling · 210 (6.6%)</span></div>
+    <div class="stat-row">
+      <div class="mini-stat"><strong>3,175</strong><span>Blank generic codes</span></div>
+      <div class="mini-stat"><strong>2,965</strong><span>Single-code exact-name candidates</span></div>
+      <div class="mini-stat"><strong>210</strong><span>No exact-name match</span></div>
+    </div>
+    <div class="two-col" style="margin-top:18px">
+      <div>
+        <div class="card-title">Illustrative parent / child pattern</div>
+        <div class="record-table-wrap">
+          <table style="min-width:550px">
+            <thead><tr><th>Excel row</th><th>wsSrvCode</th><th>gSrvCode</th><th>Raw name</th></tr></thead>
+            <tbody>
+              <tr><td>183</td><td><code>19011</code></td><td><span class="status blank">blank</span></td><td class="name">ABIRATERONE ACETATE 250 mg TABLET ORAL</td></tr>
+              <tr><td>184</td><td><code>66252</code></td><td><code>19011</code></td><td class="name">ABIRATERONE ACETATE 250 mg TABLET ORAL</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="note">The raw workbook shows the same exact name on both rows. Row 184 carries the populated generic code that equals row 183's Tamin code.</div>
+      </div>
+      <div>
+        <div class="card-title">Suggested handling</div>
+        <div class="insight"><b>Candidate rule:</b> exact-name siblings with exactly one distinct populated <code>gSrvCode</code> can enter a deterministic review queue.</div>
+        <div class="insight callout-warn"><b>Do not auto-fill blindly:</b> require a consistency check against generic-code relationships, registry evidence and any duplicate-name conflicts before publishing a corrected mapping.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="duplicates">
+  <div class="section-head"><div><div class="section-kicker">04 · Record multiplicity</div><h2>Repeated names are common — but not necessarily duplicates to delete</h2><p class="section-desc">Identical names can occur under multiple Tamin codes and carry different coverage states.</p></div></div>
+  <div class="card">
+    <div class="metrics-grid">
+      <div class="metric-box"><strong>3,883</strong><span>Exact-name duplicate groups</span><em>Groups with at least two rows</em></div>
+      <div class="metric-box"><strong>7,767</strong><span>Rows inside those groups</span><em>Across all repeated-name groups</em></div>
+      <div class="metric-box"><strong>3,884</strong><span>Rows beyond first occurrence</span><em>Potential consolidation workload</em></div>
+      <div class="metric-box"><strong>473</strong><span>Groups with multiple generic codes</span><em>12.2% of repeated-name groups</em></div>
+      <div class="metric-box"><strong>2,392</strong><span>Groups with coverage variation</span><em>Coverage differs across rows</em></div>
+      <div class="metric-box"><strong>0</strong><span>Duplicate wsSrvCode values</span><em>Source key remains unique</em></div>
+    </div>
+    <div class="insight"><b>Interpretation:</b> repeated raw names are a canonicalization and variant-linking problem, not a row-deletion instruction. Keep source records and their Tamin codes; resolve them into concepts and variants with an audit trail.</div>
+  </div>
+</section>
+
+<section class="section" id="text">
+  <div class="section-head"><div><div class="section-kicker">05 · Text normalization</div><h2>Drug names contain meaningful structure and formatting noise</h2><p class="section-desc">A small set of deterministic text checks reveals casing, spacing, brand and combination patterns.</p></div></div>
+  <div class="card-grid">
+    <div class="card">
+      <div class="card-title">Name-format indicators</div><div class="card-sub">Counts are record-level; indicators may overlap.</div>
+      <div class="bar-list">
+        <div><div class="bar-top"><span>Square-bracket annotations</span><strong>10,336 · 17.4%</strong></div><div class="track"><div class="fill" style="width:17.4%;background:var(--violet)"></div></div></div>
+        <div><div class="bar-top"><span>Names containing a slash (<code>/</code>)</span><strong>9,633 · 16.2%</strong></div><div class="track"><div class="fill" style="width:16.2%;background:var(--blue)"></div></div></div>
+        <div><div class="bar-top"><span>Names containing a plus (<code>+</code>)</span><strong>1,913 · 3.2%</strong></div><div class="track"><div class="fill" style="width:3.2%;background:var(--teal)"></div></div></div>
+        <div><div class="bar-top"><span>Names over 100 characters</span><strong>1,868 · 3.1%</strong></div><div class="track"><div class="fill" style="width:3.1%;background:var(--amber)"></div></div></div>
+      </div>
+      <div class="tag-list"><span class="tag"><b>19</b> case / whitespace near-duplicate pairs</span><span class="tag"><b>38</b> rows in those pairs</span><span class="tag"><b>4</b> mixed Persian + Latin names</span><span class="tag"><b>13</b> Persian-only names</span></div>
+    </div>
+    <div class="card">
+      <div class="card-title">Examples of formatting-only name differences</div><div class="card-sub">A case-insensitive, whitespace-collapsed comparison groups these pairs.</div>
+      <div class="record-table-wrap">
+        <table style="min-width:440px">
+          <thead><tr><th>Variant A</th><th>Variant B</th></tr></thead>
+          <tbody>
+            <tr><td class="name">ACDIN GEL TOPICAL 15 G</td><td class="name">ACDIN GEL TOPICAL 15 g</td></tr>
+            <tr><td class="name">AROMIX GEL TOPICAL 50 G</td><td class="name">AROMIX GEL TOPICAL 50 g</td></tr>
+            <tr><td class="name">BIOBION SOLUTION ORAL 10 mL</td><td class="name">BIOBION&nbsp; SOLUTION ORAL 10 mL</td></tr>
+            <tr><td class="name">MAX MUSCLE BIG MAX POWDER ORAL 5.45 Kg</td><td class="name">MAX MUSCLE BIG MAX POWDER ORAL 5.45 kg</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note">Case/space normalization is safe for candidate generation, but clinical equivalence still depends on ingredient, strength, form and route.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="scope">
+  <div class="section-head"><div><div class="section-kicker">06 · Clinical scope discovery</div><h2>Text signals can surface non-drugs and clinical ancillary products</h2><p class="section-desc">These are broad keyword hits in raw names, not validated category labels; lists overlap.</p></div></div>
+  <div class="scope-grid">
+    <div class="scope-item"><div class="scope-num">2,282</div><div class="scope-label">Cleaning-related keywords</div><p>Cleaner, washing liquid, dishwash, detergent, bleach and fabric softener</p></div>
+    <div class="scope-item"><div class="scope-num">4,256</div><div class="scope-label">Supplement-related keywords</div><p>Supplement, protein, vitamin, L-carnitine and amino acid</p></div>
+    <div class="scope-item"><div class="scope-num">67</div><div class="scope-label">Device-related keywords</div><p>Syringe, insulin pen, injection pen, infusion pump and test strip</p></div>
+    <div class="scope-item"><div class="scope-num">12,693</div><div class="scope-label">Cosmetic / topical keywords</div><p>Cream, shampoo, anti-acne, sunscreen and anti-crack terms</p></div>
+  </div>
+  <div class="policy">
+    <div class="policy-box keep"><h3>Clinical review candidates</h3><p>Keep drugs and clinically relevant ancillary items discoverable: vitamins, minerals, protein and amino-acid supplements; insulin pens, syringes, test strips and dressings; and medically relevant topical products such as medicated shampoos or anti-acne creams.</p></div>
+    <div class="policy-box review"><h3>Non-clinical candidates to isolate</h3><p>Cleaning products, pure food and industrial/household items should be separately classified and hidden from clinical search — while remaining preserved in the master source catalog for traceability.</p></div>
+  </div>
+  <div class="insight callout-warn">Do not turn these keyword counts into a production classification. Terms such as “cream”, “vitamin” or “washing” can occur in mixed contexts. A reviewed taxonomy and a row-level decision are required.</div>
+</section>
+
+<section class="section" id="explorer">
+  <div class="section-head"><div><div class="section-kicker">07 · Source evidence</div><h2>Evidence sample explorer</h2><p class="section-desc">Search and filter curated examples used in this EDA. This is an evidence sample, not a full 59,368-row browser.</p></div></div>
+  <div class="card">
+    <div class="table-tools">
+      <select class="control" id="issueFilter" aria-label="Filter evidence type">
+        <option value="">All evidence types</option>
+        <option>Generic-code gap</option>
+        <option>No exact-name match</option>
+        <option>Leading-zero identifier</option>
+        <option>Text normalization</option>
+        <option>Cleaning keyword</option>
+        <option>Supplement keyword</option>
+        <option>Device keyword</option>
+        <option>Cosmetic keyword</option>
+        <option>Coverage status check</option>
+        <option>Unresolved generic reference</option>
+      </select>
+      <input class="control search" id="recordSearch" type="search" placeholder="Search code or drug name…" aria-label="Search sample records">
+      <button class="btn" id="exportBtn" type="button">Export visible CSV ↓</button>
+      <span class="result-count" id="resultCount"></span>
+    </div>
+    <div class="record-table-wrap">
+      <table>
+        <thead><tr><th>Excel row</th><th>wsSrvCode</th><th>gSrvCode</th><th>srvBimSw</th><th>Raw drug name</th><th>Evidence</th></tr></thead>
+        <tbody id="sampleBody"></tbody>
+      </table>
+    </div>
+    <div class="note">Blank values are rendered explicitly. Excel row numbers include the header row. The original workbook is unchanged.</div>
+  </div>
+</section>
+
+<section class="section" id="method">
+  <div class="section-head"><div><div class="section-kicker">08 · Reproducibility</div><h2>Method and interpretation boundaries</h2><p class="section-desc">This report combines the issue framing and examples in the attached EDA notebook with fresh calculations from the raw workbook; it does not claim that transformation or clinical validation has occurred.</p></div></div>
+  <div class="method-grid">
+    <div class="method"><div class="num">01 / SOURCE</div><h3>Workbook profile</h3><p>Read the five columns from <b>داروهای تأمین</b> (59,368 data rows) and checked the <b>خلاصه</b> sheet. Summary counts reconcile with independently counted raw rows. The workbook note attributes the source to Redis production MedAriyo and records 12 Azar 1405 (2026-12-02).</p></div>
+    <div class="method"><div class="num">02 / EXACT MATCH</div><h3>Duplicate and linkage checks</h3><p>Raw-name duplicates use exact string equality. Generic-code candidates use exact-name sibling groups and count distinct populated <code>gSrvCode</code> values.</p></div>
+    <div class="method"><div class="num">03 / NORMALIZATION</div><h3>Text diagnostics</h3><p>Near-duplicate scan applies case-folding and whitespace collapse only. It does not remove strength, ingredient, form, route or punctuation semantics.</p></div>
+    <div class="method"><div class="num">04 / KEY INTEGRITY</div><h3>Reference test scope</h3><p>Generic-code references were checked against this sheet's <code>wsSrvCode</code> values only. External dictionaries and the IRC register were not included in this test.</p></div>
+    <div class="method"><div class="num">05 / KEYWORD SIGNALS</div><h3>Clinical scope is not inferred</h3><p>Term counts are simple case-insensitive keyword hits. They are overlapping discovery cues, not mutually exclusive product categories or a clinical decision.</p></div>
+    <div class="method"><div class="num">06 / NOT VERIFIED HERE</div><h3>Downstream outcomes</h3><p>This raw EDA does not validate zero data loss in a transformed export, graph clustering quality, a user-interface behavior, or pharmacist-approved clinical equivalence.</p></div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <div class="card-title">Recommended next validation steps</div>
+    <div class="tag-list">
+      <span class="tag">1 · Resolve 2,965 exact-name generic candidates</span>
+      <span class="tag">2 · Investigate 210 unmatched blank-code rows</span>
+      <span class="tag">3 · Cross-check 519 generic references against the authoritative dictionary</span>
+      <span class="tag">4 · Review 473 multi-code duplicate-name groups</span>
+      <span class="tag">5 · Apply a clinically governed searchable / hidden taxonomy</span>
+    </div>
+  </div>
+</section>
+<footer class="footer"><span>Source: Tamin-drugs.xlsx · Raw workbook EDA · Generated 05 Dec 2026</span><span>All source rows preserved · No source data modified</span></footer>
+</main>
+</div>
+</div>
+<script>
+const samples = [{"row": 183, "ws": "19011", "g": null, "coverage": "1", "name": "ABIRATERONE ACETATE 250 mg TABLET ORAL", "issue": "Generic-code gap", "note": "Exact-name sibling evidence"}, {"row": 184, "ws": "66252", "g": "19011", "coverage": "blank", "name": "ABIRATERONE ACETATE 250 mg TABLET ORAL", "issue": "Generic-code gap", "note": "Populated sibling generic code"}, {"row": 2, "ws": "50181", "g": null, "coverage": "blank", "name": "(18F) FLUDEOXYGLUCOSE 10 mCi INJECTION, SOLUTION PARENTERAL", "issue": "Generic-code gap", "note": "One distinct populated gSrvCode among exact-name siblings"}, {"row": 79, "ws": "24746", "g": null, "coverage": "blank", "name": "ABACAVIR (AS SULFATE) 20 mg/1mL 240 mL SOLUTION ORAL", "issue": "Generic-code gap", "note": "One distinct populated gSrvCode among exact-name siblings"}, {"row": 160, "ws": "52919", "g": null, "coverage": "blank", "name": "ABEMACICLIB 150 mg TABLET ORAL", "issue": "Generic-code gap", "note": "One distinct populated gSrvCode among exact-name siblings"}, {"row": 192, "ws": "52063", "g": null, "coverage": "1", "name": "ABIRATERONE ACETATE 500 mg TABLET ORAL", "issue": "Generic-code gap", "note": "One distinct populated gSrvCode among exact-name siblings"}, {"row": 257, "ws": "09245", "g": null, "coverage": "1", "name": "ACAMPROSATE 300 mg TABLET, DELAYED RELEASE ORAL", "issue": "Generic-code gap / Leading-zero identifier", "note": "One distinct populated gSrvCode among exact-name siblings"}, {"row": 261, "ws": "02015", "g": null, "coverage": "1", "name": "ACARBOSE 100 mg TABLET ORAL", "issue": "Generic-code gap / Leading-zero identifier", "note": "One distinct populated gSrvCode among exact-name siblings"}, {"row": 267, "ws": "02016", "g": null, "coverage": "1", "name": "ACARBOSE 50 mg TABLET ORAL", "issue": "Generic-code gap / Leading-zero identifier", "note": "One distinct populated gSrvCode among exact-name siblings"}, {"row": 277, "ws": "00001", "g": null, "coverage": "1", "name": "ACETAMINOPHEN / CAFFEINE / ASA 162.5 mg/32.5 mg/325 mg TABLET ORAL", "issue": "Generic-code gap / Leading-zero identifier", "note": "One distinct populated gSrvCode among exact-name siblings"}, {"row": 281, "ws": "17416", "g": null, "coverage": "blank", "name": "ACETAMINOPHEN / CAFFEINE / ASA 250 mg/65 mg/250 mg TABLET ORAL", "issue": "Generic-code gap", "note": "One distinct populated gSrvCode among exact-name siblings"}, {"row": 4, "ws": "66677", "g": null, "coverage": "1", "name": "(exipen)قلم تزریق انسولین", "issue": "No exact-name match", "note": "No identical raw name elsewhere in this workbook"}, {"row": 548, "ws": "13708", "g": null, "coverage": "blank", "name": "ACETAMINOPHEN 325 mg CAPSULE, GELATIN COATED ORAL", "issue": "No exact-name match", "note": "No identical raw name elsewhere in this workbook"}, {"row": 603, "ws": "25169", "g": null, "coverage": "blank", "name": "ACETAMINOPHEN/CODEINE PHOSPHATE  300 mg/20 mg ORAL CAPSULE, LIQUID FILLED", "issue": "No exact-name match", "note": "No identical raw name elsewhere in this workbook"}, {"row": 604, "ws": "51873", "g": null, "coverage": "blank", "name": "ACETAMINOPHEN/PHENYLEPHRINE HCL/CHLORPHENIRAMINE MALEATE  325 mg/5 mg/2 mg ORAL TABLET", "issue": "No exact-name match", "note": "No identical raw name elsewhere in this workbook"}, {"row": 616, "ws": "00015", "g": null, "coverage": "1", "name": "ACETYLCHOLINE CHLORIDE 1% 5 mL INJECTION OPHTHALMIC", "issue": "No exact-name match", "note": "No identical raw name elsewhere in this workbook"}, {"row": 1171, "ws": "52339", "g": null, "coverage": "blank", "name": "ADULT COLD PREPARATIONS (4-10) CAPSULE, LIQUID FILLED ORAL 250 mg/30 mg/2 mg", "issue": "No exact-name match", "note": "No identical raw name elsewhere in this workbook"}, {"row": 1241, "ws": "52725", "g": null, "coverage": "blank", "name": "ADULT COLD PREPARATIONS (5-5) 15 mg/5 mg/325 mg TABLET ORAL", "issue": "No exact-name match", "note": "No identical raw name elsewhere in this workbook"}, {"row": 2341, "ws": "18384", "g": null, "coverage": "blank", "name": "AMIFAMPRIDINE 10MG  TAB.", "issue": "No exact-name match", "note": "No identical raw name elsewhere in this workbook"}, {"row": 2409, "ws": "19892", "g": null, "coverage": "blank", "name": "AMINO ACID 10% ELECTROLYTE 500ML INF", "issue": "No exact-name match", "note": "No identical raw name elsewhere in this workbook"}, {"row": 2450, "ws": "52272", "g": null, "coverage": "blank", "name": "AMINOACID  5 mg/8.9 mg/5.74 mg/3.12 mg/4 mg/1 mL PARENTERAL INJECTION", "issue": "No exact-name match", "note": "No identical raw name elsewhere in this workbook"}, {"row": 315, "ws": "08979", "g": null, "coverage": "blank", "name": "ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL", "issue": "Leading-zero identifier", "note": "Identifier is stored as text"}, {"row": 400, "ws": "02243", "g": null, "coverage": "1", "name": "ACETAMINOPHEN / CODEINE PHOSPHATE 300 mg/20 mg TABLET ORAL", "issue": "Leading-zero identifier", "note": "Identifier is stored as text"}, {"row": 482, "ws": "00003", "g": null, "coverage": "1", "name": "ACETAMINOPHEN 100 mg/1mL 15 mL SOLUTION, DROPS ORAL", "issue": "Leading-zero identifier", "note": "Identifier is stored as text"}, {"row": 506, "ws": "00005", "g": null, "coverage": "1", "name": "ACETAMINOPHEN 120 mg/5mL 120 mL SUSPENSION ORAL", "issue": "Leading-zero identifier", "note": "Identifier is stored as text"}, {"row": 274, "ws": "98686", "g": "98686", "coverage": "blank", "name": "ACDIN GEL TOPICAL 15 G", "issue": "Text normalization", "note": "Case or whitespace differs from a near-identical name"}, {"row": 275, "ws": "92297", "g": "92297", "coverage": "blank", "name": "ACDIN GEL TOPICAL 15 g", "issue": "Text normalization", "note": "Case or whitespace differs from a near-identical name"}, {"row": 1463, "ws": "98696", "g": "98696", "coverage": "blank", "name": "AGHAGHIA CREAM TOPICAL 30 G", "issue": "Text normalization", "note": "Case or whitespace differs from a near-identical name"}, {"row": 1464, "ws": "92304", "g": "92304", "coverage": "blank", "name": "AGHAGHIA CREAM TOPICAL 30 g", "issue": "Text normalization", "note": "Case or whitespace differs from a near-identical name"}, {"row": 3054, "ws": "98743", "g": "98743", "coverage": "blank", "name": "ANGIPARS OINTMENT TOPICAL 30 G", "issue": "Text normalization", "note": "Case or whitespace differs from a near-identical name"}, {"row": 3055, "ws": "92315", "g": "92315", "coverage": "1", "name": "ANGIPARS OINTMENT TOPICAL 30 g", "issue": "Text normalization", "note": "Case or whitespace differs from a near-identical name"}, {"row": 4327, "ws": "90096", "g": "90096", "coverage": "blank", "name": "AROMIX GEL TOPICAL 50 G", "issue": "Text normalization", "note": "Case or whitespace differs from a near-identical name"}, {"row": 4328, "ws": "92327", "g": "92327", "coverage": "blank", "name": "AROMIX GEL TOPICAL 50 g", "issue": "Text normalization", "note": "Case or whitespace differs from a near-identical name"}, {"row": 4329, "ws": "90097", "g": "90097", "coverage": "blank", "name": "AROMIX GEL TOPICAL 75 G", "issue": "Text normalization", "note": "Case or whitespace differs from a near-identical name"}, {"row": 4330, "ws": "92328", "g": "92328", "coverage": "blank", "name": "AROMIX GEL TOPICAL 75 g", "issue": "Text normalization", "note": "Case or whitespace differs from a near-identical name"}, {"row": 7657, "ws": "40750", "g": "40750", "coverage": "2", "name": "BIOBION SOLUTION ORAL 10 mL", "issue": "Text normalization", "note": "Case or whitespace differs from a near-identical name"}, {"row": 7660, "ws": "87455", "g": "87455", "coverage": "blank", "name": "BIOBION  SOLUTION ORAL 10 mL", "issue": "Text normalization", "note": "Case or whitespace differs from a near-identical name"}, {"row": 10003, "ws": "90260", "g": "90260", "coverage": "blank", "name": "CAMILLANEX GEL TOPICAL 30 G", "issue": "Text normalization", "note": "Case or whitespace differs from a near-identical name"}, {"row": 10004, "ws": "92401", "g": "92401", "coverage": "blank", "name": "CAMILLANEX GEL TOPICAL 30 g", "issue": "Text normalization", "note": "Case or whitespace differs from a near-identical name"}, {"row": 10388, "ws": "90297", "g": "90297", "coverage": "blank", "name": "CASTOROMA OIL ORAL 45 G", "issue": "Text normalization", "note": "Case or whitespace differs from a near-identical name"}, {"row": 10389, "ws": "92417", "g": "92417", "coverage": "blank", "name": "CASTOROMA OIL ORAL 45 g", "issue": "Text normalization", "note": "Case or whitespace differs from a near-identical name"}, {"row": 31, "ws": "25259", "g": "25259", "coverage": "2", "name": "4 ECO DISHWASHER GEL TOPICAL 1 L", "issue": "Cleaning keyword", "note": "Keyword hit only; not a confirmed clinical category"}, {"row": 32, "ws": "24264", "g": "24264", "coverage": "2", "name": "4 ECO DISHWASHING LIQUID EMULSION TOPICAL 1 L", "issue": "Cleaning keyword", "note": "Keyword hit only; not a confirmed clinical category"}, {"row": 33, "ws": "25170", "g": "25170", "coverage": "2", "name": "4 ECO FABRIC SOFTENER EMULSION TOPICAL 2.5 L", "issue": "Cleaning keyword", "note": "Keyword hit only; not a confirmed clinical category"}, {"row": 34, "ws": "25210", "g": "25210", "coverage": "2", "name": "4 ECO GLASS CLEANER EMULSION TOPICAL 500 mL", "issue": "Cleaning keyword", "note": "Keyword hit only; not a confirmed clinical category"}, {"row": 35, "ws": "225951", "g": "225951", "coverage": "2", "name": "4 ECO HAND WASHING LIQUID EMULSION TOPICAL 500 mL", "issue": "Cleaning keyword", "note": "Keyword hit only; not a confirmed clinical category"}, {"row": 6, "ws": "43263", "g": "43263", "coverage": "2", "name": "100% WHEY PROTEIN CONCENTRATE POWDER ORAL 2.27 kg", "issue": "Supplement keyword", "note": "Keyword hit only; not a confirmed clinical category"}, {"row": 7, "ws": "40775", "g": "40775", "coverage": "2", "name": "100% WHEY PROTEIN POWDER ORAL 1 kg", "issue": "Supplement keyword", "note": "Keyword hit only; not a confirmed clinical category"}, {"row": 8, "ws": "40776", "g": "40776", "coverage": "2", "name": "100% WHEY PROTEIN POWDER ORAL 1.5 kg", "issue": "Supplement keyword", "note": "Keyword hit only; not a confirmed clinical category"}, {"row": 9, "ws": "44249", "g": "44249", "coverage": "2", "name": "11 VITAMIN B TABLET ORAL", "issue": "Supplement keyword", "note": "Keyword hit only; not a confirmed clinical category"}, {"row": 26, "ws": "225952", "g": "225952", "coverage": "2", "name": "3DCOOL SANITARY SOAP WITH VITAMIN E SOLID TOPICAL", "issue": "Supplement keyword", "note": "Keyword hit only; not a confirmed clinical category"}, {"row": 63, "ws": "10000", "g": "10000", "coverage": "2", "name": "A.T.P VISC PREFILLED SYRINGE 2% 3 mL", "issue": "Device keyword", "note": "Keyword hit only; not a confirmed clinical category"}, {"row": 64, "ws": "10001", "g": "10001", "coverage": "2", "name": "A.T.P VISC PREFILLED SYRINGE 2% 5 mL", "issue": "Device keyword", "note": "Keyword hit only; not a confirmed clinical category"}, {"row": 181, "ws": "10293", "g": "10293", "coverage": "2", "name": "ABIRAL DEFLUX SYRINGE INJECTABLE GEL FOR VESICOURETERAL REFLUX 0.05% 1 mL", "issue": "Device keyword", "note": "Keyword hit only; not a confirmed clinical category"}, {"row": 1898, "ws": "10215", "g": "10215", "coverage": "2", "name": "ALCARISA ESPAD BRAND PREFILLED SYRINGE INTRADERMAL 16 mg/mL 1 mL", "issue": "Device keyword", "note": "Keyword hit only; not a confirmed clinical category"}, {"row": 1899, "ws": "10217", "g": "10217", "coverage": "2", "name": "ALCARISA ESPAD BRAND PREFILLED SYRINGE INTRADERMAL 24 mg/mL 1 mL", "issue": "Device keyword", "note": "Keyword hit only; not a confirmed clinical category"}, {"row": 14, "ws": "20000", "g": "20000", "coverage": "blank", "name": "2004 CREAM ANTI CRACK 170 MILLILITER", "issue": "Cosmetic keyword", "note": "Keyword hit only; not a confirmed clinical category"}, {"row": 15, "ws": "20001", "g": "20001", "coverage": "blank", "name": "2004 CREAM ANTI FRECKLE 170 MILLILITER", "issue": "Cosmetic keyword", "note": "Keyword hit only; not a confirmed clinical category"}, {"row": 16, "ws": "31309", "g": "31309", "coverage": "2", "name": "2004 HANDSUN BEME UREA CREAM 5%SUITABLE FOR CRACKED SKIN CREAM TOPICAL 170 mL", "issue": "Cosmetic keyword", "note": "Keyword hit only; not a confirmed clinical category"}, {"row": 17, "ws": "31310", "g": "31310", "coverage": "2", "name": "2004 HANDSUN CREAM ANTI ACNE CREAM TOPICAL 170 mL", "issue": "Cosmetic keyword", "note": "Keyword hit only; not a confirmed clinical category"}, {"row": 18, "ws": "28491", "g": "28491", "coverage": "2", "name": "2004 VISIT CEDAR EXTRACT SHAMPOO SOLUTION TOPICAL 400 mL", "issue": "Cosmetic keyword", "note": "Keyword hit only; not a confirmed clinical category"}, {"row": 41, "ws": "81144", "g": "81144", "coverage": "blank", "name": "5-HTP CAPSULE ORAL 100 mg", "issue": "Coverage status check", "note": "gSrvCode is populated while coverage is blank"}, {"row": 10, "ws": "74148", "g": "53544", "coverage": "2", "name": "153 Sm-EDTMP 150 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL", "issue": "Unresolved generic reference", "note": "gSrvCode value is not present in this worksheet's wsSrvCode column"}];
+const body = document.getElementById('sampleBody');
+const filter = document.getElementById('issueFilter');
+const search = document.getElementById('recordSearch');
+const count = document.getElementById('resultCount');
+let visibleSamples = [];
+
+function escapeHtml(value){
+  return String(value ?? '').replace(/[&<>"']/g, ch => ({
+    '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+  }[ch]));
+}
+function coverageBadge(code){
+  if(code === '1') return '<span class="status covered">1 · Covered</span>';
+  if(code === '2') return '<span class="status nocover">2 · Not covered</span>';
+  if(code === '0') return '<span class="status unknown">0 · Unknown</span>';
+  return '<span class="status blank">Blank</span>';
+}
+function renderSamples(){
+  const issue = filter.value;
+  const q = search.value.trim().toLowerCase();
+  visibleSamples = samples.filter(r => {
+    const issueOk = !issue || r.issue.split(' / ').includes(issue);
+    const hay = [r.row,r.ws,r.g,r.coverage,r.name,r.issue,r.note].join(' ').toLowerCase();
+    return issueOk && (!q || hay.includes(q));
+  });
+  body.innerHTML = visibleSamples.map(r => `
+    <tr>
+      <td>${r.row}</td>
+      <td><code>${escapeHtml(r.ws)}</code></td>
+      <td>${r.g ? `<code>${escapeHtml(r.g)}</code>` : '<span class="status blank">blank</span>'}</td>
+      <td>${coverageBadge(r.coverage)}</td>
+      <td class="name">${escapeHtml(r.name)}</td>
+      <td><span class="tag">${escapeHtml(r.issue)}</span><div class="note">${escapeHtml(r.note)}</div></td>
+    </tr>`).join('');
+  count.textContent = `${visibleSamples.length} of ${samples.length} curated records`;
+  if(!visibleSamples.length) body.innerHTML = '<tr><td colspan="6" style="text-align:center;padding:26px;color:#8b99ac">No sample records match this filter.</td></tr>';
+}
+function csvCell(v){return '"' + String(v ?? '').replace(/"/g,'""') + '"';}
+function exportCsv(){
+  const rows = [
+    ['excel_row','wsSrvCode','gSrvCode','srvBimSw','raw_drug_name','evidence','note'],
+    ...visibleSamples.map(r => [r.row,r.ws,r.g ?? '',r.coverage,r.name,r.issue,r.note])
+  ];
+  const csv = '\uFEFF' + rows.map(row => row.map(csvCell).join(',')).join('\r\n');
+  const blob = new Blob([csv], {type:'text/csv;charset=utf-8;'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = 'tamin_eda_evidence_samples.csv'; a.click();
+  URL.revokeObjectURL(url);
+}
+filter.addEventListener('change',renderSamples);
+search.addEventListener('input',renderSamples);
+document.getElementById('exportBtn').addEventListener('click',exportCsv);
+renderSamples();
+
+// Highlight the navigation item for the section currently in view.
+const navLinks = [...document.querySelectorAll('.side-nav a')];
+const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id));
+    }
+  });
+},{rootMargin:'-25% 0px -65% 0px'});
+sections.forEach(s => observer.observe(s));
+</script>
+</body>
+</html>

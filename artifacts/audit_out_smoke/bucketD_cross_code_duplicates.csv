@@ -1,0 +1,711 @@
+﻿type,ingredients,strength,form,route,pack,n_codes,codes,total_rows,bucket_mix
+true_duplicate_codes(same L2 + same pack),ABEMACICLIB,150mg,TABLET,ORAL,,2,"52919,74082",6,A
+true_duplicate_codes(same L2 + same pack),ABIRATERONE,250mg,TABLET,ORAL,,2,"19011,73979",7,A
+true_duplicate_codes(same L2 + same pack),ACETAMINOPHEN,100mg/1mL,SOLUTION,ORAL,15mL,2,"00003,73895",9,A
+true_duplicate_codes(same L2 + same pack),ACETAMINOPHEN,500mg,CAPSULE,ORAL,,2,"13706,52816",8,A
+true_duplicate_codes(same L2 + same pack),ACETAMINOPHEN,500mg,TABLET,ORAL,,2,"02012,73941",12,A
+true_duplicate_codes(same L2 + same pack),ACETAMINOPHEN / ASA / CAFFEINE,250mg/65mg/250mg,TABLET,ORAL,,2,"17416,73991",4,A
+true_duplicate_codes(same L2 + same pack),ACETAMINOPHEN / ASCORBIC ACID / CHLORPHENIRAMINE / DEXTROMETHORPHAN / PHENYLEPHRINE,,TABLET,ORAL,,2,"73803,53455",3,A
+true_duplicate_codes(same L2 + same pack),ACETAMINOPHEN / CAFFEINE,500mg/65mg,TABLET,ORAL,,2,"12650,73969",12,A
+true_duplicate_codes(same L2 + same pack),ACETAMINOPHEN / CAFFEINE / CHLORPHENIRAMINE / VITAMIN C,200mg/25mg/2.5mg/150mg,CAPSULE,ORAL,,3,"52636,74066,74067",10,A
+true_duplicate_codes(same L2 + same pack),ACETAMINOPHEN / CAFFEINE / IBUPROFEN,325mg/40mg/200mg,CAPSULE,ORAL,,2,"08979,21742",46,A
+true_duplicate_codes(same L2 + same pack),ACETAMINOPHEN / CHLORPHENIRAMINE / DEXTROMETHORPHAN / PHENYLEPHRINE,160mg/1mg/5mg/2.5mg/5mL,SYRUP,ORAL,120mL,2,"50341,73992",3,A
+true_duplicate_codes(same L2 + same pack),ACETAMINOPHEN / CODEINE,300mg/20mg,CAPSULE,ORAL,,2,"52500,25169",4,A
+true_duplicate_codes(same L2 + same pack),ACETAMINOPHEN / IBUPROFEN,500mg/200mg,TABLET,ORAL,,2,"52662,74073",10,A
+true_duplicate_codes(same L2 + same pack),ACETYLCYSTEINE,600mg,TABLET|EFFERV,ORAL,,2,"02369,73946",12,A
+true_duplicate_codes(same L2 + same pack),ACICLOVIR,200mg,TABLET,ORAL,,2,"00021,73896",5,A
+true_duplicate_codes(same L2 + same pack),ACICLOVIR,400mg,TABLET,ORAL,,3,"00023,73897,73898",6,A
+true_duplicate_codes(same L2 + same pack),ADENOSINE,3mg/1mL,INJECTION,PARENTERAL*,2mL,2,"01836,73933",6,A
+true_duplicate_codes(same L2 + same pack),ALENDRONATE,70mg,TABLET|EFFERV,ORAL,,2,"53192,74090",7,A
+true_duplicate_codes(same L2 + same pack),ALPRAZOLAM,1mg,TABLET,ORAL,,2,"01382,73929",4,A
+true_duplicate_codes(same L2 + same pack),ALPRAZOLAM,2mg,TABLET|ER,ORAL,,2,"52892,74081",3,A
+true_duplicate_codes(same L2 + same pack),AMINO ACID,10%,INJECTION,PARENTERAL*,100mL,2,"53310,74095",4,AB
+true_duplicate_codes(same L2 + same pack),AMINO ACID,10%,INJECTION,PARENTERAL*,250mL,2,"00056,19892",4,B
+true_duplicate_codes(same L2 + same pack),AMINO ACID,10%,INJECTION,PARENTERAL*,500mL,2,"20081,52095",4,AB
+true_duplicate_codes(same L2 + same pack),AMINO ACID,5%,INJECTION,PARENTERAL*,500mL,2,"50865,19926",4,B
+true_duplicate_codes(same L2 + same pack),AMLODIPINE / TELMISARTAN,10mg/40mg,TABLET,ORAL,,3,"73781,73850,73843",3,A
+true_duplicate_codes(same L2 + same pack),AMLODIPINE / TELMISARTAN,10mg/80mg,TABLET,ORAL,,3,"73783,73852,73845",3,A
+true_duplicate_codes(same L2 + same pack),AMLODIPINE / TELMISARTAN,5mg/40mg,TABLET,ORAL,,3,"73782,73849,73844",3,A
+true_duplicate_codes(same L2 + same pack),AMLODIPINE / TELMISARTAN,5mg/80mg,TABLET,ORAL,,3,"73784,73848,73846",3,A
+true_duplicate_codes(same L2 + same pack),AMPHOTERICIN B,50mg,INJECTION|LYO|POWDER|RECON_SOLN,PARENTERAL*,,2,"00079,73905",13,A
+true_duplicate_codes(same L2 + same pack),APREMILAST,10mg,TABLET,ORAL,,2,"73792,73856",2,A
+true_duplicate_codes(same L2 + same pack),APREMILAST,20mg,TABLET,ORAL,,4,"53236,73791,73855,53510",8,A
+true_duplicate_codes(same L2 + same pack),APREMILAST,30mg,TABLET,ORAL,,2,"53240,74094",6,A
+true_duplicate_codes(same L2 + same pack),ASA (ACETYLSALICYLIC ACID),81mg,TABLET|DR,ORAL,,2,"50622,73988",7,A
+true_duplicate_codes(same L2 + same pack),ATORVASTATIN,40mg,TABLET,ORAL,,2,"01912,73934",13,A
+true_duplicate_codes(same L2 + same pack),AVIBACTAM / CEFTAZIDIME,2g/0.5g,INJECTION|POWDER,PARENTERAL*,,2,"52547,74076",3,A
+true_duplicate_codes(same L2 + same pack),AZELASTINE / FLUTICASONE,137mcg/50mcg,SPRAY|METERED,NASAL,120dose,2,"52328,73993",5,A
+true_duplicate_codes(same L2 + same pack),AZITHROMYCIN,250mg,TABLET,ORAL,,2,"02110,73942",10,A
+true_duplicate_codes(same L2 + same pack),AZITHROMYCIN,500mg,CAPSULE,ORAL,,2,"02408,73948",8,A
+true_duplicate_codes(same L2 + same pack),AZITHROMYCIN,500mg,TABLET,ORAL,,2,"02407,73947",11,A
+true_duplicate_codes(same L2 + same pack),BARIUM,1g/1mL,SUSPENSION,ORAL,240mL,2,"14399,73971",3,A
+true_duplicate_codes(same L2 + same pack),BECLOMETHASONE,50mcg/1dose,SPRAY,NASAL,,2,"52295,02844",7,A
+true_duplicate_codes(same L2 + same pack),BEHDAIN,37%,SOLUTION,TOPICAL,37%,2,"224724,26464",2,A
+true_duplicate_codes(same L2 + same pack),BEHDAPON N70 SODIUM LAURYL ETHER,70%,PASTE,TOPICAL,,2,"224710,224712",2,A
+true_duplicate_codes(same L2 + same pack),BILASTINE,20mg,TABLET,ORAL,,3,"73789,73859,53442",7,A
+true_duplicate_codes(same L2 + same pack),BIMATOPROST,0.03%,SOLUTION,OPHTHALMIC,5mL,2,"73786,73851",2,A
+true_duplicate_codes(same L2 + same pack),BISMUTH SUBCITRATE EQU. TO BISMUTH OXIDE,120mg,TABLET,ORAL,,2,"00169,52462",7,A
+true_duplicate_codes(same L2 + same pack),BISOPROLOL / HYDROCHLOROTHIAZIDE,2.5mg/6.25mg,TABLET,ORAL,,2,"52730,74077",7,A
+true_duplicate_codes(same L2 + same pack),BISOPROLOL / HYDROCHLOROTHIAZIDE,5mg/6.25mg,TABLET,ORAL,,2,"52731,74074",8,A
+true_duplicate_codes(same L2 + same pack),BOTULINUM A TOXIN 500,,INJECTION|LYO|POWDER|RECON_SOLN,PARENTERAL*,,2,"03623,73994",10,A
+true_duplicate_codes(same L2 + same pack),BRIGATINIB,180mg,TABLET,ORAL,,2,"73788,73854",2,A
+true_duplicate_codes(same L2 + same pack),BRINZOLAMIDE,1%,SUSPENSION,OPHTHALMIC,5mL,2,"01930,73995",3,A
+true_duplicate_codes(same L2 + same pack),BRIVARACETAM,100mg,TABLET,ORAL,,2,"73804,53459",4,A
+true_duplicate_codes(same L2 + same pack),BRIVARACETAM,25mg,TABLET,ORAL,,2,"73805,53460",4,A
+true_duplicate_codes(same L2 + same pack),BSK L-CARNITINE,,SOLUTION,ORAL,10mL,4,"81878,41737,81879,80194",4,A
+true_duplicate_codes(same L2 + same pack),BUDESONIDE,0.25mg/1mL,SUSPENSION,RESPIRATORY,2mL,2,"08889,73996",7,AB
+true_duplicate_codes(same L2 + same pack),BUDESONIDE,0.5mg/1mL,SUSPENSION,RESPIRATORY,2mL,2,"52306,73997",5,AB
+true_duplicate_codes(same L2 + same pack),BUDESONIDE,64mcg/1dose,SPRAY,NASAL,,2,"08209,74062",13,AB
+true_duplicate_codes(same L2 + same pack),BUSULFAN,6mg/1mL,INJECTION,PARENTERAL*,10mL,2,"06700,73956",6,AB
+true_duplicate_codes(same L2 + same pack),CABOZANTINIB -MALATE),20mg,TABLET,ORAL,,2,"52951,74086",5,A
+true_duplicate_codes(same L2 + same pack),CABOZANTINIB -MALATE),40mg,TABLET,ORAL,,3,"73815,53156,73871",3,A
+true_duplicate_codes(same L2 + same pack),CABOZANTINIB -MALATE),60mg,TABLET,ORAL,,2,"52847,74075",4,A
+true_duplicate_codes(same L2 + same pack),CALCIUM CARBONATE,500mg,TABLET,ORAL,,2,"50253,81909",3,A
+true_duplicate_codes(same L2 + same pack),CARBAMAZEPINE,100mg/5mL,SUSPENSION,ORAL,150mL,2,"73822,73879",2,A
+true_duplicate_codes(same L2 + same pack),CARBAMAZEPINE,400mg,TABLET|ER,ORAL,,2,"01420,73930",7,AB
+true_duplicate_codes(same L2 + same pack),CARVEDILOL,12.5mg,TABLET,ORAL,,2,"01924,73935",8,A
+true_duplicate_codes(same L2 + same pack),CARVEDILOL,6.25mg,TABLET,ORAL,,2,"02475,73949",10,A
+true_duplicate_codes(same L2 + same pack),CEFIXIME,200mg,TABLET,ORAL,,2,"00226,73906",6,A
+true_duplicate_codes(same L2 + same pack),CEFIXIME,400mg,TABLET,ORAL,,2,"52222,73904",8,A
+true_duplicate_codes(same L2 + same pack),CEFUROXIME,250mg,TABLET,ORAL,,2,"02031,73998",3,A
+true_duplicate_codes(same L2 + same pack),CELECOXIB,200mg,CAPSULE,ORAL,,2,"01932,73936",16,A
+true_duplicate_codes(same L2 + same pack),CHLORAMPHENICOL,0.5%,SOLUTION,OPHTHALMIC,10mL,2,"00264,74000",4,A
+true_duplicate_codes(same L2 + same pack),CILOSTAZOL,100mg,TABLET,ORAL,,2,"06453,73955",5,A
+true_duplicate_codes(same L2 + same pack),CINACALCET,30mg,TABLET,ORAL,,2,"08066,73962",7,A
+true_duplicate_codes(same L2 + same pack),CIPROFLOXACIN,0.3%,SOLUTION,OPHTHALMIC,10mL,2,"00297,74001",3,A
+true_duplicate_codes(same L2 + same pack),CISPLATIN,1mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,50mL,2,"11868,73967",5,A
+true_duplicate_codes(same L2 + same pack),CLINDAMYCIN,150mg/1mL,INJECTION,PARENTERAL*,2mL,3,"01947,73938,73939",8,A
+true_duplicate_codes(same L2 + same pack),CLOBAZAM,2.5mg/1mL,SUSPENSION,ORAL,120mL,2,"53342,74096",4,A
+true_duplicate_codes(same L2 + same pack),CYCLOPHOSPHAMIDE,200mg/1mL,INJECTION,PARENTERAL*,2.5mL,2,"53358,74102",4,A
+true_duplicate_codes(same L2 + same pack),CYCLOPHOSPHAMIDE,200mg/1mL,INJECTION,PARENTERAL*,5mL,2,"53359,74101",4,A
+true_duplicate_codes(same L2 + same pack),CYCLOPHOSPHAMIDE,50mg,TABLET,ORAL,,4,"00369,74002,74004,74003",8,A
+true_duplicate_codes(same L2 + same pack),DANTROLENE,120mg,INJECTION|POWDER,PARENTERAL*,,2,"73829,73885",2,A
+true_duplicate_codes(same L2 + same pack),DBN L-CARNITINE,,SOLUTION,ORAL,25mL,2,"44015,44016",2,A
+true_duplicate_codes(same L2 + same pack),DESLORATADINE,2.5mg/5mL,SYRUP,ORAL,120mL,3,"52148,74007,74006",11,A
+true_duplicate_codes(same L2 + same pack),DESLORATADINE,5mg,TABLET,ORAL,,2,"52136,74008",15,A
+true_duplicate_codes(same L2 + same pack),DEXLANSOPRAZOLE,30mg,CAPSULE|DR,ORAL,,3,"73801,53446,73866",3,A
+true_duplicate_codes(same L2 + same pack),DEXLANSOPRAZOLE,60mg,CAPSULE|DR,ORAL,,3,"73799,53447,73864",3,A
+true_duplicate_codes(same L2 + same pack),DEXPANTHENOL,5%,CREAM,TOPICAL,30g,2,"00403,73907",6,A
+true_duplicate_codes(same L2 + same pack),DICLOFENAC,100mg,SUPPOSITORY,RECTAL,,2,"00427,73908",7,A
+true_duplicate_codes(same L2 + same pack),DICLOFENAC,50mg,SUPPOSITORY,RECTAL,,2,"00428,73909",6,A
+true_duplicate_codes(same L2 + same pack),DILTIAZEM,2%,GEL,TOPICAL,30g,2,"19431,73982",3,A
+true_duplicate_codes(same L2 + same pack),DONEPEZIL / MEMANTINE,10mg/14mg,CAPSULE|ER,ORAL,,3,"73797,73862,73873",3,A
+true_duplicate_codes(same L2 + same pack),DONEPEZIL / MEMANTINE,10mg/21mg,CAPSULE|ER,ORAL,,2,"73798,73863",2,A
+true_duplicate_codes(same L2 + same pack),DONEPEZIL / MEMANTINE,10mg/28mg,CAPSULE|ER,ORAL,,3,"73800,73865,73872",3,A
+true_duplicate_codes(same L2 + same pack),DONEPEZIL / MEMANTINE,10mg/7mg,CAPSULE|ER,ORAL,,2,"73796,73861",2,A
+true_duplicate_codes(same L2 + same pack),DOXEPIN,25mg,CAPSULE,ORAL,,2,"00471,73910",3,A
+true_duplicate_codes(same L2 + same pack),DOXORUBICIN,2mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,25mL,2,"15971,73974",9,A
+true_duplicate_codes(same L2 + same pack),DOXORUBICIN,2mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,5mL,3,"15970,74010,74009",9,A
+true_duplicate_codes(same L2 + same pack),DOXYCYCLINE,100mg,CAPSULE,ORAL,,2,"52474,00474",7,AB
+true_duplicate_codes(same L2 + same pack),DUPILUMAB,150mg/1mL,INJECTION,PARENTERAL*,2mL,2,"73819,73876",2,A
+true_duplicate_codes(same L2 + same pack),DUTASTERIDE / TAMSULOSIN,0.5mg/0.4mg,CAPSULE,ORAL,,2,"52448,52449",5,AB
+true_duplicate_codes(same L2 + same pack),EFAVIRENZ / EMTRICITABINE / TENOFOVIR DISOPROXIL,200mg/300mg/600mg,TABLET,ORAL,,2,"51351,73899",6,A
+true_duplicate_codes(same L2 + same pack),ELACESTRANT,345mg,TABLET,ORAL,,2,"73821,73878",2,A
+true_duplicate_codes(same L2 + same pack),EMPAGLIFLOZIN / LINAGLIPTIN / METFORMIN,10mg/5mg/1000mg,TABLET|ER,ORAL,,2,"52840,74069",9,A
+true_duplicate_codes(same L2 + same pack),EMPAGLIFLOZIN / LINAGLIPTIN / METFORMIN,5mg/2.5mg/1000mg,TABLET|ER,ORAL,,2,"52839,74068",9,A
+true_duplicate_codes(same L2 + same pack),ENFORTUMAB VEDOTIN,30mg,INJECTION|POWDER|RECON_SOLN,PARENTERAL*,,2,"73839,73892",2,A
+true_duplicate_codes(same L2 + same pack),EPHEDRINE,50mg/1mL,INJECTION,PARENTERAL*,1mL,2,"50280,00486",2,A
+true_duplicate_codes(same L2 + same pack),EPINEPHRINE / LIDOCAINE,20mg/12.5mcg/1mL,INJECTION,PARENTERAL*,1.8mL,2,"51485,73901",6,A
+true_duplicate_codes(same L2 + same pack),EPOETIN 4000,,INJECTION,PARENTERAL*,0.5mL,2,"52626,52623",6,A
+true_duplicate_codes(same L2 + same pack),ERLOTINIB,100mg,TABLET,ORAL,,2,"14887,73972",8,A
+true_duplicate_codes(same L2 + same pack),ERLOTINIB,150mg,TABLET,ORAL,,2,"06154,73954",11,A
+true_duplicate_codes(same L2 + same pack),ESOMEPRAZOLE,10mg,GRANULE|DR,ORAL,,2,"52085,74011",16,A
+true_duplicate_codes(same L2 + same pack),ESOMEPRAZOLE,2.5mg,GRANULE|DR,ORAL,,2,"52675,74078",3,A
+true_duplicate_codes(same L2 + same pack),ESOMEPRAZOLE,20mg,CAPSULE|DR,ORAL,,2,"53315,13973",19,A
+true_duplicate_codes(same L2 + same pack),ESOMEPRAZOLE,40mg,CAPSULE|DR,ORAL,,2,"52757,13974",26,A
+true_duplicate_codes(same L2 + same pack),ESOMEPRAZOLE,5mg,GRANULE|DR,ORAL,,2,"52188,74060",10,A
+true_duplicate_codes(same L2 + same pack),ESOMEPRAZOLE / NAPROXEN,20mg/375mg,TABLET|DR,ORAL,,2,"53294,74109",4,A
+true_duplicate_codes(same L2 + same pack),ESOMEPRAZOLE / NAPROXEN,20mg/500mg,TABLET|DR,ORAL,,2,"53295,74098",5,A
+true_duplicate_codes(same L2 + same pack),EVEROLIMUS,10mg,TABLET,ORAL,,2,"17253,73977",6,A
+true_duplicate_codes(same L2 + same pack),FERROUS,,SOLUTION,ORAL,15mL,2,"87562,82271",2,A
+true_duplicate_codes(same L2 + same pack),FERROUS,50mg,TABLET,ORAL,,2,"41507,82273",2,A
+true_duplicate_codes(same L2 + same pack),FLUOCINOLONE ACETONIDE,0.025%,OINTMENT,TOPICAL,15g,2,"00545,73911",4,A
+true_duplicate_codes(same L2 + same pack),FLUTICASONE,125mcg/1dose,INHALANT,RESPIRATORY,,3,"02711,74012,01889",8,A
+true_duplicate_codes(same L2 + same pack),FLUTICASONE,250mcg/1dose,INHALANT,RESPIRATORY,,2,"02710,74013",6,A
+true_duplicate_codes(same L2 + same pack),FLUTICASONE,50mcg,SPRAY,NASAL,,4,"17124,52343,52149,51941",15,A
+true_duplicate_codes(same L2 + same pack),FLUTICASONE,50mcg/1dose,INHALANT,RESPIRATORY,,2,"02053,74014",4,A
+true_duplicate_codes(same L2 + same pack),FLUTICASONE / SALMETEROL,25mcg/125mcg/1dose,AEROSOL|METERED,RESPIRATORY,120dose,2,"04795,74044",17,AB
+true_duplicate_codes(same L2 + same pack),FLUTICASONE / SALMETEROL,25mcg/250mcg/1dose,AEROSOL|METERED,RESPIRATORY,120dose,3,"04927,74046,74045",16,AB
+true_duplicate_codes(same L2 + same pack),FLUTICASONE / SALMETEROL,25mcg/50mcg/1dose,AEROSOL|METERED,RESPIRATORY,120dose,2,"04793,74047",12,AB
+true_duplicate_codes(same L2 + same pack),FOLLITROPIN ALFA 600,,INJECTION,PARENTERAL*,0.25mL,2,"73824,73881",2,A
+true_duplicate_codes(same L2 + same pack),FORMOTEROL,12mcg/1dose,AEROSOL|METERED,RESPIRATORY,,2,"11114,51890",5,A
+true_duplicate_codes(same L2 + same pack),FORTE E L-CARNITINE,,LIQUID,ORAL,10mL,2,"42136,44007",2,A
+true_duplicate_codes(same L2 + same pack),FUSIDIC ACID,2%,CREAM,TOPICAL,15g,2,"51925,74015",4,A
+true_duplicate_codes(same L2 + same pack),FUSIDIC ACID / HYDROCORTISONE,2%/1%,CREAM,TOPICAL,15g,3,"73808,73868,53423",4,A
+true_duplicate_codes(same L2 + same pack),GEFITINIB,250mg,TABLET,ORAL,,3,"08108,74017,74016",4,A
+true_duplicate_codes(same L2 + same pack),HYDRALAZINE,10mg,TABLET,ORAL,,2,"00631,73912",6,A
+true_duplicate_codes(same L2 + same pack),HYDRALAZINE,25mg,TABLET,ORAL,,2,"00633,73913",7,A
+true_duplicate_codes(same L2 + same pack),HYDRALAZINE,50mg,TABLET,ORAL,,2,"00634,73914",4,A
+true_duplicate_codes(same L2 + same pack),IBRUTINIB,140mg,CAPSULE,ORAL,,2,"50769,74020",11,A
+true_duplicate_codes(same L2 + same pack),IBUPROFEN,200mg,TABLET,ORAL,,3,"21978,74021,00658",14,A
+true_duplicate_codes(same L2 + same pack),IBUPROFEN,400mg,TABLET,ORAL,,3,"21979,73984,00659",17,A
+true_duplicate_codes(same L2 + same pack),IBUPROFEN / METHOCARBAMOL,200mg/500mg,TABLET,ORAL,,2,"53038,74087",9,A
+true_duplicate_codes(same L2 + same pack),INDAPAMIDE,1.5mg,TABLET|ER,ORAL,,2,"05637,73950",11,A
+true_duplicate_codes(same L2 + same pack),INDOMETHACIN,100mg,SUPPOSITORY,RECTAL,,2,"00668,73915",6,A
+true_duplicate_codes(same L2 + same pack),INOTUZUMAB OZOGAMICIN,0.9mg,INJECTION|LYO|POWDER|RECON_SOLN,PARENTERAL*,,2,"73828,73884",2,A
+true_duplicate_codes(same L2 + same pack),INTERFERON BETA-1A 12000000,,INJECTION,PARENTERAL*,0.5mL,2,"02666,51988",13,AB
+true_duplicate_codes(same L2 + same pack),IOPAMIDOL,370mg/1mL,INJECTION,PARENTERAL*,50mL,2,"09940,73965",6,A
+true_duplicate_codes(same L2 + same pack),IRINOTECAN,20mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,15mL,2,"18556,73978",4,AB
+true_duplicate_codes(same L2 + same pack),IRINOTECAN,20mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,2mL,2,"02089,74058",10,AB
+true_duplicate_codes(same L2 + same pack),IRINOTECAN,20mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,5mL,2,"02090,74059",11,AB
+true_duplicate_codes(same L2 + same pack),ISOFLURANE,100%,INHALANT,RESPIRATORY,100mL,2,"01943,73937",8,A
+true_duplicate_codes(same L2 + same pack),ISOTRETINOIN,10mg,CAPSULE,ORAL,,2,"12056,53031",7,A
+true_duplicate_codes(same L2 + same pack),IVERMECTIN,6mg,TABLET,ORAL,,2,"51473,73900",4,A
+true_duplicate_codes(same L2 + same pack),JALINOUS VITAMIN E SOFTGEL ORAL,100IU,,,,2,"43852,84588",2,A
+true_duplicate_codes(same L2 + same pack),KETOCONAZOLE,2%,SHAMPOO,TOPICAL,100mL,2,"07468,73959",5,A
+true_duplicate_codes(same L2 + same pack),L-CARNITINE,,LIQUID,ORAL,10mL,2,"40707,40883",2,A
+true_duplicate_codes(same L2 + same pack),L-CARNITINE,,SOLUTION,ORAL,10mL,4,"82792,82793,40615,82794",4,A
+true_duplicate_codes(same L2 + same pack),L-CARNITINE,250mg,TABLET,ORAL,,2,"00220,82795",4,A
+true_duplicate_codes(same L2 + same pack),L-CARNITINE,500mg,TABLET,ORAL,,2,"82796,82798",2,A
+true_duplicate_codes(same L2 + same pack),LABETALOL,5mg/1mL,INJECTION,PARENTERAL*,20mL,2,"08004,73961",8,A
+true_duplicate_codes(same L2 + same pack),LEVETIRACETAM,500mg,TABLET,ORAL,,2,"05977,73952",16,A
+true_duplicate_codes(same L2 + same pack),LEVOTHYROXINE,20mcg/1mL,SOLUTION,ORAL,100mL,2,"73817,73874",2,A
+true_duplicate_codes(same L2 + same pack),LINACLOTIDE,145mcg,CAPSULE,ORAL,,2,"50833,74022",5,AB
+true_duplicate_codes(same L2 + same pack),LINACLOTIDE,290mcg,CAPSULE,ORAL,,2,"52508,74063",4,A
+true_duplicate_codes(same L2 + same pack),LINACLOTIDE,72mcg,CAPSULE,ORAL,,3,"73802,53263,73867",3,A
+true_duplicate_codes(same L2 + same pack),LINEZOLID,2mg/1mL,INJECTION,PARENTERAL*,300mL,2,"50114,73987",6,A
+true_duplicate_codes(same L2 + same pack),LIPID INFUSION,10%,INJECTION,PARENTERAL*,500mL,2,"01165,53067",7,A
+true_duplicate_codes(same L2 + same pack),LIPID INFUSION,20%,INJECTION,PARENTERAL*,500mL,2,"51286,50001",5,AB
+true_duplicate_codes(same L2 + same pack),LOTEPREDNOL / TOBRAMYCIN,0.3%/0.5%,SUSPENSION,OPHTHALMIC,5mL,2,"52317,74054",4,A
+true_duplicate_codes(same L2 + same pack),MACITENTAN,10mg,TABLET,ORAL,,2,"52255,74023",6,A
+true_duplicate_codes(same L2 + same pack),MAPROTILINE,25mg,TABLET,ORAL,,2,"00783,73916",3,A
+true_duplicate_codes(same L2 + same pack),MAPROTILINE,75mg,TABLET,ORAL,,2,"00784,73917",4,A
+true_duplicate_codes(same L2 + same pack),MAVACAMTEN,2.5mg,CAPSULE,ORAL,,2,"73807,53477",2,A
+true_duplicate_codes(same L2 + same pack),MAVACAMTEN,5mg,CAPSULE,ORAL,,2,"73813,53478",2,A
+true_duplicate_codes(same L2 + same pack),MEMANTINE,14mg,CAPSULE|ER,ORAL,,2,"51380,74071",4,A
+true_duplicate_codes(same L2 + same pack),MEMANTINE,21mg,CAPSULE|ER,ORAL,,2,"51644,74072",4,A
+true_duplicate_codes(same L2 + same pack),MENINGOCOCCAL VACCINE ACYW-135,,INJECTION,PARENTERAL*,0.5mL,2,"21258,74024",5,A
+true_duplicate_codes(same L2 + same pack),MEPIVACAINE,3%,INJECTION,PARENTERAL*,1.7mL,2,"73780,73842",2,A
+true_duplicate_codes(same L2 + same pack),MESALAZINE,1g/100mL,ENEMA,RECTAL,,2,"52146,74025",3,A
+true_duplicate_codes(same L2 + same pack),METFORMIN,500mg,TABLET,ORAL,,2,"00817,73918",24,A
+true_duplicate_codes(same L2 + same pack),METHIMAZOLE,5mg,TABLET,ORAL,,2,"00821,73919",4,A
+true_duplicate_codes(same L2 + same pack),METHOTREXATE,2.5mg,TABLET,ORAL,,3,"00824,73814,53486",12,A
+true_duplicate_codes(same L2 + same pack),METHOTREXATE,25mg/1mL,INJECTION,PARENTERAL*,2mL,2,"52824,02158",9,A
+true_duplicate_codes(same L2 + same pack),METHYLPHENIDATE,20mg,TABLET|ER,ORAL,,2,"07991,74026",3,A
+true_duplicate_codes(same L2 + same pack),METRONIDAZOLE,500mg,TABLET,ORAL,,2,"51656,73902",8,A
+true_duplicate_codes(same L2 + same pack),MOMETASONE FUROATE,0.05%,SPRAY,NASAL,15mL,2,"22333,74027",8,A
+true_duplicate_codes(same L2 + same pack),MOMETASONE FUROATE,0.05%,SPRAY,NASAL,20mL,2,"21807,74028",5,A
+true_duplicate_codes(same L2 + same pack),MONTELUKAST,10mg,TABLET,ORAL,,2,"06043,73953",13,A
+true_duplicate_codes(same L2 + same pack),MONTELUKAST,4mg,GRANULE,ORAL,,2,"09448,73964",6,A
+true_duplicate_codes(same L2 + same pack),MULTIVITAMIN,,INJECTION|LYO|POWDER|RECON_SOLN,PARENTERAL*,10mL,2,"14202,74029",4,AB
+true_duplicate_codes(same L2 + same pack),MULTIVITAMIN,,SOLUTION,ORAL,15mL,2,"40229,81415",2,A
+true_duplicate_codes(same L2 + same pack),MULTIVITAMIN,,SOLUTION,ORAL,30mL,2,"83003,83024",2,A
+true_duplicate_codes(same L2 + same pack),MUPIROCIN,2%,OINTMENT,TOPICAL,15g,2,"00875,73920",7,A
+true_duplicate_codes(same L2 + same pack),NALOXONE / TILIDINE,100mg/8mg,TABLET|ER,ORAL,,2,"73820,73877",2,A
+true_duplicate_codes(same L2 + same pack),NAPROXEN,250mg,TABLET,ORAL,,2,"00889,73921",7,A
+true_duplicate_codes(same L2 + same pack),NAPROXEN,500mg,TABLET|DR,ORAL,,2,"01606,73931",8,A
+true_duplicate_codes(same L2 + same pack),NAPROXEN,750mg,TABLET|ER,ORAL,,2,"53598,53489",4,A
+true_duplicate_codes(same L2 + same pack),NILOTINIB,200mg,CAPSULE,ORAL,,2,"12273,73968",14,A
+true_duplicate_codes(same L2 + same pack),OCTREOTIDE,20mg,INJECTION|ER|POWDER|RECON_SUSP|SUSP,PARENTERAL*,,2,"02391,74030",8,A
+true_duplicate_codes(same L2 + same pack),OMAVELOXOLONE,50mg,CAPSULE,ORAL,,2,"73818,73875",2,A
+true_duplicate_codes(same L2 + same pack),ONDANSETRON,4mg,TABLET|ODT,ORAL,,2,"52024,74031",6,A
+true_duplicate_codes(same L2 + same pack),OPIPRAMOL,50mg,TABLET,ORAL,,2,"73787,73853",2,A
+true_duplicate_codes(same L2 + same pack),ORLISTAT,120mg,CAPSULE,ORAL,,2,"02283,73943",12,A
+true_duplicate_codes(same L2 + same pack),OXAZEPAM,10mg,TABLET,ORAL,,2,"00934,73922",3,A
+true_duplicate_codes(same L2 + same pack),OXYCODONE,20mg,TABLET|ER,ORAL,,2,"20629,W0629",3,AB
+true_duplicate_codes(same L2 + same pack),PALBOCICLIB,100mg,CAPSULE,ORAL,,2,"52722,74070",12,A
+true_duplicate_codes(same L2 + same pack),PALBOCICLIB,125mg,CAPSULE,ORAL,,2,"50712,74033",13,A
+true_duplicate_codes(same L2 + same pack),PANTOPRAZOLE,40mg,INJECTION|LYO|POWDER|RECON_SOLN,PARENTERAL*,,3,"02336,73944,73945",20,A
+true_duplicate_codes(same L2 + same pack),PAROXETINE,20mg,TABLET,ORAL,,2,"05932,52184",12,A
+true_duplicate_codes(same L2 + same pack),PHENAZOPYRIDINE,100mg,TABLET,ORAL,,2,"00976,74035",5,A
+true_duplicate_codes(same L2 + same pack),PHENYLEPHRINE,0.25%,SPRAY,NASAL,15mL,2,"51877,74036",4,A
+true_duplicate_codes(same L2 + same pack),PHENYLEPHRINE,0.5%,SPRAY,NASAL,15mL,2,"51878,74037",4,A
+true_duplicate_codes(same L2 + same pack),PILOCARPINE,1.25%,SOLUTION,OPHTHALMIC,5mL,2,"53368,74097",3,A
+true_duplicate_codes(same L2 + same pack),PIRFENIDONE,200mg,TABLET,ORAL,,2,"24097,73986",8,A
+true_duplicate_codes(same L2 + same pack),PNC,100%,POWDER,ORAL,1kg,2,"85410,80782",2,A
+true_duplicate_codes(same L2 + same pack),PNC L-CARNITINE,,SOLUTION,ORAL,10mL,2,"87769,87773",2,A
+true_duplicate_codes(same L2 + same pack),POLATUZUMAB VEDOTIN,140mg,INJECTION|LYO|POWDER|RECON_SOLN,PARENTERAL*,,2,"73823,73880",2,A
+true_duplicate_codes(same L2 + same pack),POSACONAZOLE,40mg/1mL,SUSPENSION,ORAL,105mL,2,"50722,74038",4,A
+true_duplicate_codes(same L2 + same pack),POVIDONE IODINE,10%,SOLUTION,TOPICAL,60mL,2,"01040,73923",8,A
+true_duplicate_codes(same L2 + same pack),PREGABALIN,150mg,CAPSULE,ORAL,,2,"07928,73960",12,A
+true_duplicate_codes(same L2 + same pack),PROPOFOL,10mg/1mL,INJECTION|EMUL,PARENTERAL*,20mL,2,"01653,73932",10,A
+true_duplicate_codes(same L2 + same pack),PROPOFOL,10mg/1mL,INJECTION|EMUL,PARENTERAL*,50mL,2,"01951,73940",9,A
+true_duplicate_codes(same L2 + same pack),PROPRANOLOL,20mg,TABLET,ORAL,,2,"07066,73958",5,A
+true_duplicate_codes(same L2 + same pack),PROPRANOLOL,40mg,TABLET,ORAL,,2,"01068,73924",5,A
+true_duplicate_codes(same L2 + same pack),PVL,100%,POWDER,ORAL,400g,2,"85426,83651",2,A
+true_duplicate_codes(same L2 + same pack),QUETIAPINE,200mg,TABLET,ORAL,,2,"05928,73951",7,A
+true_duplicate_codes(same L2 + same pack),QUETIAPINE,25mg,TABLET,ORAL,,2,"06743,73957",11,A
+true_duplicate_codes(same L2 + same pack),RAMELTEON,8mg,TABLET,ORAL,,2,"73795,73860",2,A
+true_duplicate_codes(same L2 + same pack),RANOLAZINE,500mg,TABLET|ER,ORAL,,2,"13980,73970",15,A
+true_duplicate_codes(same L2 + same pack),RUFINAMIDE,200mg,TABLET,ORAL,,2,"73841,73894",2,A
+true_duplicate_codes(same L2 + same pack),SACUBITRIL / VALSARTAN,24mg/26mg,TABLET,ORAL,,3,"50702,74040,74039",15,A
+true_duplicate_codes(same L2 + same pack),SACUBITRIL / VALSARTAN,49mg/51mg,TABLET,ORAL,,2,"51005,74041",14,A
+true_duplicate_codes(same L2 + same pack),SACUBITRIL / VALSARTAN,97mg/103mg,TABLET,ORAL,,2,"52234,74042",15,A
+true_duplicate_codes(same L2 + same pack),SALBUTAMOL,2.5mg/2.5mL,SOLUTION,RESPIRATORY,,2,"09897,74043",5,A
+true_duplicate_codes(same L2 + same pack),SELEGILINE,5mg,TABLET,ORAL,,2,"01121,73925",4,AB
+true_duplicate_codes(same L2 + same pack),SELENIUM,200mcg,TABLET,ORAL,,2,"87760,83790",2,A
+true_duplicate_codes(same L2 + same pack),SELEXIPAG,400mcg,TABLET,ORAL,,2,"73785,73847",2,A
+true_duplicate_codes(same L2 + same pack),SEMAGLUTIDE,2mg/1.5mL,INJECTION,PARENTERAL*,,3,"73840,53483,73893",6,A
+true_duplicate_codes(same L2 + same pack),SEMAGLUTIDE,2mg/3mL,INJECTION,PARENTERAL*,,3,"73835,73890,53481",3,A
+true_duplicate_codes(same L2 + same pack),SEMAGLUTIDE,4mg/3mL,INJECTION,PARENTERAL*,,3,"73836,53482,73891",9,A
+true_duplicate_codes(same L2 + same pack),SILDENAFIL,100mg,TABLET,ORAL,,2,"01780,74056",14,A
+true_duplicate_codes(same L2 + same pack),SILDENAFIL,50mg,TABLET,ORAL,,2,"01781,74057",11,A
+true_duplicate_codes(same L2 + same pack),SILODOSIN,4mg,CAPSULE,ORAL,,3,"73793,53408,73857",3,A
+true_duplicate_codes(same L2 + same pack),SILODOSIN,8mg,CAPSULE,ORAL,,3,"73794,53409,73858",3,A
+true_duplicate_codes(same L2 + same pack),SINA CURCUMIN SOFTGEL ORAL,40mg,,,,2,"92231,94762",2,A
+true_duplicate_codes(same L2 + same pack),SIPONIMOD,0.25mg,TABLET,ORAL,,2,"53157,74092",5,A
+true_duplicate_codes(same L2 + same pack),SIPONIMOD,1mg,TABLET,ORAL,,2,"53158,74091",4,A
+true_duplicate_codes(same L2 + same pack),SIROLIMUS,1mg,TABLET,ORAL,,2,"04022,74048",4,AB
+true_duplicate_codes(same L2 + same pack),SODIUM BICARBONATE,8.4%,INJECTION,PARENTERAL*,10mL,2,"51939,73903",2,A
+true_duplicate_codes(same L2 + same pack),SUGAMMADEX,100mg/1mL,INJECTION,PARENTERAL*,2mL,2,"51961,74049",4,A
+true_duplicate_codes(same L2 + same pack),SULFACETAMIDE,10%,SOLUTION,OPHTHALMIC,10mL,2,"01180,73926",4,A
+true_duplicate_codes(same L2 + same pack),SULFACETAMIDE,20%,SOLUTION,OPHTHALMIC,10mL,2,"01181,74050",4,A
+true_duplicate_codes(same L2 + same pack),TACROLIMUS,0.5mg,CAPSULE,ORAL,,2,"05804,74051",8,AB
+true_duplicate_codes(same L2 + same pack),TACROLIMUS,1mg,CAPSULE,ORAL,,2,"02083,74052",9,AB
+true_duplicate_codes(same L2 + same pack),TACROLIMUS,5mg,CAPSULE,ORAL,,2,"02084,74053",4,A
+true_duplicate_codes(same L2 + same pack),TENECTEPLASE,25mg,INJECTION|POWDER,PARENTERAL*,,2,"73825,73882",2,A
+true_duplicate_codes(same L2 + same pack),TERIFLUNOMIDE,14mg,TABLET,ORAL,,2,"22698,73985",6,A
+true_duplicate_codes(same L2 + same pack),TERIFLUNOMIDE,7mg,TABLET,ORAL,,2,"52932,74080",2,A
+true_duplicate_codes(same L2 + same pack),THALIDOMIDE,100mg,CAPSULE,ORAL,,2,"21850,74065",3,A
+true_duplicate_codes(same L2 + same pack),TIRZEPATIDE,2.5mg/0.5mL,INJECTION,PARENTERAL*,,3,"73833,53506,73889",7,A
+true_duplicate_codes(same L2 + same pack),TIRZEPATIDE,5mg/0.5mL,INJECTION,PARENTERAL*,,3,"73832,53507,73888",7,A
+true_duplicate_codes(same L2 + same pack),TIRZEPATIDE,7.5mg/0.5mL,INJECTION,PARENTERAL*,,3,"73831,53508,73887",7,A
+true_duplicate_codes(same L2 + same pack),TOLVAPTAN,15mg,TABLET,ORAL,,2,"53155,74089",4,A
+true_duplicate_codes(same L2 + same pack),TORSEMIDE,100mg,TABLET,ORAL,,2,"53392,74111",2,A
+true_duplicate_codes(same L2 + same pack),TORSEMIDE,10mg,TABLET,ORAL,,2,"53390,74112",2,A
+true_duplicate_codes(same L2 + same pack),TORSEMIDE,20mg,TABLET,ORAL,,2,"53391,74110",2,A
+true_duplicate_codes(same L2 + same pack),TORSEMIDE,5mg,TABLET,ORAL,,2,"53389,74113",2,A
+true_duplicate_codes(same L2 + same pack),TRANEXAMIC ACID,500mg,TABLET,ORAL,,2,"02106,74055",3,A
+true_duplicate_codes(same L2 + same pack),TRIAMCINOLONE NN,1mg/2.5mg/100000/1g,OINTMENT,TOPICAL,15g,2,"01251,73927",4,A
+true_duplicate_codes(same L2 + same pack),TRIPTORELIN,11.25mg,INJECTION|ER|LYO|POWDER|RECON_SUSP|SUSP,PARENTERAL*,,2,"51937,14735",7,A
+true_duplicate_codes(same L2 + same pack),TROSPIUM / XANOMELINE,100mg/20mg,CAPSULE,ORAL,,2,"73811,73869",2,A
+true_duplicate_codes(same L2 + same pack),UPADACITINIB,15mg,TABLET|ER,ORAL,,2,"53370,74099",5,A
+true_duplicate_codes(same L2 + same pack),VALACYCLOVIR,1000mg,TABLET,ORAL,,2,"10064,73966",8,A
+true_duplicate_codes(same L2 + same pack),VALACYCLOVIR,500mg,TABLET,ORAL,,2,"09161,73963",8,A
+true_duplicate_codes(same L2 + same pack),VENLAFAXINE,37.5mg,CAPSULE|ER,ORAL,,2,"16035,73975",6,A
+true_duplicate_codes(same L2 + same pack),VIGABATRIN,500mg,POWDER|RECON_SOLN,ORAL,,2,"73830,73886",2,A
+true_duplicate_codes(same L2 + same pack),VITAMIN A+D,,SOLUTION,ORAL,15mL,2,"43455,81497",2,A
+true_duplicate_codes(same L2 + same pack),VITAMIN C+ZINC,,CAPSULE,ORAL,,2,"84132,87059",2,A
+true_duplicate_codes(same L2 + same pack),VITAMIN C+ZINC,,POWDER,ORAL,1.3g,2,"84134,85669",2,A
+true_duplicate_codes(same L2 + same pack),VITAMIN D3,1000IU,CAPSULE,ORAL,,2,"84177,85901",2,A
+true_duplicate_codes(same L2 + same pack),VITAMIN D3,400IU,SOLUTION,ORAL,30mL,2,"41234,41091",2,A
+true_duplicate_codes(same L2 + same pack),VITAMIN E,10IU,SOLUTION,ORAL,30mL,2,"41103,41228",2,A
+true_duplicate_codes(same L2 + same pack),VONOPRAZAN,10mg,TABLET,ORAL,,4,"53384,74106,74107,74108",7,A
+true_duplicate_codes(same L2 + same pack),VONOPRAZAN,20mg,TABLET,ORAL,,4,"53385,74103,74104,74105",7,A
+true_duplicate_codes(same L2 + same pack),ZINC OXIDE,25%,OINTMENT,TOPICAL,30g,2,"01316,73928",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",ABACAVIR,20mg/1mL,SOLUTION,ORAL,240mL|60mL,2,"24746,53530",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",ACETAMINOPHEN,10mg/1mL,INJECTION,PARENTERAL*,100mL|10mL|50mL,3,"52989,14254,14495",16,A
+"pack_level_split(same L2, different pack - may be IDL design)",ACETAMINOPHEN,120mg/5mL,SOLUTION,ORAL,120mL|60mL,2,"21791,00004",12,A
+"pack_level_split(same L2, different pack - may be IDL design)",ACETAMINOPHEN / CHLORPHENIRAMINE / DEXTROMETHORPHAN / PHENYLEPHRINE,160mg/1mg/5mg/2.5mg/5mL,SYRUP,ORAL,120mL|200mL|60mL,4,"50341,73992,50378,51915",8,AB
+"pack_level_split(same L2, different pack - may be IDL design)",ACETAMINOPHEN / DIPHENHYDRAMINE / PHENYLEPHRINE,160mg/12.5mg/2.5mg/5mL,SYRUP,ORAL,120mL|200mL|60mL,3,"52273,52274,21832",16,A
+"pack_level_split(same L2, different pack - may be IDL design)",ACETAMINOPHEN / GUAIFENESIN / PHENYLEPHRINE,125mg/50mg/2.5mg/5mL,SYRUP,ORAL,120mL|200mL|60mL,3,"22078,52271,52665",9,A
+"pack_level_split(same L2, different pack - may be IDL design)",ACETYLCYSTEINE,200mg/1mL,INJECTION,PARENTERAL*,10mL|1mL,2,"53728,51914",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",ACICLOVIR,5%,CREAM,TOPICAL,10g|15g,2,"00024,52881",8,A
+"pack_level_split(same L2, different pack - may be IDL design)",ADALIMUMAB,50mg/1mL,INJECTION,PARENTERAL*,0.4mL|0.8mL,2,"52035,16164",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",ADAPALENE / BENZOYL PEROXIDE,0.1%/2.5%,GEL,TOPICAL,15g|30g,2,"52676,52198",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",ADENOSINE,3mg/1mL,INJECTION,PARENTERAL*,1mL|2mL|4mL,4,"52364,01836,73933,52365",8,A
+"pack_level_split(same L2, different pack - may be IDL design)",AFLIBERCEPT,25mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,4mL|8mL,2,"22456,52858",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",ALBUMIN (HUMAN),20%,INJECTION,PARENTERAL*,100mL|250mL|50mL,3,"00027,06888,50954",25,A
+"pack_level_split(same L2, different pack - may be IDL design)",ALBUMIN (HUMAN),5%,INJECTION,PARENTERAL*,100mL|250mL,2,"00028,11504",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",ALFENTANIL,0.5mg/1mL,INJECTION,PARENTERAL*,10mL|2mL|5mL,3,"01365,01378,11151",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",ALUMINIUM HYDROXIDE / MAGNESIUM HYDROXIDE / SIMETHICONE,225mg/200mg/25mg/5mL,SUSPENSION,ORAL,10mL|240mL,2,"51880,00049",6,AB
+"pack_level_split(same L2, different pack - may be IDL design)",AMINO ACID,10%,INJECTION,PARENTERAL*,100mL|250mL|500mL,6,"20081,53310,74095,00056,19892,52095",12,AB
+"pack_level_split(same L2, different pack - may be IDL design)",AMINO ACID,5%,INJECTION,PARENTERAL*,250mL|500mL,3,"50865,19923,19926",6,B
+"pack_level_split(same L2, different pack - may be IDL design)",AMMONIUM CHLORIDE / DIPHENHYDRAMINE,12.5mg/125mg/5mL,SYRUP,ORAL,120mL|60mL,2,"51884,00456",8,A
+"pack_level_split(same L2, different pack - may be IDL design)",AMOXICILLIN,125mg/5mL,POWDER|RECON_SUSP,ORAL,100mL|30mL,2,"00075,53053",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",AMOXICILLIN,250mg/5mL,POWDER|RECON_SUSP,ORAL,100mL|60mL|80mL,3,"00078,53074,53073",13,A
+"pack_level_split(same L2, different pack - may be IDL design)",ARDENE PEELING GEL CONTAINING AHA,15%,GEL,TOPICAL,45g|50g,2,"225194,225196",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",ARTICAINE / EPINEPHRINE,4%/0.001mg/1mL,INJECTION,PARENTERAL*,1.7mL|1.8mL,2,"52282,14119",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",ARTICAINE / EPINEPHRINE,4%/0.005mg/1mL,INJECTION,PARENTERAL*,1.7mL|1.8mL,2,"52283,14120",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",ARTIFICIAL TEARS,0.3%,SOLUTION,OPHTHALMIC,0.5mL|10mL,2,"51892,51891",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",ARTIFICIAL TEARS,3.2mg/1mL,SOLUTION,OPHTHALMIC,0.5mL|10mL,2,"50429,51057",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",ARTIFICIAL TEARS (CARBOMER),0.25%,GEL,OPHTHALMIC,0.5g|10g,2,"50308,50309",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",ARTIFICIAL TEARS (HYALURONATE / TS-POLYSACCARIDE),0.2%/0.2%,SOLUTION,OPHTHALMIC,0.5mL|10mL,2,"51905,51906",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",ARTIFICIAL TEARS (HYALURONATE SODIUM),0.15%,SOLUTION,OPHTHALMIC,0.35mL|0.5mL|10mL,3,"51900,52909,52910",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",ARTIFICIAL TEARS (HYALURONATE SODIUM),0.4%,SOLUTION,OPHTHALMIC,0.5mL|10mL,2,"51904,51907",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",ATRACURIUM,10mg/1mL,INJECTION,PARENTERAL*,2.5mL|5mL,2,"00116,00117",11,A
+"pack_level_split(same L2, different pack - may be IDL design)",AZELASTINE,137mcg,SPRAY|METERED,NASAL,10mL|15mL|20mL,3,"21088,53316,52819",8,A
+"pack_level_split(same L2, different pack - may be IDL design)",AZELASTINE / FLUTICASONE,137mcg/50mcg,SPRAY|METERED,NASAL,120dose|70dose,3,"52328,73993,53245",8,A
+"pack_level_split(same L2, different pack - may be IDL design)",AZITHROMYCIN,100mg/5mL,SUSPENSION,ORAL,15mL|30mL,2,"53069,53070",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",AZITHROMYCIN,200mg/5mL,POWDER|RECON_SUSP,ORAL,15mL|22.5mL|30mL,3,"04989,07986,02373",18,A
+"pack_level_split(same L2, different pack - may be IDL design)",AZITHROMYCIN,200mg/5mL,SUSPENSION,ORAL,15mL|30mL,2,"53071,53072",9,A
+"pack_level_split(same L2, different pack - may be IDL design)",B-COMPLEX,,SYRUP,ORAL,150mL|60mL,2,"81780,81781",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",BEHDACCINATE SODIUM LAURYL ETHER SULFOSUCCINATE,34%,SOLUTION,TOPICAL,|220mL,2,"224728,26436",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",BEHDACID LINEAR ALKYL BENZENE SULFONIC ACID,96%,SOLUTION,TOPICAL,|20L|220mL,3,"224726,224725,26400",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",BEHDAIN COCOAMIDO PROPYL BETAINE,30%,SOLUTION,TOPICAL,|220mL,2,"224723,26434",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",BEHDAMID-D COCAMIDE DIETHANOL AMINE,82%,SOLUTION,TOPICAL,|220mL,2,"224721,26250",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",BEHDAMID-D COCONUT DIETHANOL AMIDE,84%,SOLUTION,TOPICAL,|220L,2,"224722,26468",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",BEHDAMIN T TRIETHANOL AMINE LAURYL ETHER,30%,SOLUTION,TOPICAL,|220mL,2,"224718,26438",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",BEHDAMON AMMONIUM LAURETHL,21%,SOLUTION,TOPICAL,|100L|160L|220mL|65L,5,"224716,27296,27071,26453,27402",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",BEHDAMON AMMONIUM LAURETHL,70%,SOLUTION,TOPICAL,|100L|160L|220mL|65L,5,"224717,27314,27074,26460,27373",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",BEHDAPEARL PEARLIZED SODIUM LAURYL ETHER,28%,SOLUTION,TOPICAL,|100L|160L|220mL|65L,5,"224715,27271,27067,26407,27320",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",BEHDAPON N70 SODIUM LAURYL ETHER,70%,PASTE,TOPICAL,|120L|160L|220mL|65L,6,"224710,27082,27069,224712,26449,27381",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",BEHDAPON N70 SODIUM LAURYL ETHER,70%,SOLUTION,TOPICAL,|100L|120L|20L|220mL|65L,6,"224711,27281,27080,224713,26423,27365",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",BEHDAPON NE25% SODIUM LAURETH,25%,SOLUTION,TOPICAL,|220mL,2,"224709,26299",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",BEHDAPON S25 SODIUM LAURYL,25%,SOLUTION,TOPICAL,|100L|120L|160L|220mL|65L,6,"224708,27253,27078,27066,26397,27319",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",BEHDAPON SODIUM LAURYL ETHER,70%,SOLUTION,TOPICAL,|100L|120L|160L|220mL|65L,6,"224714,27294,27084,27070,26448,27400",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",BENZOYL PEROXIDE,10%,GEL,TOPICAL,25g|30g|60g,3,"52244,00137,23311",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",BENZOYL PEROXIDE,5%,GEL,TOPICAL,30g|40g|60g,3,"00139,52245,23312",8,A
+"pack_level_split(same L2, different pack - may be IDL design)",BENZYDAMINE,0.15%,MOUTHWASH,IRRIGATION,120mL|240mL,2,"01406,02027",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",BERACTANT,25mg/1mL,INJECTION|SUSP,ENDOTRACHEAL,4mL|8mL,2,"16889,02372",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",BETA FARAYAND CHEMIE COCAMIDOPROPYL BETAIN,30%,SOLUTION,TOPICAL,|100L|210L,3,"224392,27316,26507",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",BETA FARAYAND CHEMIE COCAMIDOPROPYL BETAINE,30%,SOLUTION,TOPICAL,|100L|210L|220mL,4,"224398,27116,26474,26212",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",BETA FARAYAND CHEMIE COCONUT FATTY ACID ALKANOL AMIDE,85%,SOLUTION,TOPICAL,|210L,2,"224394,26477",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",BETA FARAYAND CHEMIE DISODIUM LAURYL ETHER SULFOSUCCINATE,30%,SOLUTION,TOPICAL,|100L|200L,3,"224396,27315,26962",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",BETA FARAYAND CHEMIE PALM FATTY ACID ALKANOL AMIDE,85%,SOLUTION,TOPICAL,|200L,2,"224395,26963",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",BETA FARAYAND CHEMIE PEARLIZED SODIUM LAURYL ETHER,30%,PASTE,TOPICAL,|170L,2,"224397,27054",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",BETA FARAYAND CHEMIE SOYA FATTY ACID ALKANOL AMIDE,85%,SOLUTION,TOPICAL,|200L,2,"224393,26968",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",BETAINE,1g/1g,POWDER|RECON_SOLN,ORAL,100g|180g,2,"09805,06370",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",BETAMETHASONE,0.1%,CREAM,TOPICAL,100g|15g|500g,3,"52657,00161,52988",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",BETAMETHASONE,0.1%,LOTION,TOPICAL,20mL|30mL,2,"00159,53667",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",BETAMETHASONE,0.1%,OINTMENT,TOPICAL,100g|15g|500g,3,"52659,00160,51913",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",BETAMETHASONE / CALCIPOTRIOL,0.005%/0.064%,GEL,TOPICAL,30g|40g,2,"52277,52524",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",BETAMETHASONE / CLOTRIMAZOLE,1%/0.05%,CREAM,TOPICAL,15g|30g|45g,3,"52001,51881,11747",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",BETAMETHASONE / NEOMYCIN,0.1%/0.5%,OINTMENT,TOPICAL,15g|30g,2,"52827,52968",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",BEVACIZUMAB,25mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,16mL|4mL,2,"05616,05615",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",BIMATOPROST,0.01%,SOLUTION,OPHTHALMIC,0.5mL|3mL,2,"52781,08581",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",BIMATOPROST,0.03%,SOLUTION,OPHTHALMIC,0.5mL|3mL|5mL,4,"52082,52782,73786,73851",10,A
+"pack_level_split(same L2, different pack - may be IDL design)",BROMHEXINE,4mg/5mL,SOLUTION,ORAL,120mL|60mL,2,"52436,00177",8,A
+"pack_level_split(same L2, different pack - may be IDL design)",BSK IMMUNE ZINC,,POWDER,ORAL,|1g,2,"40541,81876",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",BSK L-CARNITINE,,SOLUTION,ORAL,10mL|1g|2g|3g,7,"40544,81878,41737,40543,81879,40542,80194",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",BUDESONIDE,200mcg/1dose,POWDER|METERED,RESPIRATORY,100dose|200dose,2,"17793,52308",7,AB
+"pack_level_split(same L2, different pack - may be IDL design)",BUDESONIDE,400mcg/1dose,POWDER|METERED,RESPIRATORY,100dose|200dose,2,"13080,20131",5,AB
+"pack_level_split(same L2, different pack - may be IDL design)",BUDESONIDE / FORMOTEROL,160mcg/4.5mcg/1dose,POWDER|METERED,RESPIRATORY,120dose|60dose,2,"21368,16506",9,AB
+"pack_level_split(same L2, different pack - may be IDL design)",BUDESONIDE / FORMOTEROL,320mcg/9mcg/1dose,POWDER|METERED,RESPIRATORY,120dose|60dose,2,"16503,50929",7,AB
+"pack_level_split(same L2, different pack - may be IDL design)",BUPIVACAINE,0.25%,INJECTION,PARENTERAL*,10mL|20mL,2,"02316,00181",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",BUPIVACAINE,0.5%,INJECTION,PARENTERAL*,10mL|20mL|4mL,3,"51847,02317,53010",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",CALAMINE / MENTHOL / ZINC OXIDE,0.44g/20.625g/10g/100g,OINTMENT,TOPICAL,15g|30g|60g|70g,4,"52470,52685,52686,19586",8,A
+"pack_level_split(same L2, different pack - may be IDL design)",CALCIUM FOLINATE,10mg/1mL,INJECTION,PARENTERAL*,10mL|20mL|3mL|5mL,4,"11886,09572,00736,11889",17,A
+"pack_level_split(same L2, different pack - may be IDL design)",CALFACTANT,35mg/1mL,SUSPENSION,ENDOTRACHEAL,3mL|6mL,2,"52040,52041",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",CARBAMAZEPINE,100mg/5mL,SUSPENSION,ORAL,120mL|150mL|250mL,4,"51864,73822,73879,09437",6,AB
+"pack_level_split(same L2, different pack - may be IDL design)",CARBOPLATIN,10mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,15mL|45mL|5mL,3,"00214,13830,00215",31,A
+"pack_level_split(same L2, different pack - may be IDL design)",CEFALEXIN,125mg/5mL,POWDER|RECON_SUSP,ORAL,100mL|30mL,2,"00242,53055",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",CEFEPIME,,INJECTION|POWDER|RECON_SOLN,PARENTERAL*,1g|2g,2,"02416,02417",12,A
+"pack_level_split(same L2, different pack - may be IDL design)",CEFIXIME,100mg/5mL,POWDER|RECON_SUSP,ORAL,100mL|50mL,2,"02419,51889",19,A
+"pack_level_split(same L2, different pack - may be IDL design)",CEFTAZIDIME,,INJECTION|POWDER|RECON_SOLN,PARENTERAL*,1g|2g,2,"00231,00230",9,A
+"pack_level_split(same L2, different pack - may be IDL design)",CEFTRIAXONE,,INJECTION|POWDER|RECON_SOLN,PARENTERAL*,1g|2g,2,"00237,13291",13,A
+"pack_level_split(same L2, different pack - may be IDL design)",CETIRIZINE,1mg/1mL,SYRUP,ORAL,100mL|120mL|60mL,3,"73810,51924,02232",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",CHARCOAL ACTIVATED,200mg/1mL,SUSPENSION,ORAL,125mL|250mL,2,"53036,51252",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",CHLORAMPHENICOL,0.5%,SOLUTION,OPHTHALMIC,10mL|5mL,3,"00264,74000,52445",10,A
+"pack_level_split(same L2, different pack - may be IDL design)",CICLOSPORIN,0.05%,SOLUTION,OPHTHALMIC,0.4mL|10mL,2,"52168,06815",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",CICLOSPORIN,50mg/1mL,INJECTION,PARENTERAL*,1mL|5mL,2,"01452,06685",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",CIPROFLOXACIN,0.3%,SOLUTION,OPHTHALMIC,0.5mL|10mL|5mL,4,"53406,00297,74001,52528",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",CIPROFLOXACIN,10mg/1mL,INJECTION,PARENTERAL*,20mL|40mL,2,"02250,52076",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",CIPROFLOXACIN,2mg/1mL,INJECTION,PARENTERAL*,100mL|200mL,2,"10757,52801",9,A
+"pack_level_split(same L2, different pack - may be IDL design)",CISATRACURIUM,2mg/1mL,INJECTION,PARENTERAL*,10mL|5mL,2,"02516,02109",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",CISPLATIN,0.5mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,100mL|20mL,2,"00302,00301",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",CISPLATIN,1mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,10mL|50mL,3,"11867,11868,73967",9,A
+"pack_level_split(same L2, different pack - may be IDL design)",CITICOLINE,,TABLET,ORAL,|1g,2,"40594,43377",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",CLARITHROMYCIN,125mg/5mL,POWDER|RECON_SUSP,ORAL,100mL|60mL,2,"01838,51903",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",CLARITHROMYCIN,250mg/5mL,POWDER|RECON_SUSP,ORAL,100mL|60mL,2,"52002,09300",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",CLINDAMYCIN,150mg/1mL,INJECTION,PARENTERAL*,2mL|4mL,4,"01947,73938,73939,11753",10,A
+"pack_level_split(same L2, different pack - may be IDL design)",CLINDAMYCIN,2%,CREAM,VAGINAL,40g|50g,2,"02234,53593",9,A
+"pack_level_split(same L2, different pack - may be IDL design)",CLINDAMYCIN,75mg/5mL,SUSPENSION,ORAL,100mL|80mL,2,"52088,01435",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",CLINDAMYCIN / CLOTRIMAZOLE,2%/2%,CREAM,VAGINAL,30g|40g,2,"50402,23052",10,A
+"pack_level_split(same L2, different pack - may be IDL design)",CLINDAMYCIN / TRETINOIN,1.2%/0.025%,GEL,TOPICAL,15g|30g,2,"11269,51995",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",CLOBETASOL,0.05%,LOTION,TOPICAL,20mL|25mL|30mL,3,"53093,02425,53058",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",CLOBETASOL,0.05%,OINTMENT,TOPICAL,100g|15g|2000g|25g|30g,5,"51912,00314,53199,53271,52978",12,A
+"pack_level_split(same L2, different pack - may be IDL design)",CLOTRIMAZOLE,1%,SOLUTION,TOPICAL,20mL|30mL,2,"00327,53668",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",CLOTRIMAZOLE,2%,CREAM,VAGINAL,20g|50g,2,"02230,51866",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",CLOTRIMAZOLE / HYDROCORTISONE,1%/1%,CREAM,TOPICAL,15g|30g,2,"52860,52815",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",CO-AMOXICLAV,200mg/28.5mg/5mL,POWDER|RECON_SUSP,ORAL,100mL|30mL,2,"02205,53057",16,A
+"pack_level_split(same L2, different pack - may be IDL design)",CO-AMOXICLAV,400mg/57mg/5mL,POWDER|RECON_SUSP,ORAL,100mL|30mL,2,"02206,53056",14,A
+"pack_level_split(same L2, different pack - may be IDL design)",CO-AMOXICLAV,600mg/42.9mg/5mL,POWDER|RECON_SUSP,ORAL,100mL|75mL,2,"52270,20307",10,A
+"pack_level_split(same L2, different pack - may be IDL design)","COVID-19 VACCINE, RECOMBINANT",80mcg/0.5mL,INJECTION|SUSP,PARENTERAL*,10dose|1dose,2,"52935,52929",4,A
+"pack_level_split(same L2, different pack - may be IDL design)","COVID-19 VACCINE, RECOMBINANT (PROTEIN SUBUNIT)",10mcg/0.2mL,INJECTION|EMUL,PARENTERAL*,20dose|5dose,2,"52857,52915",5,A
+"pack_level_split(same L2, different pack - may be IDL design)","COVID-19 VACCINE, RECOMBINANT (PROTEIN SUBUNIT)",25mcg/0.5mL,INJECTION|EMUL,PARENTERAL*,16dose|1dose|4dose,3,"52926,52895,52927",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",CROMOLYN,20mg/1mL,SPRAY,NASAL,13mL|15mL|20mL,3,"52231,52232,11954",11,A
+"pack_level_split(same L2, different pack - may be IDL design)",CYCLOPHOSPHAMIDE,200mg/1mL,INJECTION,PARENTERAL*,2.5mL|5mL,4,"53358,74102,53359,74101",8,A
+"pack_level_split(same L2, different pack - may be IDL design)",CYPROHEPTADINE,2mg/5mL,SOLUTION,ORAL,120mL|150mL|200mL|60mL,4,"19472,52812,52811,52813",20,A
+"pack_level_split(same L2, different pack - may be IDL design)",CYTARABINE,100mg/1mL,INJECTION,PARENTERAL*,10mL|1mL,2,"52791,52394",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",CYTARABINE,20mg/1mL,INJECTION,PARENTERAL*,25mL|50mL|5mL,3,"53362,00375,52404",10,A
+"pack_level_split(same L2, different pack - may be IDL design)",DAPSONE,5%,GEL,TOPICAL,15g|30g,2,"52409,51371",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",DARATUMUMAB,20mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,20mL|5mL,2,"52628,52627",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",DESLORATADINE,2.5mg/5mL,SYRUP,ORAL,120mL|60mL,4,"52148,74007,74006,52990",12,A
+"pack_level_split(same L2, different pack - may be IDL design)",DESMOPRESSIN,100mcg/1mL,SPRAY,NASAL,2.5mL|5mL,2,"52065,01747",8,A
+"pack_level_split(same L2, different pack - may be IDL design)",DEXAMETHASONE,4mg/1mL,INJECTION,PARENTERAL*,1mL|2mL,2,"52870,00400",13,A
+"pack_level_split(same L2, different pack - may be IDL design)",DEXMEDETOMIDINE,100mcg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,1mL|2mL,2,"53376,17581",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",DEXMEDETOMIDINE,4mcg/1mL,INJECTION,PARENTERAL*,100mL|50mL,2,"52044,52043",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",DEXTROMETHORPHAN,15mg/5mL,SYRUP,ORAL,100mL|120mL|60mL,3,"53602,51886,00405",8,A
+"pack_level_split(same L2, different pack - may be IDL design)",DEXTROMETHORPHAN / GUAIFENESIN / PHENYLEPHRINE,10mg/100mg/5mg/5mL,SYRUP,ORAL,120mL|200mL,2,"53393,52877",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",DEXTROMETHORPHAN / PSEUDOEPHEDRINE,15mg/30mg/5mL,SYRUP,ORAL,120mL|60mL,2,"53201,00408",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",DEXTROSE,10%,INJECTION,PARENTERAL*,1000mL|250mL|500mL,3,"00410,10083,00411",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",DEXTROSE,5%,INJECTION,PARENTERAL*,1000mL|250mL|500mL,3,"00413,06425,05746",13,A
+"pack_level_split(same L2, different pack - may be IDL design)",DEXTROSE,50%,INJECTION|CONC|SOLN,PARENTERAL*,200mL|400mL|500mL|50mL,4,"52251,52252,15952,52253",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",DEXTROSE / SODIUM CHLORIDE,3.33%/0.3%,INJECTION,PARENTERAL*,1000mL|500mL,2,"00395,04907",9,B
+"pack_level_split(same L2, different pack - may be IDL design)",DEXTROSE / SODIUM CHLORIDE,5%/0.45%,INJECTION,PARENTERAL*,1000mL|500mL,2,"51850,02125",2,AB
+"pack_level_split(same L2, different pack - may be IDL design)",DEXTROSE / SODIUM CHLORIDE,5%/0.9%,INJECTION,PARENTERAL*,1000mL|250mL|500mL,3,"00392,02040,00393",6,B
+"pack_level_split(same L2, different pack - may be IDL design)",DIAZEPAM,2mg/5mL,SOLUTION,ORAL,120mL|60mL,2,"52452,01462",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",DIGOXIN,0.25mg/1mL,INJECTION,PARENTERAL*,1mL|2mL,2,"52047,00438",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",DIPHENHYDRAMINE,12.5mg/5mL,SOLUTION,ORAL,120mL|60mL,2,"51885,00454",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",DOCETAXEL,10mg/1mL,INJECTION,PARENTERAL*,16mL|2mL|8mL,3,"17753,50298,50299",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",DOCETAXEL,20mg/1mL,INJECTION,PARENTERAL*,1mL|4mL|8mL,3,"52349,21240,21241",18,A
+"pack_level_split(same L2, different pack - may be IDL design)",DOMPERIDONE,1mg/1mL,SUSPENSION,ORAL,100mL|120mL|200mL|250mL,4,"52039,52673,52038,53039",13,A
+"pack_level_split(same L2, different pack - may be IDL design)",DORZOLAMIDE / TIMOLOL,2%/0.5%,SOLUTION,OPHTHALMIC,10mL|5mL,2,"53227,05964",12,A
+"pack_level_split(same L2, different pack - may be IDL design)",DOXORUBICIN,2mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,10mL|25mL|5mL,6,"05845,15971,73974,15970,74010,74009",20,A
+"pack_level_split(same L2, different pack - may be IDL design)",DURVALUMAB,50mg/1mL,INJECTION,PARENTERAL*,10mL|2.4mL,2,"53134,53614",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",EMICIZUMAB,150mg/1mL,INJECTION,PARENTERAL*,0.4mL|0.7mL|1mL,3,"52948,52949,52950",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",ENOXAPARIN,100mg/1mL,INJECTION,PARENTERAL*,0.2mL|0.4mL|0.6mL|0.8mL|1mL,5,"02294,02043,02292,02293,17725",53,A
+"pack_level_split(same L2, different pack - may be IDL design)",EPIRUBICIN,2mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,10mL|25mL|5mL,3,"15976,14532,18435",17,A
+"pack_level_split(same L2, different pack - may be IDL design)",EPOETIN 10000,,INJECTION,PARENTERAL*,0.4mL|0.6mL|1mL,3,"52264,51957,04965",7,AB
+"pack_level_split(same L2, different pack - may be IDL design)",EPOETIN 2000,,INJECTION,PARENTERAL*,0.3mL|1mL,2,"52246,00501",4,AB
+"pack_level_split(same L2, different pack - may be IDL design)",EPOETIN 20000,,INJECTION,PARENTERAL*,0.5mL|0.6mL|1mL,3,"52247,52289,52290",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",EPOETIN 4000,,INJECTION,PARENTERAL*,0.3mL|0.5mL|1mL,4,"52263,52626,52623,04486",13,AB
+"pack_level_split(same L2, different pack - may be IDL design)",ETHANOL,70%,SOLUTION,,1L|2.5L|5L,3,"08000,52704,50270",4,AB
+"pack_level_split(same L2, different pack - may be IDL design)",ETHANOL,96%,SOLUTION,,1L|2.5L|5L,3,"50268,50267,52703",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",ETHOSUXIMIDE,250mg/5mL,SYRUP,ORAL,100mL|200mL|240mL,3,"52957,52620,00513",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",ETOPOSIDE,20mg/1mL,INJECTION,PARENTERAL*,10mL|5mL,2,"18934,00518",17,A
+"pack_level_split(same L2, different pack - may be IDL design)",EXPECTORANT,100mg/2mg/30mg/5mL,SYRUP,ORAL,120mL|60mL,2,"52736,00523",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",EXPECTORANT CODEINE,100mg/30mg/10mg/5mL,SYRUP,ORAL,120mL|60mL,2,"52882,00524",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",FAMOTIDINE,40mg/5mL,POWDER|RECON_SUSP,ORAL,100mL|120mL|50mL,3,"53601,53011,53000",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",FARMACIN HOME SURFACE DISINFECTANT BASED ON PERACETIC ACID,5%,SOLUTION,TOPICAL,10L|1L|250mL|5L,4,"33974,32418,30033,33147",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",FBR L-CARNITINE,,POWDER,ORAL,180g|90g,2,"82241,85738",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",FENTANYL,50mcg/1mL,INJECTION,PARENTERAL*,10mL|2mL,2,"01359,07830",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",FERRIC CARBOXYMALTOSE,50mg/1mL,INJECTION,PARENTERAL*,10mL|2mL,2,"16954,53351",9,A
+"pack_level_split(same L2, different pack - may be IDL design)",FERRIC DERISOMALTOSE,100mg/1mL,INJECTION,PARENTERAL*,10mL|1mL|5mL,3,"21444,53721,53458",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",FERROUS,,SOLUTION,ORAL,15mL|30mL,3,"87562,82271,42472",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",FEXOFENADINE,30mg/5mL,SUSPENSION,ORAL,100mL|120mL,2,"52908,51213",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",FILGRASTIM,600mcg/1mL,INJECTION,PARENTERAL*,0.25mL|0.2mL|0.5mL|0.8mL,4,"50330,52624,05152,53657",14,A
+"pack_level_split(same L2, different pack - may be IDL design)",FLUCONAZOLE,2mg/1mL,INJECTION,PARENTERAL*,100mL|200mL|50mL,3,"08529,22000,08530",6,AB
+"pack_level_split(same L2, different pack - may be IDL design)",FLUOCINOLONE ACETONIDE,0.025%,OINTMENT,TOPICAL,15g|2000g,3,"00545,73911,53254",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",FLUOROURACIL,50mg/1mL,INJECTION,PARENTERAL*,10mL|20mL|5mL,3,"14528,14530,00550",18,AB
+"pack_level_split(same L2, different pack - may be IDL design)",FOLLITROPIN ALFA 600,,INJECTION,PARENTERAL*,0.25mL|0.5mL|0.75mL|1.5mL,5,"73824,73881,16179,16180,16068",12,A
+"pack_level_split(same L2, different pack - may be IDL design)",FOLLITROPIN BETA 833,,INJECTION,PARENTERAL*,0.36mL|0.72mL|1.08mL,3,"50821,50822,50823",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",FOSFOMYCIN,,INJECTION|POWDER,PARENTERAL*,2g|4g,2,"53147,53148",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",FUROSEMIDE,10mg/1mL,INJECTION,PARENTERAL*,25mL|2mL|4mL,3,"51896,52433,02134",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",FUSIDATE,2%,OINTMENT,TOPICAL,15g|30g,2,"08358,51919",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",FUSIDIC ACID,2%,CREAM,TOPICAL,15g|30g,3,"51925,74015,51926",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",GADOBUTROL,604.72mg/1mL,INJECTION,PARENTERAL*,15mL|7.5mL,2,"16793,16792",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",GADODIAMIDE,287mg/1mL,INJECTION,PARENTERAL*,10mL|15mL|20mL,3,"50460,02241,50461",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",GADOPENTETATE DIMEGLUMINE,469mg/1mL,INJECTION,PARENTERAL*,15mL|20mL,2,"00575,51982",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",GADOTERATE MEGLUMINE,376.9mg/1mL,INJECTION,PARENTERAL*,10mL|15mL|20mL,3,"04538,04025,05599",18,AB
+"pack_level_split(same L2, different pack - may be IDL design)",GEMCITABINE,100mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,10mL|2mL,2,"52338,52336",12,A
+"pack_level_split(same L2, different pack - may be IDL design)",GEMCITABINE,10mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,100mL|20mL,2,"52335,52337",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",GEMCITABINE,38mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,26.3mL|5.26mL|52.6mL,3,"50295,50294,50296",9,A
+"pack_level_split(same L2, different pack - may be IDL design)",GENTAMICIN,40mg/1mL,INJECTION,PARENTERAL*,1mL|2mL,2,"00590,00592",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",GENTIAN VIOLET,1%,SOLUTION,TOPICAL,10mL|60mL,2,"02297,52786",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",GLOFITAMAB,1mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,10mL|2.5mL,2,"53631,53630",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",GLUCOSE,,SYRUP,ORAL,120mL|220mL,2,"95854,95852",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",GLYCERIN,,SUPPOSITORY,RECTAL,1g|2g,2,"02054,02055",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",GLYCINE,1.5%,SOLUTION,IRRIGATION,1000mL|3000mL,2,"02238,00601",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",GRANISETRON,1mg/1mL,INJECTION,PARENTERAL*,1mL|3mL,2,"05170,00610",11,A
+"pack_level_split(same L2, different pack - may be IDL design)",GUAIFENESIN,100mg/5mL,SYRUP,ORAL,120mL|60mL,2,"52664,00614",8,A
+"pack_level_split(same L2, different pack - may be IDL design)",HEMODIALYSIS CONCENTRATED II ACIDIC,,SOLUTION|CONC,HEMODIALYSIS,4000mL|4710mL|4920mL,3,"53569,53659,07196",3,AB
+"pack_level_split(same L2, different pack - may be IDL design)",HEPARIN SODIUM 1000,,INJECTION,PARENTERAL*,1mL|2mL,2,"52530,52780",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",HEPARIN SODIUM 5000,,INJECTION,PARENTERAL*,1mL|5mL,2,"00624,51851",6,AB
+"pack_level_split(same L2, different pack - may be IDL design)",HEPATITIS B IMMUNE GLOBULIN 180,,INJECTION,PARENTERAL*,1mL|3mL,2,"52059,52060",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",HEPATITIS B IMMUNE GLOBULIN 200,,INJECTION,PARENTERAL*,10mL|1mL|5mL,3,"01530,53415,13930",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",HEPATITIS B IMMUNE GLOBULIN 50,,INJECTION,PARENTERAL*,100mL|10mL|2mL|40mL|50mL,5,"18064,22398,52164,22396,18065",14,A
+"pack_level_split(same L2, different pack - may be IDL design)",HEPATITIS B VIRUS,,INJECTION,PARENTERAL*,1mL|5mL,2,"51828,07058",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",HYDROCORTISONE,1%,CREAM,TOPICAL,100g|15g|30g,3,"52297,52544,02056",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",HYDROCORTISONE,1%,OINTMENT,TOPICAL,100g|15g,2,"52658,00640",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",HYDROXYPROGESTERONE CAPROATE,250mg/1mL,INJECTION,PARENTERAL*,1mL|2mL,2,"01917,11441",10,A
+"pack_level_split(same L2, different pack - may be IDL design)",IBUPROFEN,100mg/1mL,INJECTION,PARENTERAL*,4mL|8mL,2,"21030,51868",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",IBUPROFEN,5%,GEL,TOPICAL,30g|50g|60g,3,"52406,52405,17104",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",IDARUBICIN,1mg/1mL,INJECTION,PARENTERAL*,10mL|20mL|5mL,3,"51984,51985,51983",8,A
+"pack_level_split(same L2, different pack - may be IDL design)",IFOSFAMIDE,,INJECTION|POWDER|RECON_SOLN,PARENTERAL*,1g|2g,2,"00662,02138",10,A
+"pack_level_split(same L2, different pack - may be IDL design)",IFOSFAMIDE,40mg/1mL,INJECTION,PARENTERAL*,25mL|50mL,2,"51136,53052",5,AB
+"pack_level_split(same L2, different pack - may be IDL design)",IGM-ENRICHED HUMAN (IMMUNE GLOBULIN),50mg/1mL,INJECTION,PARENTERAL*,100mL|10mL|50mL,3,"52660,52092,51997",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",IMIQUIMOD,5%,CREAM,TOPICAL,250mg|7.5g,2,"06583,53111",7,AB
+"pack_level_split(same L2, different pack - may be IDL design)",IMMUNE GLOBULIN,100mg/1mL,INJECTION,PARENTERAL*,100mL|200mL|25mL|50mL,4,"17772,53723,17770,17773",20,A
+"pack_level_split(same L2, different pack - may be IDL design)",IMMUNE GLOBULIN,200mg/1mL,INJECTION,PARENTERAL*,10mL|20mL|5mL,3,"50082,50083,50081",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",IMMUNE GLOBULIN,50mg/1mL,INJECTION,PARENTERAL*,100mL|10mL|200mL|20mL|50mL,5,"52194,05842,50894,50893,05843",41,A
+"pack_level_split(same L2, different pack - may be IDL design)",INSULIN BIPHASIC ISOPHANE,70%/30%,INJECTION,PARENTERAL*,10mL|3mL,2,"01544,18649",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",INSULIN GLARGINE 300,,INJECTION,PARENTERAL*,1.5mL|3mL,2,"12597,53504",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",INSULIN ISOPHANE 100,,INJECTION,PARENTERAL*,10mL|3mL,2,"00676,19877",9,A
+"pack_level_split(same L2, different pack - may be IDL design)",INSULIN REGULAR 100,,INJECTION,PARENTERAL*,10mL|3mL,2,"00674,19875",9,A
+"pack_level_split(same L2, different pack - may be IDL design)",INTERFERON BETA-1A 12000000,,INJECTION,PARENTERAL*,0.5mL|1.5mL,3,"02666,52034,51988",15,AB
+"pack_level_split(same L2, different pack - may be IDL design)",IODIXANOL,270mg/1mL,INJECTION,PARENTERAL*,100mL|20mL|50mL,3,"52719,02141,04757",12,A
+"pack_level_split(same L2, different pack - may be IDL design)",IODIXANOL,320mg/1mL,INJECTION,PARENTERAL*,100mL|20mL|50mL,3,"52285,09399,02517",17,A
+"pack_level_split(same L2, different pack - may be IDL design)",IOHEXOL,240mg/1mL,INJECTION,PARENTERAL*,100mL|10mL|20mL|50mL,4,"18546,01950,00698,00699",14,A
+"pack_level_split(same L2, different pack - may be IDL design)",IOHEXOL,300mg/1mL,INJECTION,PARENTERAL*,100mL|10mL|20mL|50mL,4,"00700,02060,00701,02059",15,A
+"pack_level_split(same L2, different pack - may be IDL design)",IOHEXOL,350mg/1mL,INJECTION,PARENTERAL*,100mL|20mL|50mL,3,"02063,01550,02062",11,A
+"pack_level_split(same L2, different pack - may be IDL design)",IOPAMIDOL,300mg/1mL,INJECTION,PARENTERAL*,100mL|20mL|50mL,3,"09941,13416,09939",11,A
+"pack_level_split(same L2, different pack - may be IDL design)",IOPAMIDOL,370mg/1mL,INJECTION,PARENTERAL*,100mL|20mL|50mL,4,"09942,13413,09940,73965",12,A
+"pack_level_split(same L2, different pack - may be IDL design)",IOPROMIDE,300mg/1mL,INJECTION,PARENTERAL*,100mL|20mL|50mL,3,"16496,00703,00704",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",IOPROMIDE,370mg/1mL,INJECTION,PARENTERAL*,100mL|20mL|50mL,3,"02147,50505,02146",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",IPILIMUMAB,5mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,10mL|40mL,2,"23984,21572",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",IPRATROPIUM,21mcg,SPRAY|METERED,NASAL,15mL|25mL,2,"52032,52663",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",IPRATROPIUM,250mcg/1mL,SOLUTION,RESPIRATORY,20mL|2mL,2,"19859,52199",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",IRINOTECAN,20mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,15mL|2mL|5mL,6,"18556,02089,73978,74058,02090,74059",25,AB
+"pack_level_split(same L2, different pack - may be IDL design)",IRON MAXX,100%,POWDER,ORAL,300g|500g,2,"85267,82656",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",ISOFLURANE,100%,INHALANT,RESPIRATORY,100mL|250mL,3,"01943,73937,53048",11,A
+"pack_level_split(same L2, different pack - may be IDL design)",IVERMECTIN,1%,CREAM,TOPICAL,15g|30g,2,"50902,24191",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",KETAMINE,50mg/1mL,INJECTION,PARENTERAL*,10mL|2mL|5mL,3,"00723,51975,53671",3,AB
+"pack_level_split(same L2, different pack - may be IDL design)",KETOCONAZOLE,2%,LOTION,TOPICAL,20mL|30mL,2,"11734,52789",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",KETOTIFEN,1mg/5mL,SYRUP,ORAL,100mL|120mL|60mL,3,"52299,00728,18354",17,A
+"pack_level_split(same L2, different pack - may be IDL design)",L-CARNITINE,,LIQUID,ORAL,10mL|250mL|480mL,4,"40707,40883,82791,43386",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",L-CARNITINE,,SOLUTION,ORAL,10mL|120mL|2g|3g,7,"82792,84865,87086,82793,87087,40615,82794",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",L-CARNITINE,,TABLET,ORAL,|1g,2,"41105,82797",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",L-CARNITINE,100mg/1mL,SOLUTION,ORAL,10mL|120mL|60mL,3,"51895,13060,52160",14,AB
+"pack_level_split(same L2, different pack - may be IDL design)",LABETALOL,5mg/1mL,INJECTION,PARENTERAL*,10mL|20mL|4mL,4,"52258,08004,73961,52006",13,A
+"pack_level_split(same L2, different pack - may be IDL design)",LACTULOSE,10g/15mL,SYRUP,ORAL,100mL|120mL|15mL|200mL|240mL|250mL|300mL|500mL,8,"52072,53606,51935,52081,00731,52075,52217,52150",22,A
+"pack_level_split(same L2, different pack - may be IDL design)",LATANOPROST,50mcg/1mL,SOLUTION,OPHTHALMIC,2.5mL|5mL,2,"01901,51917",9,A
+"pack_level_split(same L2, different pack - may be IDL design)",LEVETIRACETAM,100mg/1mL,SOLUTION,ORAL,120mL|250mL|300mL,3,"19116,53396,52275",12,A
+"pack_level_split(same L2, different pack - may be IDL design)",LEVOFLOXACIN,0.5%,SOLUTION,OPHTHALMIC,0.3mL|0.5mL|5mL,3,"50371,12280,18626",7,AB
+"pack_level_split(same L2, different pack - may be IDL design)",LIDOCAINE,1%,INJECTION,PARENTERAL*,50mL|5mL,2,"01573,00755",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",LIDOCAINE,10mg/1dose,SPRAY,TOPICAL,100mL|20mL|50mL|65mL,4,"02950,52109,02584,10726",13,A
+"pack_level_split(same L2, different pack - may be IDL design)",LIDOCAINE,2%,GEL,TOPICAL,15g|25g,2,"00756,52766",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",LIDOCAINE,2%,INJECTION,PARENTERAL*,20mL|50mL|5mL,3,"53715,00753,00757",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",LIDOCAINE,4%,CREAM,TOPICAL,15g|30g,2,"52434,52955",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",LIDOCAINE / PRILOCAINE,2.5%/2.5%,CREAM,TOPICAL,15g|30g,2,"51869,09415",17,A
+"pack_level_split(same L2, different pack - may be IDL design)",LIDOCAINE / TETRACAINE,7%/7%,CREAM,TOPICAL,15g|30g,2,"52203,52924",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",LINEZOLID,2mg/1mL,INJECTION,PARENTERAL*,100mL|300mL,3,"52928,50114,73987",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",LIPID INFUSION,10%,INJECTION,PARENTERAL*,100mL|500mL,3,"01165,53311,53067",10,A
+"pack_level_split(same L2, different pack - may be IDL design)",LIPID INFUSION,20%,INJECTION,PARENTERAL*,100mL|250mL|500mL,4,"51286,53214,02149,50001",11,AB
+"pack_level_split(same L2, different pack - may be IDL design)",LIPID INFUSION,20%,INJECTION|EMUL,PARENTERAL*,100mL|250mL|500mL,3,"52912,52913,52914",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",MAGNESIUM SULFATE,10%,INJECTION,PARENTERAL*,10mL|50mL,2,"17831,51854",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",MAGNESIUM SULFATE,20%,INJECTION,PARENTERAL*,10mL|50mL,2,"08269,17832",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",MAGNESIUM SULFATE,50%,INJECTION,PARENTERAL*,10mL|50mL,2,"03823,22689",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",MEASLES / MUMPS / RUBELLA VACCINE,,INJECTION|LYO|POWDER|RECON_SOLN,PARENTERAL*,0.5mL|10dose|2.5mL|2dose,4,"07629,01578,09575,50415",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",MEASLES / RUBELLA VACCINE,,INJECTION|LYO|POWDER|RECON_SOLN,PARENTERAL*,2.5mL|5mL,2,"01990,52407",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",MEDILAN INTENSIVE MOISTURIZING CREAM (WITH AMMONIUM,12%,CREAM,TOPICAL,100mL|50mL,2,"24817,24844",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",MEDROXYPROGESTERONE,150mg/1mL,INJECTION|SUSP,PARENTERAL*,1mL|3.3mL,2,"00791,06066",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",MEGESTROL,40mg/1mL,SUSPENSION,ORAL,20mL|240mL,2,"52307,02442",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",MEGLUMINE COMPOUND,66%/10%,INJECTION,PARENTERAL*,|100mL|20mL,3,"00798,00799,23358",9,AB
+"pack_level_split(same L2, different pack - may be IDL design)",MEGLUMINE COMPOUND,66%/10%,SOLUTION,ORAL,100mL|120mL,2,"00801,51516",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",MENINGOCOCCAL VACCINE,,INJECTION,PARENTERAL*,10dose|1dose,2,"52293,52305",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",MENINGOCOCCAL VACCINE ACYW-135,,INJECTION,PARENTERAL*,0.5mL|5mL,3,"21258,74024,04682",8,AB
+"pack_level_split(same L2, different pack - may be IDL design)",MEPIVACAINE,3%,INJECTION,PARENTERAL*,1.7mL|1.8mL,3,"73780,73842,01782",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",MESALAZINE,,GRANULE|ER,ORAL,1g|2g|4g,3,"02443,50022,52236",12,A
+"pack_level_split(same L2, different pack - may be IDL design)",METHADONE,25mg/5mL,SOLUTION,ORAL,1000mL|15mL|250mL|30mL|60mL,5,"52788,52833,02444,52834,53346",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",METHADONE,5mg/5mL,SOLUTION,ORAL,240mL|250mL,2,"51978,06394",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",METHOTREXATE,100mg/1mL,INJECTION,PARENTERAL*,10mL|50mL,2,"00826,51361",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",METHOTREXATE,100mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,10mL|50mL|5mL,3,"52714,52713,52715",9,A
+"pack_level_split(same L2, different pack - may be IDL design)",METHOTREXATE,10mg/1mL,INJECTION,PARENTERAL*,0.75mL|1.5mL|1mL|2mL|5mL,5,"23212,02388,23213,23214,02161",13,A
+"pack_level_split(same L2, different pack - may be IDL design)",METHOTREXATE,20mg/1mL,INJECTION,PARENTERAL*,0.375mL|0.5mL|0.75mL|1.25mL|1mL,5,"52353,52354,52355,52356,52357",10,A
+"pack_level_split(same L2, different pack - may be IDL design)",METHOTREXATE,25mg/1mL,INJECTION,PARENTERAL*,0.3mL|0.4mL|0.6mL|0.8mL|1mL|20mL|2mL,8,"52097,52098,52099,52100,52432,52824,02158,50297",30,A
+"pack_level_split(same L2, different pack - may be IDL design)",METHOTREXATE,50mg/1mL,INJECTION,PARENTERAL*,0.15mL|0.25mL|0.2mL|0.35mL|0.3mL|0.45mL|0.4mL|0.5mL|0.6mL,9,"52117,52118,52738,52119,52739,52120,52740,52122,52123",28,A
+"pack_level_split(same L2, different pack - may be IDL design)",METHOTREXATE,5mg/1mL,INJECTION,PARENTERAL*,1mL|3mL,2,"00828,53125",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",METHOXSALEN,1%,SOLUTION,TOPICAL,25mL|30mL,2,"52621,00829",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",METHYLENE BLUE,10mg/1mL,INJECTION,PARENTERAL*,10mL|1mL|5mL,3,"51920,01589,05979",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",MICONAZOLE,2%,CREAM,TOPICAL,30g|40g,2,"00851,51996",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",MIDAZOLAM,5mg/1mL,INJECTION,PARENTERAL*,1mL|3mL,2,"00852,01591",8,A
+"pack_level_split(same L2, different pack - may be IDL design)",MINOXIDIL,20mg/1mL,SOLUTION,TOPICAL,50mL|60mL,2,"52817,00856",3,AB
+"pack_level_split(same L2, different pack - may be IDL design)",MINOXIDIL,50mg/1mL,SOLUTION,TOPICAL,50mL|60mL,2,"52818,01829",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",MOMETASONE FUROATE,0.05%,SPRAY,NASAL,14mL|15mL|20mL,5,"22333,51956,74027,21807,74028",15,A
+"pack_level_split(same L2, different pack - may be IDL design)",MOMETASONE FUROATE,0.1%,CREAM,TOPICAL,15g|30g,2,"51858,07113",9,A
+"pack_level_split(same L2, different pack - may be IDL design)",MOMETASONE FUROATE,0.1%,LOTION,TOPICAL,20mL|30mL,2,"51859,07502",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",MOMETASONE FUROATE,0.1%,OINTMENT,TOPICAL,15g|30g,2,"17228,07319",9,A
+"pack_level_split(same L2, different pack - may be IDL design)",MOMETASONE FUROATE,200mcg,INHALANT,RESPIRATORY,30dose|60dose,2,"50275,21446",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",MOMETASONE FUROATE,400mcg,INHALANT,RESPIRATORY,30dose|60dose,2,"21447,21448",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",MONOBENZONE,20%,CREAM,TOPICAL,20g|30g,2,"52543,00864",8,A
+"pack_level_split(same L2, different pack - may be IDL design)",MOXIFLOXACIN,0.5%,SOLUTION,OPHTHALMIC,0.5mL|5mL,2,"52529,14266",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",MULTIVITAMIN,,SOLUTION,ORAL,15mL|30mL,4,"40229,81415,83003,83024",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",MULTIVITAMIN,,SYRUP,ORAL,120mL|200mL|60mL,3,"83025,84880,83026",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",NAJO-TEARS,,GEL,TOPICAL,10g|5g,2,"10256,10257",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",NAPHAZOLINE,0.05%,SPRAY,NASAL,15mL|20mL,2,"51887,11861",6,AB
+"pack_level_split(same L2, different pack - may be IDL design)",NAPHAZOLINE,0.1%,SOLUTION,OPHTHALMIC,0.5mL|10mL,2,"52233,00887",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",NATAMYCIN,5%,SOLUTION,OPHTHALMIC,3mL|5mL,2,"00890,52905",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",NITROFURANTOIN,25mg/5mL,SUSPENSION,ORAL,100mL|240mL|80mL,3,"51882,11725,52089",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",NITROGLYCERIN,1mg/1mL,INJECTION,PARENTERAL*,10mL|5mL,2,"51860,01812",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",NITROGLYCERIN,400mcg/1dose,SPRAY,SUBLINGUAL,100dose|200dose,2,"53416,01832",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",NITROGLYCERIN,5mg/1mL,INJECTION,PARENTERAL*,2mL|5mg,2,"00914,53729",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",NIVOLUMAB,10mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,10mL|24mL|4mL,3,"50884,53115,52363",9,A
+"pack_level_split(same L2, different pack - may be IDL design)",NOREPINEPHRINE,0.5mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,10mL|4mL,2,"53213,53212",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",NOREPINEPHRINE,1mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,10mL|1mL|20mL|4mL,4,"50047,52084,01620,52091",15,AB
+"pack_level_split(same L2, different pack - may be IDL design)",OLIMP WHEY PROTEIN COMPLEX,100%,POWDER,ORAL,1.8kg|2.27kg,2,"80705,80704",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",OLOPATADINE,0.6%,SPRAY,NASAL,15mL|20mL,2,"52459,18871",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",ONDANSETRON,2mg/1mL,INJECTION,PARENTERAL*,2mL|4mL,2,"02091,02092",13,A
+"pack_level_split(same L2, different pack - may be IDL design)",OPHTHALMIC BATH-1,1610mg/100mL,SOLUTION,OPHTHALMIC,20mL|60mL,2,"00932,15544",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",OPIUM,10mg/1mL,TINCTURE,ORAL,15mL|250mL|30mL|60mL,4,"53377,17486,53347,53348",8,A
+"pack_level_split(same L2, different pack - may be IDL design)",OSELTAMIVIR,30mg/5mL,POWDER|RECON_SOLN,ORAL,100mL|60mL,2,"50332,52806",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",OXALIPLATIN,5mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,10mL|20mL,2,"07041,07040",17,A
+"pack_level_split(same L2, different pack - may be IDL design)",OXYMETAZOLINE,0.05%,SPRAY,NASAL,15mL|20mL,2,"12319,13898",8,AB
+"pack_level_split(same L2, different pack - may be IDL design)",OXYMETAZOLINE,0.1%,SPRAY,NASAL,15mL|20mL,2,"51909,53424",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",PACLITAXEL,6mg/1mL,INJECTION,PARENTERAL*,16.7mL|25mL|50mL|5mL,4,"02396,02395,04098,50293",40,A
+"pack_level_split(same L2, different pack - may be IDL design)",PADAPON SODIUM C14 16 OLEFIN SULFONATE,30%,SOLUTION|CONC,TOPICAL,100L|200L,2,"27211,26585",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",PANITUMUMAB,20mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,20mL|5mL,2,"12541,12540",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",PAPAVERINE,20mg/1mL,INJECTION,PARENTERAL*,1mL|2mL,2,"53305,53026",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",PEDIATRIC GRIPPE,0.67mg/10mg/5mL,SYRUP,ORAL,120mL|60mL,2,"21610,00956",15,A
+"pack_level_split(same L2, different pack - may be IDL design)",PEGFILGRASTIM,10mg/1mL,INJECTION,PARENTERAL*,0.3mL|0.6mL,2,"51936,18972",10,A
+"pack_level_split(same L2, different pack - may be IDL design)",PEMETREXED,25mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,20mL|4mL,2,"53433,53432",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",PERITONEAL DIALYSIS I,,SOLUTION,,2L|5L,2,"00690,17169",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",PERITONEAL DIALYSIS II,,SOLUTION,,2L|5L,2,"00693,17170",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",PERMETHRIN,1%,SHAMPOO,TOPICAL,100mL|60mL,2,"53363,01779",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",PERMETHRIN,5%,CREAM,TOPICAL,30g|60g,2,"02449,53144",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",PETHIDINE,50mg/1mL,INJECTION,PARENTERAL*,1mL|2mL,2,"01354,01355",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",PHENYLEPHRINE,0.25%,SPRAY,NASAL,15mL|20mL,3,"51877,74036,12330",7,AB
+"pack_level_split(same L2, different pack - may be IDL design)",PHENYLEPHRINE,0.5%,SPRAY,NASAL,15mL|20mL,3,"51878,74037,10141",7,AB
+"pack_level_split(same L2, different pack - may be IDL design)",PHENYTOIN,30mg/5mL,SUSPENSION,ORAL,120mL|200mL,2,"06072,52698",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",PILOCARPINE,1.25%,SOLUTION,OPHTHALMIC,2.5mL|5mL,3,"53019,53368,74097",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",PIMECROLIMUS,1%,CREAM,TOPICAL,15g|30g,2,"07760,05421",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",PIPERAZINE,750mg/5mL,SYRUP,ORAL,100mL|60mL,2,"01012,52145",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",PIRACETAM,33.33%,LIQUID,ORAL,120mL|200mL,2,"01015,52769",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",PIROXICAM,0.5g/100g,GEL,TOPICAL,30g|60g,2,"01016,53216",10,A
+"pack_level_split(same L2, different pack - may be IDL design)",POLIOMYELITIS VACCINE,,INJECTION,PARENTERAL*,10dose|1dose|5dose,3,"14659,52083,52281",8,A
+"pack_level_split(same L2, different pack - may be IDL design)",PORACTANT ALFA,80mg/1mL,INJECTION,ENDOTRACHEAL,1.5mL|3mL,2,"52058,08501",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",POTASSIUM CHLORIDE,0.15%,INJECTION,PARENTERAL*,1000mL|500mL,2,"52103,52102",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",POTASSIUM CHLORIDE,0.3%,INJECTION,PARENTERAL*,1000mL|500mL,2,"52205,51572",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",POTASSIUM CHLORIDE CONCENTRATED,2mEq/1mL,INJECTION|CONC|SOLN,PARENTERAL*,10mL|50mL,2,"52379,00941",4,AB
+"pack_level_split(same L2, different pack - may be IDL design)",POVIDONE IODINE,10%,SOLUTION,TOPICAL,1000mL|110mL|120mL|250mL|30mL|3800mL|500mL|60mL,9,"01034,52030,73816,01035,52029,01031,07030,01040,73923",40,A
+"pack_level_split(same L2, different pack - may be IDL design)",POVIDONE IODINE,7.5%,SOLUTION,TOPICAL,1L|250mL|3.8L,3,"01036,01033,01032",13,A
+"pack_level_split(same L2, different pack - may be IDL design)",PREDNISOLONE,1%,SUSPENSION,OPHTHALMIC,10mL|5mL,2,"01046,52376",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",PRIMIDONE,125mg/5mL,SUSPENSION,ORAL,100mL|120mL|250mL,3,"53277,53388,01650",12,A
+"pack_level_split(same L2, different pack - may be IDL design)",PROGESTERONE,25mg/1mL,INJECTION,PARENTERAL*,1mL|2mL,2,"01057,53109",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",PROPOFOL,10mg/1mL,INJECTION|EMUL,PARENTERAL*,20mL|50mL,4,"01653,73932,01951,73940",19,A
+"pack_level_split(same L2, different pack - may be IDL design)",PROPRANOLOL,4.28mg/1mL,SYRUP,ORAL,120mL|60mL,2,"52837,53087",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",PYRVINIUM,50mg/5mL,SUSPENSION,ORAL,25mL|50mL,2,"52907,52906",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",RABIES IMMUNE GLOBULIN (HUMAN) 150,,INJECTION,PARENTERAL*,2mL|5mL,2,"01092,50927",5,AB
+"pack_level_split(same L2, different pack - may be IDL design)",RABIES VACCINE 2.5,,INJECTION|POWDER|RECON_SUSP|SUSP,PARENTERAL*,0.5mL|1mL,2,"14051,52107",11,A
+"pack_level_split(same L2, different pack - may be IDL design)",RAMUCIRUMAB,10mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,10mL|50mL,2,"22854,24006",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",RANITIDINE,75mg/5mL,SOLUTION,ORAL,120mL|200mL|240mL,3,"50289,17872,10188",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",RIFAMPICIN,20mg/1mL,SYRUP,ORAL,200mL|60mL,2,"14626,52408",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",RINGER,,INJECTION,PARENTERAL*,1000mL|250mL|500mL,3,"01106,17070,01107",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",RINGERS,,INJECTION,PARENTERAL*,1000mL|250mL|500mL,3,"01104,06423,04864",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",RISPERIDONE,1mg/1mL,SOLUTION,ORAL,100mL|120mL|30mL,3,"50088,53135,52191",8,A
+"pack_level_split(same L2, different pack - may be IDL design)",RITUXIMAB,10mg/1mL,INJECTION,PARENTERAL*,10mL|50mL,2,"02473,02474",10,A
+"pack_level_split(same L2, different pack - may be IDL design)",RITUXIMAB,120mg/1mL,INJECTION,PARENTERAL*,11.7mL|13.4mL,2,"52048,52049",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",ROCURONIUM,10mg/1mL,INJECTION,PARENTERAL*,10mL|5mL,2,"52073,17084",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",ROPIVACAINE,10mg/1mL,INJECTION,PARENTERAL*,10mL|20mL,2,"51968,51969",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",ROPIVACAINE,2mg/1mL,INJECTION,PARENTERAL*,100mL|10mL|20mL,3,"24603,50382,24604",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",ROPIVACAINE,7.5mg/1mL,INJECTION,PARENTERAL*,10mL|20mL,2,"51966,51967",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",RUXOLITINIB,1.5%,CREAM,TOPICAL,30g|60g,2,"53655,53610",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",SALICYLIC ACID COMPOUND,16.7%/16.7%,SOLUTION,TOPICAL,10mL|18mL,2,"52790,13800",5,AB
+"pack_level_split(same L2, different pack - may be IDL design)",SALMETEROL,25mcg/1dose,AEROSOL|METERED,RESPIRATORY,120dose|200dose,2,"01117,02278",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",SELENIUM,50mcg/1mL,INJECTION,PARENTERAL*,10mL|2mL,2,"52276,18407",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",SELENIUM SULFIDE,2.5%,SHAMPOO,TOPICAL,140mL|150mL,2,"52846,01122",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",SERTACONAZOLE,2%,CREAM,TOPICAL,15g|20g|30g,3,"15467,52329,02456",9,A
+"pack_level_split(same L2, different pack - may be IDL design)",SHOPA SODIUM LAURET,70%,SOLUTION,TOPICAL,|160L,2,"37218,27075",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",SILDENAFIL,1%,GEL,TOPICAL,15g|20g|30g,3,"51942,52667,51120",9,A
+"pack_level_split(same L2, different pack - may be IDL design)",SILVER SULFADIAZINE,1%,CREAM,TOPICAL,500g|50g,2,"01130,21719",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",SIM B COMPLEX,,SYRUP,ORAL,150mL|200mL,2,"83823,83824",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",SODIUM BICARBONATE,8.4%,INJECTION,PARENTERAL*,100mL|10mL|50mL,4,"51939,73903,53542,07601",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",SODIUM CHLORIDE,0.45%,INJECTION,PARENTERAL*,1000mL|250mL|500mL,3,"01149,06836,02186",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",SODIUM CHLORIDE,0.65%,SOLUTION,NASAL,18mL|20mL,2,"53246,01146",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",SODIUM CHLORIDE,0.65%,SPRAY,NASAL,15mL|20mL|25mL,3,"53229,07259,51911",11,A
+"pack_level_split(same L2, different pack - may be IDL design)",SODIUM CHLORIDE,0.9%,INJECTION,PARENTERAL*,1000mL|100mL|10mL|250mL|500mL|5mL,6,"08988,13016,01141,06417,51815,01144",20,A
+"pack_level_split(same L2, different pack - may be IDL design)",SODIUM CHLORIDE,0.9%,SOLUTION,IRRIGATION,1000mL|2L|3L|500mL,4,"01142,11545,01143,01145",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",SODIUM CHLORIDE,0.9%,SPRAY,NASAL,150mL|20mL,2,"53599,11633",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",SODIUM CHLORIDE,5%,INJECTION,PARENTERAL*,50mL|5mL,2,"51928,01148",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",SODIUM CHLORIDE,5%,SOLUTION,OPHTHALMIC,0.5mL|10mL,2,"50642,01147",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",SODIUM POLYSTYRENE SULFONATE,,POWDER|RECON_SUSP,ORAL,15g|454g,2,"53382,01156",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",SODIUM THIOSULFATE,250mg/1mL,INJECTION,PARENTERAL*,100mL|50mL,2,"52259,01158",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",SOMATROPIN,8mg/1mL,INJECTION,PARENTERAL*,1.5mL|2.5mL,2,"52210,52211",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",SOMATROPIN 10,,INJECTION,PARENTERAL*,0.4mL|1.5mL|3mL,3,"50071,53533,53328",16,A
+"pack_level_split(same L2, different pack - may be IDL design)",SUCCINYLCHOLINE,20mg/1mL,INJECTION,PARENTERAL*,|5mL,2,"52003,02401",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",SUFENTANIL,5mcg/1mL,INJECTION,PARENTERAL*,10mL|2mL|5mL,3,"01366,10214,10216",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",SUGAMMADEX,100mg/1mL,INJECTION,PARENTERAL*,2mL|5mL,3,"51961,74049,52300",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",SULFACETAMIDE,10%,SOLUTION,OPHTHALMIC,10mL|5mL,3,"01180,73926,52526",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",SULFACETAMIDE,20%,SOLUTION,OPHTHALMIC,10mL|5mL,3,"01181,74050,52527",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",SURFACTANT (BOVINE LIPID EXTRACT),27mg/1mL,INJECTION,,3mL|4mL|5mL,3,"53060,53059,21266",8,A
+"pack_level_split(same L2, different pack - may be IDL design)",TAVAN PLUS SURFACES DISINFECTANT SOLUTION BASED ON PERACETIC ACID,1%,SOLUTION,TOPICAL,10L|1L|5L,3,"28244,31529,32740",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",TAVAN PLUS SURFACES DISINFECTANT SOLUTION BASED ON PERACETIC ACID,5%,SOLUTION,TOPICAL,10L|20L|5L,3,"31525,28348,32739",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",TERBINAFINE,1%,CREAM,TOPICAL,15g|30g,2,"01196,53379",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",TETRACAINE,0.5%,SOLUTION,OPHTHALMIC,0.5mL|10mL|5mL,3,"52795,01204,52794",9,A
+"pack_level_split(same L2, different pack - may be IDL design)",TETRACYCLINE,3%,OINTMENT,TOPICAL,15g|30g,2,"01208,52979",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",THE ORDINARY ASCORBIC ACID,8%,SOLUTION,TOPICAL,2%|30mL,2,"24880,24871",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",TOCILIZUMAB,20mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,10mL|20mL|4mL,3,"50908,15157,16254",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",TRAMADOL,50mg/1mL,INJECTION,PARENTERAL*,1mL|2mL,2,"02708,53076",5,A
+"pack_level_split(same L2, different pack - may be IDL design)",TRETINOIN,0.05%,CREAM,TOPICAL,15g|30g,2,"01245,52304",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",TRIAMCINOLONE NN,1mg/2.5mg/100000/1g,OINTMENT,TOPICAL,15g|30g,3,"01251,73927,52980",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",TROPICAMIDE,0.5%,SOLUTION,OPHTHALMIC,0.5mL|10mL,2,"52008,01267",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",TROPICAMIDE,1%,SOLUTION,OPHTHALMIC,0.5mL|10mL,2,"52009,01742",4,AB
+"pack_level_split(same L2, different pack - may be IDL design)",USTEKINUMAB,90mg/1mL,INJECTION,PARENTERAL*,0.5mL|1mL,2,"53136,53138",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",VALPROATE,100mg/1mL,INJECTION,PARENTERAL*,10mL|3mL|4mL|5mL,4,"11366,11367,52223,17568",9,A
+"pack_level_split(same L2, different pack - may be IDL design)",VALPROATE,200mg/5mL,SYRUP,ORAL,120mL|250mL|300mL,3,"07669,52064,06170",7,AB
+"pack_level_split(same L2, different pack - may be IDL design)",VERAPAMIL,2.5mg/1mL,INJECTION,PARENTERAL*,2mL|4mL,2,"01280,53621",7,A
+"pack_level_split(same L2, different pack - may be IDL design)",VINORELBINE,10mg/1mL,INJECTION|CONC|SOLN,PARENTERAL*,1mL|5mL,2,"05005,05006",14,A
+"pack_level_split(same L2, different pack - may be IDL design)",VITAMIN A+D,,SOLUTION,ORAL,15mL|30mL,3,"43455,81497,84426",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",VITAMIN A+VITAMIN D3,,LIQUID,ORAL,15mL|30mL,2,"43979,40852",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",VITAMIN B6,100mg/1mL,INJECTION,PARENTERAL*,1mL|3mL,2,"53609,08620",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",VITAMIN C,,POWDER,ORAL,3.2g|6g,2,"44272,40917",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",VITAMIN C,1000mg,TABLET,ORAL,|1g,2,"41133,41067",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",VITAMIN C+ZINC,,POWDER,ORAL,1.3g|1.5g|1g,4,"40946,84134,41282,85669",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",VITAMIN D3,,SOLUTION,ORAL,15mL|30mL,2,"81522,84138",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",VITAMIN K1 (PHYTOMENADIONE),10mg/1mL,INJECTION,PARENTERAL*,0.2mL|1mL,2,"52768,01003",8,A
+"pack_level_split(same L2, different pack - may be IDL design)",WATER,,INJECTION,PARENTERAL*,1000mL|10mL|2mL|500mL|5mL,5,"02865,10764,01310,01311,10765",6,A
+"pack_level_split(same L2, different pack - may be IDL design)",YELLOW FEVER VACCINE,,INJECTION,PARENTERAL*,10dose|1dose|2dose,3,"01313,73838,73837",4,A
+"pack_level_split(same L2, different pack - may be IDL design)",ZINC GLUCONATE,,SYRUP,ORAL,120mL|180mL|200mL,3,"84378,43054,42364",3,A
+"pack_level_split(same L2, different pack - may be IDL design)",ZINC GLUCONATE,10mg,SYRUP,ORAL,120mL|200mL,2,"43434,43150",2,A
+"pack_level_split(same L2, different pack - may be IDL design)",ZINC SULFATE,,SYRUP,ORAL,120mL|200mL,2,"84391,84925",2,A

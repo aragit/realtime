@@ -1,0 +1,10 @@
+Location of drug_audit_v2.py:
+  src/drug_norm/drug_audit_v2.py (root-level script, not inside src/drug_norm package)
+
+When it was created:
+  Commit 936b4be, dated 2026-12-04 00:14:53 +0845 (today)
+
+Primary entrypoint status:
+  - src/drug_norm/audit.py remains a modular wrapper used by the CLI (e.g., python -m drug_norm.cli groups, scope-audit) and by the package-level run_audit function.
+  - drug_audit_v2.py is the main monolithic pipeline for running a full Tamin audit with PDF and sheet; it is invoked directly, e.g., python drug_audit_v2.py --tamin Tamin-drugs.xlsx --sheet "داروهای تأمین" --pdf 26.pdf --out out_v2_full.
+  - Both scripts coexist; drug_audit_v2.py has not replaced audit.py. The choice of which to run depends on the desired scope: use drug_audit_v2.py for the end‑to‑end Tamin audit; use audit.py (via CLI or import) for sub‑tasks, group exports, or when working with the modular package structure.

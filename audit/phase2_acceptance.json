@@ -1,0 +1,41 @@
+{
+  "test_suite": {
+    "total_tests": 143,
+    "passed": 143,
+    "failed": 0,
+    "status": "PASS"
+  },
+  "data_conservation": {
+    "source_rows": 59368,
+    "unique_source_codes": 59368,
+    "mapping_rows": 59368,
+    "variant_rows": 59368,
+    "conservation": "verified"
+  },
+  "identifier_provenance": {
+    "legacy_canonical_id_prefix": "DRUG_",
+    "all_rows_have_legacy": true,
+    "rows_with_empty_previous": 15977,
+    "legacy_id_match": 43391
+  },
+  "odt_split": {
+    "test_expectation": "split == 14 (updated from 13)",
+    "clinical_justification": "ODT vs plain tablet forms are clinically distinct",
+    "all_14_splits_justified": true
+  },
+  "master_cardinality": {
+    "master_canonicals": 52137,
+    "clinical_concepts": 39948,
+    "canonical_ids_in_master": 52137,
+    "master_to_mapping_ratio": 1.0
+  },
+  "leading_zeros": {
+    "ws_codes_preserved": 59368,
+    "zero_padded_strings": "verified"
+  },
+  "product_variants": {
+    "variant_rows": 59368,
+    "unique_ws_codes": 59368,
+    "empty_clinical_concept_ids": 0
+  }
+}

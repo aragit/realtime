@@ -1,0 +1,42 @@
+{
+  "round2_file": "artifacts/task_b_verification/round2/r1_radiopharmaceutical.txt",
+  "round2_file_present_on_disk": false,
+  "reconstruction_note": "The round2 R1 file was absent from disk. The four names and their rows were recovered from the prior session and are listed in r1_radiopharmaceutical.txt and blocker1_r1_rows.csv.",
+  "r1_names": [
+    "(18F) FLUDEOXYGLUCOSE 10 mCi INJECTION, SOLUTION PARENTERAL",
+    "18F-FBP 5 mCi INJECTION, SOLUTION PARENTERAL",
+    "153 Sm-EDTMP 150 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL",
+    "AC-225-DOTATATE 0.2 mCi INJECTION, SOLUTION PARENTERAL"
+  ],
+  "r1_physical_rows": 5,
+  "r1_final_scope_disposition_counts": {
+    "in_scope_drug": 5
+  },
+  "r1_final_scope_reason_counts": {
+    "": 5
+  },
+  "r1_final_matched_rule_name_counts": {
+    "": 5
+  },
+  "r1_detail_matches_total": 148,
+  "r1_detail_matches_by_disposition": {
+    "in_scope_drug": 143,
+    "needs_review": 5
+  },
+  "r1_out_of_scope_rows": 0,
+  "out_of_scope_register_radiopharmaceutical": 0,
+  "answer": "The true final answer for the four round2 R1 names is in_scope_drug (bucket A, scope radiopharmaceutical), with empty scope_reason and empty matched rule name. They are not out_of_scope with reason radiopharmaceutical.",
+  "why": "apply_scope_disposition only runs classify_out_of_scope_detail for bucket OUT_OF_SCOPE. These rows are bucket A. Separately, classify_out_of_scope_detail would label 148 rows as radiopharmaceutical, but 143 are in_scope_drug and 5 are needs_review, so 0 enter the out-of-scope register.",
+  "abhayrab": {
+    "name": "ABHAYRAB VACCINE INJECTION, POWDER, FOR SUSPENSION PARENTERAL 2.5 [iU] 0.5 mL",
+    "row_id": "174",
+    "wsSrvCode": "65743",
+    "gSrvCode": "14051",
+    "scope": "vaccine_biologic",
+    "bucket": "A",
+    "scope_disposition": "in_scope_drug",
+    "scope_reason": null,
+    "matched_rule_name": null,
+    "source_file": "out_v2_full/rows_audited.csv"
+  }
+}

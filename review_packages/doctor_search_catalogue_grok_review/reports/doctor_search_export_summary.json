@@ -1,0 +1,65 @@
+{
+  "total_ws_records": 59368,
+  "total_drug_ws_records": 36811,
+  "total_non_drug_ws_records": 22557,
+  "clean_resolved": {
+    "ws_products": 14958,
+    "unique_concepts": 4014
+  },
+  "pharmacist_review": {
+    "ws_products": 21612,
+    "unique_concepts": 16601
+  },
+  "not_resolved": {
+    "ws_products": 241,
+    "unique_concepts": 86
+  },
+  "excluded_product_count": 22557,
+  "concept_overlap_count": 0,
+  "variant_count_distribution": {
+    "1": 15818,
+    "2": 1901,
+    "3": 1036,
+    "4": 538,
+    "5": 346,
+    "6": 274,
+    "7": 188,
+    "8": 143,
+    "9": 100,
+    "10": 66,
+    "11": 55,
+    "12": 43,
+    "13": 32,
+    "14": 25,
+    "15": 30,
+    "16": 20,
+    "17": 18,
+    "18": 15,
+    "19": 11,
+    "20": 9,
+    "21": 9,
+    "22": 2,
+    "23": 2,
+    "24": 4,
+    "25": 3,
+    "26": 2,
+    "27": 2,
+    "29": 1,
+    "32": 1,
+    "34": 2,
+    "37": 1,
+    "44": 2,
+    "47": 1,
+    "58": 1
+  },
+  "validation_results": {
+    "total_population_assert": true,
+    "ws_conservation_assert": true,
+    "concept_conservation_assert": true,
+    "uniqueness_assert": true,
+    "cross_file_exclusion_assert": true,
+    "concept_integrity_assert": true,
+    "product_variant_integrity_assert": true
+  },
+  "final_export_decision": "EXPORT_COMPLETE_WITH_RECONCILED_COUNT_DIFFERENCES"
+}

@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f6fbfb" />
+  <meta name="description" content="Reviewed inventory of data-quality issues identified in the Tamin insurance catalog and its processing pipeline." />
+  <title>Tamin Data Issues | EDA & Pipeline Review</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#15333a; --muted:#60767b; --line:#dce9e8; --mint:#dff5ee; --blue:#e8f2ff; }
+    html { scroll-behavior:smooth; }
+    body { font-family:'DM Sans',sans-serif; color:var(--ink); background:#f6fbfb; }
+    h1,h2,h3,.display { font-family:'Manrope',sans-serif; }
+    .mesh { background-image:radial-gradient(circle at 1px 1px,rgba(26,111,118,.10) 1px,transparent 0); background-size:24px 24px; }
+    .hero-wash { background:radial-gradient(ellipse at 12% 5%,rgba(160,226,210,.48),transparent 42%),radial-gradient(ellipse at 88% 20%,rgba(180,211,255,.52),transparent 38%),linear-gradient(135deg,#f9fdfc 0%,#edf7f8 100%); }
+    .glass { background:rgba(255,255,255,.82); backdrop-filter:blur(12px); }
+    .card { border:1px solid var(--line); background:rgba(255,255,255,.92); box-shadow:0 8px 26px rgba(23,66,73,.045); transition:transform .22s ease, box-shadow .22s ease, border-color .22s ease; }
+    .card:hover { transform:translateY(-3px); box-shadow:0 16px 35px rgba(23,66,73,.09); border-color:#b9d8d4; }
+    .pill { border:1px solid var(--line); background:#fff; transition:all .18s ease; }
+    .pill.active { background:#173f47; color:#fff; border-color:#173f47; }
+    .reveal { animation:rise .65s both; }
+    @keyframes rise { from {opacity:0; transform:translateY(14px)} to {opacity:1; transform:translateY(0)} }
+    .status-confirmed { color:#08765d; background:#e2f7ef; border:1px solid #b9ead7; }
+    .status-partial { color:#8a5a08; background:#fff5da; border:1px solid #f2dfaa; }
+    .status-unverified { color:#52666c; background:#eef3f4; border:1px solid #dce5e6; }
+    .status-correction { color:#5d50a6; background:#f0edff; border:1px solid #dcd5ff; }
+    .number { background:linear-gradient(140deg,#e1f4ee,#e8f1ff); color:#1e5960; }
+    .code { background:#102f36; color:#d5f5e9; }
+    .soft-divider { background:linear-gradient(90deg,transparent,#d8e8e5,transparent); height:1px; }
+    .filter-hidden { display:none !important; }
+    @media (prefers-reduced-motion: reduce) { html{scroll-behavior:auto} *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important} }
+  </style>
+</head>
+<body>
+  <header class="hero-wash mesh relative overflow-hidden">
+    <div class="absolute -right-20 -top-24 h-80 w-80 rounded-full bg-white/40 blur-3xl"></div>
+    <div class="relative mx-auto max-w-7xl px-5 pb-16 pt-8 sm:px-8 lg:px-10 lg:pb-24">
+      <nav class="flex items-center justify-between" aria-label="Main navigation">
+        <a href="#top" class="flex items-center gap-3">
+          <span class="grid h-10 w-10 place-items-center rounded-2xl bg-[#17434b] text-white shadow-lg shadow-teal-900/10">✚</span>
+          <span class="text-sm font-bold tracking-wide text-[#21434a]">TAMIN <span class="font-medium text-[#789095]">/ DATA REVIEW</span></span>
+        </a>
+        <a href="#issues" class="hidden rounded-full border border-[#cfe0df] bg-white/70 px-4 py-2 text-sm font-semibold text-[#31575d] transition hover:bg-white sm:inline-flex">Explore 17 findings <span class="ml-2">↘</span></a>
+      </nav>
+
+      <div id="top" class="grid items-end gap-12 pt-16 lg:grid-cols-[1.3fr_.7fr] lg:pt-24">
+        <div class="reveal max-w-3xl">
+          <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-[#c8e4dc] bg-white/70 px-3 py-1.5 text-xs font-bold uppercase tracking-[.13em] text-[#277566]"><span class="h-2 w-2 rounded-full bg-[#39a987]"></span> EDA findings · engineering review</div>
+          <h1 class="display text-4xl font-extrabold leading-[1.08] tracking-tight text-[#15383f] sm:text-5xl lg:text-6xl">17 data issues.<br><span class="bg-gradient-to-r from-[#178b78] to-[#477bc0] bg-clip-text text-transparent">One clearer picture.</span></h1>
+          <p class="mt-6 max-w-2xl text-lg leading-8 text-[#5b747a]">A reviewed inventory of the data-quality, classification, and downstream handling problems surfaced while working with Tamin’s 59,368-row insurance catalog.</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#issues" class="rounded-full bg-[#17434b] px-5 py-3 text-sm font-bold text-white shadow-lg shadow-teal-900/10 transition hover:-translate-y-0.5 hover:bg-[#205a61]">Review the findings <span class="ml-2">→</span></a>
+            <a href="#review-notes" class="rounded-full border border-[#c9dddc] bg-white/75 px-5 py-3 text-sm font-bold text-[#31575d] transition hover:bg-white">Read verification notes</a>
+          </div>
+        </div>
+        <div class="reveal grid grid-cols-2 gap-3" style="animation-delay:.12s">
+          <div class="glass rounded-3xl border border-white p-5 shadow-sm"><div class="text-xs font-bold uppercase tracking-wider text-[#7a9296]">Source rows</div><div class="display mt-2 text-3xl font-extrabold text-[#1d4850]">59,368</div><div class="mt-1 text-xs text-[#72888c]">Tamin insurance list</div></div>
+          <div class="glass rounded-3xl border border-white p-5 shadow-sm"><div class="text-xs font-bold uppercase tracking-wider text-[#7a9296]">Issue patterns</div><div class="display mt-2 text-3xl font-extrabold text-[#1d4850]">17</div><div class="mt-1 text-xs text-[#72888c]">Across 5 categories</div></div>
+          <div class="glass col-span-2 rounded-3xl border border-white p-5 shadow-sm">
+            <div class="flex items-center justify-between gap-4"><div><div class="text-xs font-bold uppercase tracking-wider text-[#7a9296]">Evidence status</div><div class="mt-1 text-sm font-semibold text-[#31575d]">Not every row-level example is publicly reproducible</div></div><div class="rounded-2xl bg-[#e5f4ef] p-3 text-xl">⌕</div></div>
+            <div class="mt-4 flex flex-wrap gap-2"><span class="status-confirmed rounded-full px-2.5 py-1 text-[11px] font-bold">Code / fixture verified</span><span class="status-partial rounded-full px-2.5 py-1 text-[11px] font-bold">Partially supported</span><span class="status-unverified rounded-full px-2.5 py-1 text-[11px] font-bold">Needs source evidence</span><span class="status-correction rounded-full px-2.5 py-1 text-[11px] font-bold">Wording corrected</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-7xl px-5 py-14 sm:px-8 lg:px-10 lg:py-20">
+    <section class="mb-14 grid gap-6 lg:grid-cols-[.8fr_1.2fr]">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-[.16em] text-[#2a8b78]">How to read this page</p>
+        <h2 class="display mt-3 text-2xl font-extrabold tracking-tight text-[#173c43] sm:text-3xl">Separate source defects from pipeline defects.</h2>
+      </div>
+      <div class="rounded-3xl border border-[#dce9e8] bg-white p-6 text-sm leading-7 text-[#5d7479] shadow-sm">
+        The 17 items below combine original-data conditions, normalization challenges, classification risks, and downstream UI or algorithm defects. Those are not all the same kind of problem. Each finding therefore carries an evidence label. “Code / fixture verified” means the public repository contains relevant logic or a sample row; it does not mean the complete 59,368-row workbook was independently re-run.
+      </div>
+    </section>
+
+    <section id="issues" class="scroll-mt-8">
+      <div class="mb-7 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+        <div><p class="text-xs font-bold uppercase tracking-[.16em] text-[#2a8b78]">Issue register</p><h2 class="display mt-2 text-3xl font-extrabold tracking-tight text-[#173c43]">The 17 findings</h2><p class="mt-2 text-sm text-[#70868a]">Search by keyword or filter by category and verification status.</p></div>
+        <div class="w-full md:max-w-xs"><label for="search" class="mb-1.5 block text-xs font-bold text-[#60777c]">Search issues</label><input id="search" type="search" placeholder="e.g. gSrvCode, strength, supplement…" class="w-full rounded-xl border border-[#d6e5e3] bg-white px-4 py-3 text-sm outline-none transition placeholder:text-[#a0b1b3] focus:border-[#65b7a4] focus:ring-4 focus:ring-[#dff4ee]" /></div>
+      </div>
+      <div class="mb-7 flex flex-wrap gap-2" id="filters">
+        <button class="pill active rounded-full px-4 py-2 text-xs font-bold" data-filter="all">All categories</button>
+        <button class="pill rounded-full px-4 py-2 text-xs font-bold text-[#547076]" data-filter="code">Code & structure</button>
+        <button class="pill rounded-full px-4 py-2 text-xs font-bold text-[#547076]" data-filter="format">Formatting</button>
+        <button class="pill rounded-full px-4 py-2 text-xs font-bold text-[#547076]" data-filter="brand">Brand & product</button>
+        <button class="pill rounded-full px-4 py-2 text-xs font-bold text-[#547076]" data-filter="scope">Scope contamination</button>
+        <button class="pill rounded-full px-4 py-2 text-xs font-bold text-[#547076]" data-filter="system">System blindspots</button>
+      </div>
+
+      <div class="space-y-12" id="issue-groups">
+        <section data-group="code">
+          <div class="mb-5 flex items-center gap-3"><span class="number grid h-10 w-10 place-items-center rounded-2xl font-extrabold">01</span><div><h3 class="display text-xl font-extrabold">Code & structural issues</h3><p class="text-xs text-[#829598]">Identity, hierarchy, and code preservation</p></div></div>
+          <div class="grid gap-4 md:grid-cols-2">
+            <article class="card issue rounded-2xl p-5" data-cat="code" data-search="missing generic code gsrvcode 81144 5-htp blank null task c candidate resolution">
+              <div class="flex items-start justify-between gap-3"><span class="text-xs font-bold text-[#88a0a4]">01 / CODE</span><span class="status-partial rounded-full px-2.5 py-1 text-[10px] font-bold">Partially supported</span></div>
+              <h4 class="mt-3 text-lg font-bold">Missing generic code (`gSrvCode`)</h4>
+              <p class="mt-2 text-sm leading-6 text-[#61777c]">Some source rows have a blank generic-code field. The current pipeline sends null-code records through candidate linking; that is not the same as writing an inherited code back into the original field.</p>
+              <div class="mt-4 rounded-xl bg-[#f3f8f8] p-3 text-sm"><span class="font-semibold text-[#335d63]">Example supplied:</span> `81144` — `5-HTP CAPSULE ORAL 100 mg` (claimed blank `gSrvCode`).</div>
+              <p class="mt-3 text-xs leading-5 text-[#778c90]">Review note: the public code supports null-code candidate resolution, but the exact 81144 row and any Task A mutation need the original workbook/run artifact.</p>
+            </article>
+            <article class="card issue rounded-2xl p-5" data-cat="code" data-search="parent child hierarchy 50181 66715 parent code inheritance task a">
+              <div class="flex items-start justify-between gap-3"><span class="text-xs font-bold text-[#88a0a4]">02 / STRUCTURE</span><span class="status-unverified rounded-full px-2.5 py-1 text-[10px] font-bold">Needs source evidence</span></div>
+              <h4 class="mt-3 text-lg font-bold">Parent / child reference pattern</h4>
+              <p class="mt-2 text-sm leading-6 text-[#61777c]">A parent product row may have a blank generic pointer while a child row references the parent's code. This is a hierarchy-resolution case, not automatically proof that the insurer “forgot” a code.</p>
+              <div class="mt-4 rounded-xl bg-[#f3f8f8] p-3 text-sm"><span class="font-semibold text-[#335d63]">Example supplied:</span> parent `50181` blank; child `66715` references `50181`.</div>
+              <p class="mt-3 text-xs leading-5 text-[#778c90]">Review note: the current public coverage-inheritance test studies parent/child coverage values. It does not demonstrate generic-code inheritance from child to parent.</p>
+            </article>
+            <article class="card issue rounded-2xl p-5" data-cat="code" data-search="duplicate names multiple tamin codes wsSrvCode 60002 00003 acetaminophen">
+              <div class="flex items-start justify-between gap-3"><span class="text-xs font-bold text-[#88a0a4]">03 / IDENTITY</span><span class="status-partial rounded-full px-2.5 py-1 text-[10px] font-bold">Partially supported</span></div>
+              <h4 class="mt-3 text-lg font-bold">Same description, multiple Tamin codes</h4>
+              <p class="mt-2 text-sm leading-6 text-[#61777c]">Identical product descriptions can occur under different `wsSrvCode` values. That creates a one-to-many reconciliation requirement; it is not automatically a billing error if every source code remains traceable.</p>
+              <div class="mt-4 rounded-xl bg-[#f3f8f8] p-3 text-sm"><span class="font-semibold text-[#335d63]">Example supplied:</span> `60002` and `00003` — same acetaminophen solution description.</div>
+              <p class="mt-3 text-xs leading-5 text-[#778c90]">Public fixture corroboration: ABACAVIR has the same description under `wsSrvCode` 66346 and 20003, both associated with `gSrvCode` 20003. The exact acetaminophen pair still needs the source workbook.</p>
+            </article>
+            <article class="card issue rounded-2xl p-5" data-cat="code" data-search="zero padding leading zeros 00001 00003 02015 varchar integer string">
+              <div class="flex items-start justify-between gap-3"><span class="text-xs font-bold text-[#88a0a4]">04 / DATA TYPE</span><span class="status-confirmed rounded-full px-2.5 py-1 text-[10px] font-bold">Code / fixture verified</span></div>
+              <h4 class="mt-3 text-lg font-bold">Leading-zero preservation</h4>
+              <p class="mt-2 text-sm leading-6 text-[#61777c]">Codes imported as integers lose leading zeros. They should be loaded and exported as strings (`VARCHAR` / text), preserving their original identifier representation.</p>
+              <div class="mt-4 rounded-xl bg-[#f3f8f8] p-3 text-sm"><span class="font-semibold text-[#335d63]">Fixture examples:</span> `00001`, `02015`. `00003` is an additional example supplied for review.</div>
+              <p class="mt-3 text-xs leading-5 text-[#778c90]">The current QA checks compare code strings and detect `.0` suffixes. See <a class="font-semibold text-[#24816f] underline" href="https://github.com/aragit/audit_dup/blob/main/qa_eval.py" target="_blank" rel="noreferrer">qa_eval.py</a>.</p>
+            </article>
+          </div>
+        </section>
+
+        <section data-group="format">
+          <div class="mb-5 flex items-center gap-3"><span class="number grid h-10 w-10 place-items-center rounded-2xl font-extrabold">02</span><div><h3 class="display text-xl font-extrabold">Formatting & typographical issues</h3><p class="text-xs text-[#829598]">Text representation, language, and terminology</p></div></div>
+          <div class="grid gap-4 md:grid-cols-2">
+            <article class="card issue rounded-2xl p-5" data-cat="format" data-search="case sensitivity units 15 G 15 g ACDIN W4 normalization">
+              <div class="flex items-start justify-between gap-3"><span class="text-xs font-bold text-[#88a0a4]">05 / NORMALIZATION</span><span class="status-partial rounded-full px-2.5 py-1 text-[10px] font-bold">Partially supported</span></div>
+              <h4 class="mt-3 text-lg font-bold">Case variation in units</h4>
+              <p class="mt-2 text-sm leading-6 text-[#61777c]">The same unit can appear in different letter cases (`G` versus `g`). Raw string matching may treat these as different, while unit-aware parsing should normalize them consistently.</p>
+              <div class="mt-4 rounded-xl bg-[#f3f8f8] p-3 text-sm"><span class="font-semibold text-[#335d63]">Example supplied:</span> ACDIN GEL TOPICAL `15 G` (98686) vs `15 g` (92297).</div>
+              <p class="mt-3 text-xs leading-5 text-[#778c90]">The current unit parser uppercases unit tokens before lookup. The exact source rows and the named “W4 rule” are not independently visible in the public repository.</p>
+            </article>
+            <article class="card issue rounded-2xl p-5" data-cat="format" data-search="mixed languages persian english arabic characters insulin pen expipen">
+              <div class="flex items-start justify-between gap-3"><span class="text-xs font-bold text-[#88a0a4]">06 / LANGUAGE</span><span class="status-partial rounded-full px-2.5 py-1 text-[10px] font-bold">Partially supported</span></div>
+              <h4 class="mt-3 text-lg font-bold">Mixed Persian / English text</h4>
+              <p class="mt-2 text-sm leading-6 text-[#61777c]">Product names can mix Latin brand names with Persian descriptions, digits, or device terms. Normalization must preserve the information while standardizing Persian/Arabic character variants and digits.</p>
+              <div class="mt-4 rounded-xl bg-[#f3f8f8] p-3 text-sm"><span class="font-semibold text-[#335d63]">Example supplied:</span> `(exipen) قلم تزریق انسولین`.</div>
+              <p class="mt-3 text-xs leading-5 text-[#778c90]">Public code includes Persian character/digit normalization and Persian device keywords. This confirms implementation support, not the exact frequency of mixed-language rows.</p>
+            </article>
+            <article class="card issue rounded-2xl p-5" data-cat="format" data-search="synonym ingredient acetaminophen paracetamol aliases international generic name">
+              <div class="flex items-start justify-between gap-3"><span class="text-xs font-bold text-[#88a0a4]">07 / TERMINOLOGY</span><span class="status-confirmed rounded-full px-2.5 py-1 text-[10px] font-bold">Code verified</span></div>
+              <h4 class="mt-3 text-lg font-bold">Synonymous ingredient names</h4>
+              <p class="mt-2 text-sm leading-6 text-[#61777c]">One active ingredient may be represented by different accepted names. These aliases must be normalized before comparing clinical signatures.</p>
+              <div class="mt-4 rounded-xl bg-[#f3f8f8] p-3 text-sm"><span class="font-semibold text-[#335d63]">Example:</span> `ACETAMINOPHEN` ↔ `PARACETAMOL`.</div>
+              <p class="mt-3 text-xs leading-5 text-[#778c90]">The repository contains an explicit `PARACETAMOL → ACETAMINOPHEN` alias. Describe this as alias/equivalence logic; the current public pipeline does not implement a graph-clustering engine.</p>
+            </article>
+          </div>
+        </section>
+
+        <section data-group="brand">
+          <div class="mb-5 flex items-center gap-3"><span class="number grid h-10 w-10 place-items-center rounded-2xl font-extrabold">03</span><div><h3 class="display text-xl font-extrabold">Brand & product representation</h3><p class="text-xs text-[#829598]">Brand labels, clinical identity, combinations, and packaging</p></div></div>
+          <div class="grid gap-4 md:grid-cols-2">
+            <article class="card issue rounded-2xl p-5" data-cat="brand" data-search="brand names brackets Zytiga Xebron Vivabi parser brand tag">
+              <div class="flex items-start justify-between gap-3"><span class="text-xs font-bold text-[#88a0a4]">08 / BRAND</span><span class="status-partial rounded-full px-2.5 py-1 text-[10px] font-bold">Partially supported</span></div>
+              <h4 class="mt-3 text-lg font-bold">Brand names embedded in brackets</h4>
+              <p class="mt-2 text-sm leading-6 text-[#61777c]">A brand tag appended to a generic product name can create many raw strings for the same strength-specific clinical concept. The brand should be retained as an attribute, not mistaken for a new ingredient.</p>
+              <div class="mt-4 rounded-xl bg-[#f3f8f8] p-3 text-sm"><span class="font-semibold text-[#335d63]">Examples supplied:</span> `[ZYTIGA]`, `[XEBRON]`, `[VIVABI]`.</div>
+              <p class="mt-3 text-xs leading-5 text-[#778c90]">The parser extracts bracketed text as a brand tag. Public sample rows also show `[A-BEC]`, `[ABACWON]`, and `[ORENCIA]`. The specific Abiraterone brand list needs full-data confirmation.</p>
+            </article>
+            <article class="card issue rounded-2xl p-5" data-cat="brand" data-search="strength variations abemaciclib 50 100 150 200 mg same concept l2">
+              <div class="flex items-start justify-between gap-3"><span class="text-xs font-bold text-[#88a0a4]">09 / STRENGTH</span><span class="status-correction rounded-full px-2.5 py-1 text-[10px] font-bold">Wording corrected</span></div>
+              <h4 class="mt-3 text-lg font-bold">Multiple strengths of the same ingredient</h4>
+              <p class="mt-2 text-sm leading-6 text-[#61777c]">Different strengths are related products, but they should <strong>not</strong> be collapsed into one strength-agnostic L2 concept. The current L2 identity incorporates ingredient, normalized strength, form, and route.</p>
+              <div class="mt-4 rounded-xl bg-[#f3f8f8] p-3 text-sm"><span class="font-semibold text-[#335d63]">Example supplied:</span> ABEMACICLIB 50 / 100 / 150 / 200 mg.</div>
+              <p class="mt-3 text-xs leading-5 text-[#778c90]">Correct framing: distinct strength-specific concepts can belong to the same ingredient family. The public fixture also contains Abiraterone 250 mg and 500 mg rows.</p>
+            </article>
+            <article class="card issue rounded-2xl p-5" data-cat="brand" data-search="pack size variations ABAN bleach liquid 1 L 4 L 700 mL packaging pack variants">
+              <div class="flex items-start justify-between gap-3"><span class="text-xs font-bold text-[#88a0a4]">10 / PACK</span><span class="status-correction rounded-full px-2.5 py-1 text-[10px] font-bold">Example should change</span></div>
+              <h4 class="mt-3 text-lg font-bold">Pack-size variations</h4>
+              <p class="mt-2 text-sm leading-6 text-[#61777c]">The same clinical presentation may be sold in different package quantities. Pack size should normally be represented as a product/pack variant, not confused with active strength or used alone to create a new clinical ingredient concept.</p>
+              <div class="mt-4 rounded-xl bg-[#f3f8f8] p-3 text-sm"><span class="font-semibold text-[#335d63]">Example supplied:</span> ABAN BLEACHING LIQUID `1 L`, `4 L`, `700 mL`.</div>
+              <p class="mt-3 text-xs leading-5 text-[#778c90]">Caveat: bleach is non-clinical, so it is a poor example for the drug-catalog merge rule. Use a confirmed clinical product's pack variants in the presentation.</p>
+            </article>
+            <article class="card issue rounded-2xl p-5" data-cat="brand" data-search="complex combinations multiple active ingredients acetaminophen caffeine ibuprofen parser combination strength">
+              <div class="flex items-start justify-between gap-3"><span class="text-xs font-bold text-[#88a0a4]">11 / COMBINATION</span><span class="status-confirmed rounded-full px-2.5 py-1 text-[10px] font-bold">Code / fixture verified</span></div>
+              <h4 class="mt-3 text-lg font-bold">Multi-ingredient combinations</h4>
+              <p class="mt-2 text-sm leading-6 text-[#61777c]">Combination products must preserve each active ingredient and its corresponding strength. They should not be treated as a single-ingredient product or merged with one of their components.</p>
+              <div class="mt-4 rounded-xl bg-[#f3f8f8] p-3 text-sm"><span class="font-semibold text-[#335d63]">Verified fixture example:</span> ACETAMINOPHEN / CAFFEINE / ASA — `162.5 mg / 32.5 mg / 325 mg`.</div>
+              <p class="mt-3 text-xs leading-5 text-[#778c90]">The parser supports multi-component strength chains and ingredient splitting. The alternative ibuprofen example supplied in the draft was not found in the public fixture.</p>
+            </article>
+          </div>
+        </section>
+
+        <section data-group="scope">
+          <div class="mb-5 flex items-center gap-3"><span class="number grid h-10 w-10 place-items-center rounded-2xl font-extrabold">04</span><div><h3 class="display text-xl font-extrabold">Non-clinical & scope contamination</h3><p class="text-xs text-[#829598]">Products that require a clinical relevance decision</p></div></div>
+          <div class="grid gap-4 md:grid-cols-2">
+            <article class="card issue rounded-2xl p-5" data-cat="scope" data-search="cleaning products dishwasher gel bleach liquid household chemicals out of scope classifier cleaning class">
+              <div class="flex items-start justify-between gap-3"><span class="text-xs font-bold text-[#88a0a4]">12 / CLEANING</span><span class="status-unverified rounded-full px-2.5 py-1 text-[10px] font-bold">Needs source evidence</span></div>
+              <h4 class="mt-3 text-lg font-bold">Household cleaning products</h4>
+              <p class="mt-2 text-sm leading-6 text-[#61777c]">Household detergents and bleach should not appear as prescribable clinical products. They may still need a retained source-row disposition for auditing.</p>
+              <div class="mt-4 rounded-xl bg-[#f3f8f8] p-3 text-sm"><span class="font-semibold text-[#335d63]">Examples supplied:</span> `4 ECO DISHWASHER GEL`, `ABC BLEACHING LIQUID`.</div>
+              <p class="mt-3 text-xs leading-5 text-[#778c90]">Important: the current public classifier has no explicit `cleaning` category or dedicated cleaning rule. Confirm the examples in the source workbook and implement an explicit disposition if this category is required.</p>
+            </article>
+            <article class="card issue rounded-2xl p-5" data-cat="scope" data-search="cosmetics shampoo personal care 2004 anti crack 3DCOOL fixture">
+              <div class="flex items-start justify-between gap-3"><span class="text-xs font-bold text-[#88a0a4]">13 / COSMETICS</span><span class="status-confirmed rounded-full px-2.5 py-1 text-[10px] font-bold">Code / fixture verified</span></div>
+              <h4 class="mt-3 text-lg font-bold">Cosmetics & personal-care products</h4>
+              <p class="mt-2 text-sm leading-6 text-[#61777c]">Personal-care products can be mixed with medicinal products. However, not every topical or cosmetic product is automatically non-clinical; medicated products need a separate clinical assessment.</p>
+              <div class="mt-4 rounded-xl bg-[#f3f8f8] p-3 text-sm"><span class="font-semibold text-[#335d63]">Verified fixture examples:</span> `2004 CREAM ANTI CRACK`, `3DCOOL SHAMPOO`.</div>
+              <p class="mt-3 text-xs leading-5 text-[#778c90]">The public fixture contains these records, and the root classifier includes a `cosmetic_personal_care` class.</p>
+            </article>
+            <article class="card issue rounded-2xl p-5" data-cat="scope" data-search="food items cheese powder AB E PANIR GE pure food classification">
+              <div class="flex items-start justify-between gap-3"><span class="text-xs font-bold text-[#88a0a4]">14 / FOOD</span><span class="status-partial rounded-full px-2.5 py-1 text-[10px] font-bold">Partially supported</span></div>
+              <h4 class="mt-3 text-lg font-bold">Food and nutrition products</h4>
+              <p class="mt-2 text-sm leading-6 text-[#61777c]">Food-like products need to be distinguished from supplements and clinically indicated nutrition products. Product wording alone may not establish intended use.</p>
+              <div class="mt-4 rounded-xl bg-[#f3f8f8] p-3 text-sm"><span class="font-semibold text-[#335d63]">Example supplied:</span> `AB E PANIR GE POWDER ORAL 250 g` (cheese powder).</div>
+              <p class="mt-3 text-xs leading-5 text-[#778c90]">That exact row is not in the public sample. A separate sample includes a chocolate ice-cream powder record flagged as mixed/ambiguous; it does not independently verify the cheese-powder example.</p>
+            </article>
+            <article class="card issue rounded-2xl p-5" data-cat="scope" data-search="hidden supplements IMMUNSUPPORT PLUS CAPSULE ambiguous brand name clinically searchable">
+              <div class="flex items-start justify-between gap-3"><span class="text-xs font-bold text-[#88a0a4]">15 / SUPPLEMENTS</span><span class="status-correction rounded-full px-2.5 py-1 text-[10px] font-bold">Policy correction required</span></div>
+              <h4 class="mt-3 text-lg font-bold">Supplements hidden by ambiguous names</h4>
+              <p class="mt-2 text-sm leading-6 text-[#61777c]">A brand-only name may not reveal whether the product is a supplement. Ingredient, label, regulatory, or manufacturer evidence may be required to classify it correctly.</p>
+              <div class="mt-4 rounded-xl bg-[#f3f8f8] p-3 text-sm"><span class="font-semibold text-[#335d63]">Example supplied:</span> `IMMUNSUPPORT PLUS CAPSULE`.</div>
+              <p class="mt-3 text-xs leading-5 text-[#778c90]">The current scope model sends `supplement_food` to out-of-scope. That conflicts with the corrected requirement to make clinically relevant supplements searchable. Add category and `is_searchable` as separate decisions.</p>
+            </article>
+          </div>
+        </section>
+
+        <section data-group="system">
+          <div class="mb-5 flex items-center gap-3"><span class="number grid h-10 w-10 place-items-center rounded-2xl font-extrabold">05</span><div><h3 class="display text-xl font-extrabold">UI & system blindspots</h3><p class="text-xs text-[#829598]">Downstream representation and resolution safeguards</p></div></div>
+          <div class="grid gap-4 md:grid-cols-2">
+            <article class="card issue rounded-2xl p-5" data-cat="system" data-search="silent UI fake 81144 wsSrvCode copied into gSrvCode demo script UI blank raw value">
+              <div class="flex items-start justify-between gap-3"><span class="text-xs font-bold text-[#88a0a4]">16 / UI INTEGRITY</span><span class="status-unverified rounded-full px-2.5 py-1 text-[10px] font-bold">Needs UI evidence</span></div>
+              <h4 class="mt-3 text-lg font-bold">Synthetic values presented as source codes</h4>
+              <p class="mt-2 text-sm leading-6 text-[#61777c]">A UI or demo layer must never fill a blank source `gSrvCode` with `wsSrvCode` merely to make a record look complete. Inferred candidates must be displayed separately from original values.</p>
+              <div class="mt-4 rounded-xl bg-[#f3f8f8] p-3 text-sm"><span class="font-semibold text-[#335d63]">Example supplied:</span> row `81144` displayed as if `gSrvCode = 81144`, although the source was blank.</div>
+              <p class="mt-3 text-xs leading-5 text-[#778c90]">This is a downstream presentation defect, not an original-data defect. The public exporter retains raw and proposed fields separately, but the demo UI and claimed fix are outside this repository.</p>
+            </article>
+            <article class="card issue rounded-2xl p-5" data-cat="system" data-search="over merge graph clustering 5-HTP vitamin B6 vitamin C MAX AVENUE VITAFORM connected components false merge">
+              <div class="flex items-start justify-between gap-3"><span class="text-xs font-bold text-[#88a0a4]">17 / ENTITY RESOLUTION</span><span class="status-correction rounded-full px-2.5 py-1 text-[10px] font-bold">Reframe as historical regression</span></div>
+              <h4 class="mt-3 text-lg font-bold">False merges across incomplete ingredient signatures</h4>
+              <p class="mt-2 text-sm leading-6 text-[#61777c]">When strength or ingredient data is missing, similarity can create a false connection between a single-ingredient product and a combination product. A shared brand token or partial match is not enough to merge concepts.</p>
+              <div class="mt-4 rounded-xl bg-[#f3f8f8] p-3 text-sm"><span class="font-semibold text-[#335d63]">Example supplied:</span> MAX AVENUE 5-HTP vs VITAFORM 5-HTP + B6 + Vitamin C.</div>
+              <p class="mt-3 text-xs leading-5 text-[#778c90]">The current public pipeline does not build connected components; TF-IDF is explicitly review-only. The example and claimed UI fix require the earlier graph implementation and its regression evidence. A UI split alone is not a robust algorithmic fix.</p>
+            </article>
+          </div>
+        </section>
+      </div>
+      <div id="no-results" class="hidden rounded-2xl border border-dashed border-[#cbdedb] bg-white p-10 text-center text-sm text-[#71868a]">No matching findings. Try a different keyword or category.</div>
+    </section>
+
+    <section id="review-notes" class="mt-16 scroll-mt-8">
+      <div class="rounded-[2rem] bg-[#143e46] p-7 text-white shadow-xl shadow-[#133e46]/10 sm:p-10">
+        <div class="grid gap-10 lg:grid-cols-[.8fr_1.2fr]">
+          <div><p class="text-xs font-bold uppercase tracking-[.16em] text-[#8ed9c1]">Recommended corrections</p><h2 class="display mt-3 text-3xl font-extrabold leading-tight">Make the issue register presentation-safe.</h2><p class="mt-4 text-sm leading-7 text-[#c5d9d9]">Keep the 17-item structure, but avoid presenting every item as a confirmed raw-data defect or a completed pipeline fix.</p></div>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div class="rounded-2xl border border-white/10 bg-white/[.07] p-5"><div class="mb-3 text-lg">01</div><h3 class="font-bold">Separate facts from claims</h3><p class="mt-2 text-sm leading-6 text-[#c5d9d9]">Cite the source row or run artifact for every exact code/name example and every numeric count.</p></div>
+            <div class="rounded-2xl border border-white/10 bg-white/[.07] p-5"><div class="mb-3 text-lg">02</div><h3 class="font-bold">Fix strength language</h3><p class="mt-2 text-sm leading-6 text-[#c5d9d9]">Do not say different strengths belong to one strength-agnostic L2 concept. Preserve strength in concept identity.</p></div>
+            <div class="rounded-2xl border border-white/10 bg-white/[.07] p-5"><div class="mb-3 text-lg">03</div><h3 class="font-bold">Separate source and UI defects</h3><p class="mt-2 text-sm leading-6 text-[#c5d9d9]">The 81144 display issue belongs in a downstream UI / data-lineage section, not the original EDA findings.</p></div>
+            <div class="rounded-2xl border border-white/10 bg-white/[.07] p-5"><div class="mb-3 text-lg">04</div><h3 class="font-bold">Represent clinical relevance</h3><p class="mt-2 text-sm leading-6 text-[#c5d9d9]">Supplements, devices, and clinically relevant cosmetics need category-specific searchability rather than blanket exclusion.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-12">
+      <div class="mb-4 flex items-center gap-3"><span class="text-xl">📚</span><h2 class="display text-xl font-extrabold">Repository evidence</h2></div>
+      <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <a class="card rounded-2xl p-4" href="https://github.com/aragit/audit_dup/blob/main/drug_audit_v2.py" target="_blank" rel="noreferrer"><div class="text-sm font-bold">Root audit pipeline ↗</div><p class="mt-1 text-xs leading-5 text-[#71868a]">Scope classifier, aliases, grouping, L2 construction and candidate linking.</p></a>
+        <a class="card rounded-2xl p-4" href="https://github.com/aragit/audit_dup/blob/main/qa_eval.py" target="_blank" rel="noreferrer"><div class="text-sm font-bold">Automated QA ↗</div><p class="mt-1 text-xs leading-5 text-[#71868a]">Row conservation, string preservation, catalog references and review queue checks.</p></a>
+        <a class="card rounded-2xl p-4" href="https://github.com/aragit/audit_dup/blob/main/tests/fixtures/sample_slice_legacy.csv" target="_blank" rel="noreferrer"><div class="text-sm font-bold">Public sample fixture ↗</div><p class="mt-1 text-xs leading-5 text-[#71868a]">Examples of leading-zero codes, personal-care items, brand tags and combination products.</p></a>
+        <a class="card rounded-2xl p-4" href="https://github.com/aragit/audit_dup/blob/main/scripts/export_doctor_deliverable.py" target="_blank" rel="noreferrer"><div class="text-sm font-bold">Doctor deliverable exporter ↗</div><p class="mt-1 text-xs leading-5 text-[#71868a]">Catalog publication status, variant export and review queue construction.</p></a>
+        <a class="card rounded-2xl p-4" href="https://github.com/aragit/audit_dup/blob/main/src/drug_norm/text_norm.py" target="_blank" rel="noreferrer"><div class="text-sm font-bold">Text normalization ↗</div><p class="mt-1 text-xs leading-5 text-[#71868a]">Persian/Arabic character normalization, digit normalization and name helpers.</p></a>
+        <a class="card rounded-2xl p-4" href="https://github.com/aragit/audit_dup/commit/459951c200357b6d2d9979c2a21a59f4242662fa" target="_blank" rel="noreferrer"><div class="text-sm font-bold">Reviewed repository revision ↗</div><p class="mt-1 text-xs leading-5 text-[#71868a]">Latest public commit reviewed for this page: `459951c`.</p></a>
+      </div>
+      <p class="mt-5 text-xs leading-6 text-[#85999c]">Verification boundary: the repository keeps the original Tamin and Sakhad workbooks and `26.pdf` outside version control. The full source workbook and run artifacts were therefore not independently inspected for this review. Examples marked “supplied” should be reconciled against the exact source row before being presented as verified facts.</p>
+    </section>
+  </main>
+
+  <footer class="border-t border-[#dfebea] bg-white/70">
+    <div class="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-7 text-xs text-[#809498] sm:px-8 md:flex-row md:items-center md:justify-between lg:px-10"><span> Tamin Drug Data · EDA & Pipeline Issue Register</span><span>Prepared as a technical review · December 2026</span></div>
+  </footer>
+
+  <script>
+    const filterButtons = [...document.querySelectorAll('[data-filter]')];
+    const issueCards = [...document.querySelectorAll('.issue')];
+    const groups = [...document.querySelectorAll('[data-group]')];
+    const search = document.getElementById('search');
+    const noResults = document.getElementById('no-results');
+    let activeFilter = 'all';
+    function updateView() {
+      const q = search.value.trim().toLowerCase();
+      let visible = 0;
+      issueCards.forEach(card => {
+        const categoryMatch = activeFilter === 'all' || card.dataset.cat === activeFilter;
+        const textMatch = !q || (card.innerText + ' ' + (card.dataset.search || '')).toLowerCase().includes(q);
+        const show = categoryMatch && textMatch;
+        card.classList.toggle('filter-hidden', !show);
+        if (show) visible++;
+      });
+      groups.forEach(group => {
+        const hasVisible = [...group.querySelectorAll('.issue')].some(card => !card.classList.contains('filter-hidden'));
+        group.classList.toggle('filter-hidden', !hasVisible);
+      });
+      noResults.classList.toggle('hidden', visible !== 0);
+    }
+    filterButtons.forEach(button => button.addEventListener('click', () => {
+      activeFilter = button.dataset.filter;
+      filterButtons.forEach(b => b.classList.toggle('active', b === button));
+      updateView();
+    }));
+    search.addEventListener('input', updateView);
+  </script>
+</body>
+</html>

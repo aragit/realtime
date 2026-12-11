@@ -1,0 +1,14 @@
+{
+  "in_scope_drug_with_L2_concept": 17270,
+  "in_scope_drug_without_L2_concept": 15020,
+  "sum": 32290,
+  "with_L2_by_delivery_status": {
+    "ready_l2_variant": 17084,
+    "held_bucket_D": 186
+  },
+  "without_L2_by_delivery_status": {
+    "unverified_bucket_U": 15020
+  },
+  "source_file": "out_v2_full/deliverable/doctor_code_variants.csv",
+  "rule": "l2_concept_id non-empty vs empty for scope_disposition == in_scope_drug"
+}

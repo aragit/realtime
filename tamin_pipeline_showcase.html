@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f6fbfb" />
+  <meta name="description" content="A technical showcase of the Tamin drug unification pipeline: transforming 59,368 insurance records into a traceable, doctor-ready clinical catalog." />
+  <title>Tamin Drug Unification Pipeline | Project Showcase</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Icons + typography -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['DM Sans', 'sans-serif'],
+            display: ['Manrope', 'sans-serif']
+          },
+          colors: {
+            ink: '#122b3a',
+            muted: '#637b87',
+            teal: { 50:'#effaf8', 100:'#d8f3ee', 500:'#20a48e', 600:'#168773', 700:'#116b5d' },
+            sky: { 50:'#f0f8ff', 100:'#dcefff', 500:'#4a9bd8', 600:'#287fbd', 700:'#1d6598' }
+          },
+          boxShadow: {
+            soft: '0 18px 55px rgba(24, 66, 83, .09)',
+            card: '0 10px 30px rgba(24, 66, 83, .07)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root { color-scheme: light; }
+    * { -webkit-tap-highlight-color: transparent; }
+    body { font-family: 'DM Sans', sans-serif; color: #173342; background: #f7fbfb; }
+    h1,h2,h3,h4 { font-family: 'Manrope', sans-serif; letter-spacing: -.035em; }
+    .page-grid {
+      background-image: linear-gradient(rgba(55, 115, 128, .045) 1px, transparent 1px), linear-gradient(90deg, rgba(55, 115, 128, .045) 1px, transparent 1px);
+      background-size: 34px 34px;
+      mask-image: linear-gradient(to bottom, black, transparent 85%);
+    }
+    .hero-orb { position:absolute; border-radius:9999px; filter: blur(1px); pointer-events:none; }
+    .glass-nav { background: rgba(250, 253, 253, .82); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
+    .gradient-text { background: linear-gradient(105deg, #147d78 0%, #398fc2 55%, #6578bc 100%); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .gradient-panel { background: linear-gradient(135deg, #f0fbf8 0%, #f1f8ff 55%, #f7f6ff 100%); }
+    .section-kicker { color:#168773; letter-spacing:.16em; text-transform:uppercase; font-size:.72rem; font-weight:800; }
+    .card { background:rgba(255,255,255,.92); border:1px solid #e1ecee; border-radius:1.35rem; box-shadow:0 10px 30px rgba(24,66,83,.055); }
+    .card-hover { transition:transform .28s ease, box-shadow .28s ease, border-color .28s ease; }
+    .card-hover:hover { transform:translateY(-5px); box-shadow:0 20px 46px rgba(24,66,83,.11); border-color:#c3dfdf; }
+    .icon-tile { width:3rem; height:3rem; display:grid; place-items:center; border-radius:1rem; flex:none; }
+    .badge-drug { color:#08745f; background:#e2f7ef; border:1px solid #bcebd7; }
+    .badge-supplement { color:#2869a8; background:#e8f3ff; border:1px solid #c8e1fb; }
+    .badge-device { color:#9a5c13; background:#fff3dd; border:1px solid #f6dfb4; }
+    .badge-cosmetic { color:#8060a5; background:#f4edff; border:1px solid #e4d6fa; }
+    .badge-cleaning { color:#a74646; background:#fff0ef; border:1px solid #f6d0cc; }
+    .code-panel { background:#102a38; color:#d5e9ef; border:1px solid #234655; }
+    .code-panel code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .code-line { color:#98b8c5; }
+    .reveal { opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
+    .reveal.is-visible { opacity:1; transform:translateY(0); }
+    .timeline-line { background:linear-gradient(to bottom, #72cdb8, #8ebce7, #a9a0dc); }
+    .flow-arrow { color:#77a9b5; }
+    .pulse-dot { box-shadow:0 0 0 7px rgba(32,164,142,.12); }
+    .metric-number { font-variant-numeric:tabular-nums; letter-spacing:-.06em; }
+    .nav-link { color:#607985; transition:color .2s ease; }
+    .nav-link:hover { color:#168773; }
+    .mobile-menu { transition:opacity .2s ease, transform .2s ease; transform-origin:top; }
+    .mobile-menu.hidden-menu { opacity:0; transform:scaleY(.96); pointer-events:none; }
+    @media (prefers-reduced-motion: reduce) {
+      *,*::before,*::after { scroll-behavior:auto !important; animation-duration:.01ms !important; transition-duration:.01ms !important; }
+      .reveal { opacity:1; transform:none; }
+    }
+  </style>
+</head>
+<body class="antialiased">
+  <!-- Navigation -->
+  <header class="glass-nav fixed inset-x-0 top-0 z-50 border-b border-slate-200/70">
+    <div class="mx-auto flex h-[72px] max-w-7xl items-center justify-between px-5 sm:px-8">
+      <a href="#top" class="flex items-center gap-3" aria-label="Tamin pipeline home">
+        <span class="grid h-10 w-10 place-items-center rounded-xl bg-gradient-to-br from-teal-600 to-sky-600 text-white shadow-lg shadow-teal-900/10"><i class="fa-solid fa-capsules"></i></span>
+        <span class="leading-tight">
+          <span class="block font-display text-sm font-extrabold tracking-tight text-ink">Tamin<span class="text-teal-600"> / </span>Drug Data</span>
+          <span class="block text-[10px] font-bold uppercase tracking-[.18em] text-slate-400">Unification pipeline</span>
+        </span>
+      </a>
+      <nav class="hidden items-center gap-8 text-sm font-semibold md:flex" aria-label="Primary navigation">
+        <a class="nav-link" href="#problem">Problem</a>
+        <a class="nav-link" href="#findings">Findings</a>
+        <a class="nav-link" href="#solution">Pipeline</a>
+        <a class="nav-link" href="#value">Business value</a>
+        <a class="nav-link" href="#handoff">Dev handoff</a>
+      </nav>
+      <a href="#handoff" class="hidden rounded-full bg-ink px-5 py-2.5 text-xs font-bold text-white shadow-md transition hover:bg-teal-700 md:inline-flex">Explore deliverables <i class="fa-solid fa-arrow-right ml-2"></i></a>
+      <button id="menuButton" class="grid h-10 w-10 place-items-center rounded-xl border border-slate-200 text-ink md:hidden" aria-label="Toggle navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+    <div id="mobileMenu" class="mobile-menu hidden-menu absolute left-0 right-0 top-[72px] border-b border-slate-200 bg-white/95 px-5 py-4 shadow-xl md:hidden">
+      <nav class="grid gap-3 text-sm font-semibold" aria-label="Mobile navigation">
+        <a class="nav-link py-1" href="#problem">Problem</a><a class="nav-link py-1" href="#findings">Findings</a><a class="nav-link py-1" href="#solution">Pipeline</a><a class="nav-link py-1" href="#value">Business value</a><a class="nav-link py-1" href="#handoff">Dev handoff</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="overflow-hidden pt-[72px]">
+    <!-- Hero -->
+    <section class="relative isolate">
+      <div class="page-grid absolute inset-0 -z-10"></div>
+      <div class="hero-orb -right-36 top-4 -z-10 h-[28rem] w-[28rem] bg-teal-100/70"></div>
+      <div class="hero-orb -left-40 top-44 -z-10 h-[24rem] w-[24rem] bg-sky-100/70"></div>
+      <div class="mx-auto grid max-w-7xl items-center gap-14 px-5 pb-20 pt-16 sm:px-8 lg:grid-cols-[1.08fr_.92fr] lg:pb-28 lg:pt-24">
+        <div class="reveal">
+          <div class="mb-7 inline-flex items-center gap-2 rounded-full border border-teal-200 bg-white/75 px-4 py-2 text-xs font-bold text-teal-700 shadow-sm">
+            <span class="pulse-dot h-2 w-2 rounded-full bg-teal-500"></span> DATA ENGINEERING · HEALTHCARE TECHNOLOGY
+          </div>
+          <h1 class="max-w-3xl font-display text-4xl font-extrabold leading-[1.08] tracking-[-.055em] text-ink sm:text-5xl lg:text-[4.15rem]">Tamin Drug Unification <span class="gradient-text">Pipeline</span> <span class="text-slate-400">— Project Showcase</span></h1>
+          <p class="mt-7 max-w-2xl text-lg leading-8 text-muted sm:text-xl">How we transformed <strong class="font-extrabold text-ink">59,368 chaotic insurance rows</strong> into a deterministic, doctor-ready clinical catalog.</p>
+          <div class="mt-9 flex flex-wrap items-center gap-3">
+            <a href="#solution" class="inline-flex items-center rounded-full bg-teal-600 px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-teal-700/20 transition hover:-translate-y-0.5 hover:bg-teal-700">Explore the pipeline <i class="fa-solid fa-arrow-down ml-3"></i></a>
+            <a href="#findings" class="inline-flex items-center rounded-full border border-slate-200 bg-white/80 px-6 py-3.5 text-sm font-bold text-ink transition hover:border-teal-300 hover:text-teal-700">See the audit findings</a>
+          </div>
+          <div class="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 text-xs font-semibold text-slate-500">
+            <span><i class="fa-solid fa-shield-halved mr-2 text-teal-600"></i>Deterministic rules</span>
+            <span><i class="fa-solid fa-diagram-project mr-2 text-sky-600"></i>Traceable relationships</span>
+            <span><i class="fa-solid fa-clipboard-check mr-2 text-violet-500"></i>Audit-first design</span>
+          </div>
+        </div>
+
+        <!-- Hero visual -->
+        <div class="reveal relative mx-auto w-full max-w-[570px]" style="transition-delay:120ms">
+          <div class="absolute -inset-5 rounded-[2.4rem] bg-gradient-to-br from-teal-100/80 via-sky-100/60 to-violet-100/60 blur-2xl"></div>
+          <div class="relative rounded-[2rem] border border-white bg-white/85 p-5 shadow-soft backdrop-blur sm:p-7">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+              <div><p class="text-[10px] font-extrabold uppercase tracking-[.19em] text-slate-400">Transformation overview</p><p class="mt-1 font-display text-sm font-extrabold text-ink">From raw records to one catalog</p></div>
+              <span class="rounded-full bg-teal-50 px-3 py-1.5 text-[10px] font-extrabold text-teal-700"><i class="fa-solid fa-check mr-1"></i> Traceable</span>
+            </div>
+            <div class="mt-5 rounded-2xl border border-slate-100 bg-slate-50/90 p-4">
+              <div class="flex items-center gap-3">
+                <div class="icon-tile bg-sky-100 text-sky-700"><i class="fa-solid fa-file-excel text-xl"></i></div>
+                <div class="min-w-0 flex-1"><p class="text-xs font-bold text-slate-500">SOURCE DATA · TAMIN</p><p class="font-display text-xl font-extrabold text-ink">59,368 rows</p></div>
+                <span class="rounded-lg bg-amber-50 px-2.5 py-1 text-[10px] font-bold text-amber-700">Raw</span>
+              </div>
+            </div>
+            <div class="flex justify-center py-2 text-teal-500"><i class="fa-solid fa-arrow-down-long"></i></div>
+            <div class="grid grid-cols-4 gap-2">
+              <div class="rounded-xl bg-teal-50 p-3 text-center"><i class="fa-solid fa-code-branch text-teal-700"></i><p class="mt-2 text-[10px] font-extrabold text-teal-800">Inherit</p></div>
+              <div class="rounded-xl bg-sky-50 p-3 text-center"><i class="fa-solid fa-filter text-sky-700"></i><p class="mt-2 text-[10px] font-extrabold text-sky-800">Classify</p></div>
+              <div class="rounded-xl bg-violet-50 p-3 text-center"><i class="fa-solid fa-diagram-project text-violet-700"></i><p class="mt-2 text-[10px] font-extrabold text-violet-800">Resolve</p></div>
+              <div class="rounded-xl bg-emerald-50 p-3 text-center"><i class="fa-solid fa-layer-group text-emerald-700"></i><p class="mt-2 text-[10px] font-extrabold text-emerald-800">Map</p></div>
+            </div>
+            <div class="flex justify-center py-2 text-teal-500"><i class="fa-solid fa-arrow-down-long"></i></div>
+            <div class="grid grid-cols-2 gap-3">
+              <div class="rounded-2xl border border-teal-100 bg-gradient-to-br from-teal-50 to-white p-4">
+                <div class="flex items-center gap-2 text-teal-700"><i class="fa-solid fa-magnifying-glass"></i><span class="text-[10px] font-extrabold uppercase tracking-wider">Doctor-facing</span></div>
+                <p class="mt-2 font-display text-base font-extrabold text-ink">Master Catalog</p><p class="mt-1 text-xs text-muted">Clean concepts for search</p>
+              </div>
+              <div class="rounded-2xl border border-sky-100 bg-gradient-to-br from-sky-50 to-white p-4">
+                <div class="flex items-center gap-2 text-sky-700"><i class="fa-solid fa-link"></i><span class="text-[10px] font-extrabold uppercase tracking-wider">Insurance-facing</span></div>
+                <p class="mt-2 font-display text-base font-extrabold text-ink">Code Mapping</p><p class="mt-1 text-xs text-muted">Original Tamin codes retained</p>
+              </div>
+            </div>
+            <div class="mt-4 flex items-center justify-between rounded-xl bg-ink px-4 py-3 text-white">
+              <span class="text-xs font-semibold text-slate-300">Source-row traceability</span><span class="text-xs font-extrabold"><i class="fa-solid fa-fingerprint mr-1.5 text-teal-300"></i> 100% accounted for*</span>
+            </div>
+            <p class="mt-3 text-[10px] leading-5 text-slate-400">*Conservation is a structural invariant; it does not by itself prove clinical mapping accuracy.</p>
+          </div>
+          <div class="absolute -right-4 -top-5 hidden rounded-2xl border border-white bg-white px-4 py-3 shadow-card sm:block"><p class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Workflow</p><p class="mt-1 text-sm font-extrabold text-teal-700">Evidence-led</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats strip -->
+    <section class="relative z-10 mx-auto -mt-2 max-w-7xl px-5 sm:px-8">
+      <div class="grid overflow-hidden rounded-[1.6rem] border border-slate-200/80 bg-white shadow-soft sm:grid-cols-2 lg:grid-cols-4">
+        <div class="border-b border-slate-100 p-6 sm:border-r lg:border-b-0"><p class="text-xs font-bold uppercase tracking-wider text-slate-400">Source records</p><p class="metric-number mt-2 font-display text-4xl font-extrabold text-ink">59,368</p><p class="mt-1 text-xs text-muted">Original insurer rows</p></div>
+        <div class="border-b border-slate-100 p-6 lg:border-b-0 lg:border-r"><p class="text-xs font-bold uppercase tracking-wider text-slate-400">Out-of-core-drug scope</p><p class="metric-number mt-2 font-display text-4xl font-extrabold text-sky-700">15,977</p><p class="mt-1 text-xs text-muted">Classified product records*</p></div>
+        <div class="border-b border-slate-100 p-6 sm:border-r sm:border-b-0"><p class="text-xs font-bold uppercase tracking-wider text-slate-400">Missing generic codes</p><p class="metric-number mt-2 font-display text-4xl font-extrabold text-amber-600">~3,000</p><p class="mt-1 text-xs text-muted">Recovery and review needed</p></div>
+        <div class="p-6"><p class="text-xs font-bold uppercase tracking-wider text-slate-400">Pipeline stages</p><p class="metric-number mt-2 font-display text-4xl font-extrabold text-teal-700">04</p><p class="mt-1 text-xs text-muted">From inheritance to mapping</p></div>
+      </div>
+      <p class="mt-3 text-[10px] leading-5 text-slate-400">*The 15,977 figure is the reported initial out-of-core-drug-scope roll-up. Clinical supplements, devices and medicated cosmetics require a separate searchability decision.</p>
+    </section>
+
+    <!-- Problem -->
+    <section id="problem" class="scroll-mt-24 py-24 sm:py-28">
+      <div class="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-[.85fr_1.15fr] lg:gap-20">
+        <div class="reveal">
+          <p class="section-kicker">01 / The challenge</p>
+          <h2 class="mt-4 font-display text-3xl font-extrabold leading-tight text-ink sm:text-4xl">The problem wasn't the volume.<br/><span class="text-slate-400">It was the ambiguity.</span></h2>
+          <p class="mt-6 leading-8 text-muted">Tamin, an Iranian insurer, supplied a 59,368-row Excel dataset intended to support medication and insurance workflows. But the source mixed inconsistent names, incomplete identifiers, multiple product types and repeated representations of the same medicine.</p>
+          <div class="mt-8 rounded-2xl border border-rose-100 bg-rose-50/70 p-5">
+            <div class="flex items-start gap-3"><span class="icon-tile h-10 w-10 rounded-xl bg-rose-100 text-rose-600"><i class="fa-solid fa-triangle-exclamation"></i></span><div><p class="font-bold text-rose-900">The user-facing consequence</p><p class="mt-1 text-sm leading-6 text-rose-800/80">A doctor searching for one generic medicine could face dozens of brand-level entries, while mismatched or incomplete codes could complicate insurance billing.</p></div></div>
+          </div>
+        </div>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <article class="card card-hover reveal p-6">
+            <div class="icon-tile bg-sky-50 text-sky-700"><i class="fa-solid fa-language text-xl"></i></div><h3 class="mt-5 text-lg font-extrabold text-ink">Mixed languages & formats</h3><p class="mt-2 text-sm leading-6 text-muted">Persian and English text, inconsistent spacing, unit casing and strength notation made reliable comparison difficult.</p><div class="mt-4 flex flex-wrap gap-2"><span class="rounded-lg bg-slate-100 px-2 py-1 font-mono text-xs text-slate-600">15 G</span><span class="rounded-lg bg-slate-100 px-2 py-1 font-mono text-xs text-slate-600">15 g</span></div>
+          </article>
+          <article class="card card-hover reveal p-6" style="transition-delay:70ms">
+            <div class="icon-tile bg-violet-50 text-violet-700"><i class="fa-solid fa-tags text-xl"></i></div><h3 class="mt-5 text-lg font-extrabold text-ink">Brand vs. generic confusion</h3><p class="mt-2 text-sm leading-6 text-muted">One clinical concept could appear as several brands, each with a separate source row or code.</p><div class="mt-4 flex flex-wrap gap-2"><span class="badge-drug rounded-full px-2.5 py-1 text-[10px] font-bold">Generic</span><span class="rounded-full bg-violet-50 px-2.5 py-1 text-[10px] font-bold text-violet-700">Brand variants</span></div>
+          </article>
+          <article class="card card-hover reveal p-6" style="transition-delay:130ms">
+            <div class="icon-tile bg-amber-50 text-amber-700"><i class="fa-solid fa-code text-xl"></i></div><h3 class="mt-5 text-lg font-extrabold text-ink">Missing identifiers</h3><p class="mt-2 text-sm leading-6 text-muted">Some rows had no generic service code (`gSrvCode`), weakening their connection to related products.</p><div class="mt-4 text-2xl font-extrabold text-amber-600">~3,000 <span class="text-xs font-semibold text-slate-400">rows to resolve</span></div>
+          </article>
+          <article class="card card-hover reveal p-6" style="transition-delay:190ms">
+            <div class="icon-tile bg-rose-50 text-rose-600"><i class="fa-solid fa-box-open text-xl"></i></div><h3 class="mt-5 text-lg font-extrabold text-ink">Mixed product scope</h3><p class="mt-2 text-sm leading-6 text-muted">Medicines were mixed with cosmetics, supplements, devices, detergents and other products.</p><div class="mt-4 flex flex-wrap gap-2"><span class="badge-drug rounded-full px-2 py-1 text-[10px] font-bold">Drug</span><span class="badge-supplement rounded-full px-2 py-1 text-[10px] font-bold">Supplement</span><span class="badge-cleaning rounded-full px-2 py-1 text-[10px] font-bold">Cleaning</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Audit findings -->
+    <section id="findings" class="scroll-mt-24 bg-white py-24 sm:py-28">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="mx-auto max-w-3xl text-center reveal">
+          <p class="section-kicker">02 / EDA & audit</p>
+          <h2 class="mt-4 font-display text-3xl font-extrabold text-ink sm:text-4xl">The “Oh No” moments</h2>
+          <p class="mt-5 leading-8 text-muted">The exploratory audit exposed issues that ordinary de-duplication would have missed. Each one required a different kind of evidence and a different correction.</p>
+        </div>
+        <div class="mt-14 grid gap-5 md:grid-cols-2">
+          <article class="card card-hover reveal relative overflow-hidden p-7">
+            <div class="absolute right-0 top-0 rounded-bl-2xl bg-amber-50 px-4 py-2 text-[10px] font-extrabold uppercase tracking-wider text-amber-700">Identifier gap</div>
+            <div class="icon-tile bg-amber-50 text-amber-700"><i class="fa-solid fa-link-slash text-xl"></i></div>
+            <p class="mt-6 text-xs font-extrabold uppercase tracking-[.14em] text-slate-400">Missing generic codes</p><p class="metric-number mt-2 font-display text-5xl font-extrabold text-amber-600">~3,000</p><h3 class="mt-2 text-lg font-extrabold text-ink">Rows without `gSrvCode`</h3><p class="mt-3 text-sm leading-7 text-muted">A missing generic code breaks an obvious join path. Exact-name evidence and candidate links can help recover relationships, but ambiguous candidates must stay in review.</p>
+          </article>
+          <article class="card card-hover reveal relative overflow-hidden p-7" style="transition-delay:70ms">
+            <div class="absolute right-0 top-0 rounded-bl-2xl bg-sky-50 px-4 py-2 text-[10px] font-extrabold uppercase tracking-wider text-sky-700">Scope discovery</div>
+            <div class="icon-tile bg-sky-50 text-sky-700"><i class="fa-solid fa-filter-circle-xmark text-xl"></i></div>
+            <p class="mt-6 text-xs font-extrabold uppercase tracking-[.14em] text-slate-400">Outside the core drug scope</p><p class="metric-number mt-2 font-display text-5xl font-extrabold text-sky-700">15,977</p><h3 class="mt-2 text-lg font-extrabold text-ink">Non-core-drug records</h3><p class="mt-3 text-sm leading-7 text-muted">The initial roll-up included products such as cosmetics, supplements, devices and cleaning items—not all of which should receive the same treatment in a doctor-facing catalog.</p>
+            <div class="mt-5 flex flex-wrap gap-2"><span class="badge-cosmetic rounded-full px-3 py-1.5 text-[10px] font-bold">13,111 Cosmetics / personal care</span><span class="badge-supplement rounded-full px-3 py-1.5 text-[10px] font-bold">2,300 Supplements</span><span class="badge-cleaning rounded-full px-3 py-1.5 text-[10px] font-bold">518 Cleaning</span><span class="badge-device rounded-full px-3 py-1.5 text-[10px] font-bold">45 Devices</span><span class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-[10px] font-bold text-slate-600">3 Food</span></div>
+          </article>
+          <article class="card card-hover reveal p-7" style="transition-delay:130ms">
+            <div class="icon-tile bg-violet-50 text-violet-700"><i class="fa-solid fa-text-height text-xl"></i></div><p class="mt-6 text-xs font-extrabold uppercase tracking-[.14em] text-slate-400">Normalization bug</p><h3 class="mt-2 text-xl font-extrabold text-ink">The case-sensitivity trap</h3><p class="mt-3 text-sm leading-7 text-muted">The same quantity appeared with different unit casing. A naïve string comparison treated them as different values.</p>
+            <div class="mt-5 grid grid-cols-[1fr_auto_1fr] items-center gap-3"><div class="rounded-xl border border-rose-100 bg-rose-50 p-3 text-center"><p class="font-mono text-2xl font-bold text-rose-700">15 G</p><p class="mt-1 text-[10px] font-bold text-rose-500">Raw variant A</p></div><i class="fa-solid fa-not-equal text-slate-300"></i><div class="rounded-xl border border-emerald-100 bg-emerald-50 p-3 text-center"><p class="font-mono text-2xl font-bold text-emerald-700">15 g</p><p class="mt-1 text-[10px] font-bold text-emerald-600">Raw variant B</p></div></div>
+            <p class="mt-4 text-xs font-semibold text-teal-700"><i class="fa-solid fa-wand-magic-sparkles mr-1.5"></i> Normalize units before signature comparison.</p>
+          </article>
+          <article class="card card-hover reveal p-7" style="transition-delay:190ms">
+            <div class="icon-tile bg-teal-50 text-teal-700"><i class="fa-solid fa-capsules text-xl"></i></div><p class="mt-6 text-xs font-extrabold uppercase tracking-[.14em] text-slate-400">Brand explosion</p><h3 class="mt-2 text-xl font-extrabold text-ink">One generic, many brand identities</h3><p class="mt-3 text-sm leading-7 text-muted">Abiraterone appeared under multiple brand names, fragmenting the doctor search experience.</p>
+            <div class="mt-5 rounded-xl border border-slate-100 bg-slate-50 p-4"><div class="flex items-center justify-between"><span class="text-xs font-extrabold text-ink">ABIRATERONE</span><span class="rounded-full bg-teal-100 px-2.5 py-1 text-[10px] font-bold text-teal-700">1 clinical concept</span></div><div class="my-3 flex justify-center"><i class="fa-solid fa-arrow-down text-slate-300"></i></div><div class="flex flex-wrap gap-2"><span class="rounded-full border border-violet-100 bg-white px-3 py-1 text-xs font-semibold text-violet-700">Zytiga</span><span class="rounded-full border border-violet-100 bg-white px-3 py-1 text-xs font-semibold text-violet-700">Vivabi</span><span class="rounded-full border border-violet-100 bg-white px-3 py-1 text-xs font-semibold text-violet-700">Brand 03</span><span class="rounded-full border border-violet-100 bg-white px-3 py-1 text-xs font-semibold text-violet-700">…</span></div><p class="mt-3 text-[10px] text-slate-400">Six reported brand names for one generic example.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solution -->
+    <section id="solution" class="scroll-mt-24 relative overflow-hidden py-24 sm:py-28">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-b from-[#f1faf8] via-[#f5faff] to-[#f7f8ff]"></div>
+      <div class="hero-orb -right-28 top-0 -z-10 h-96 w-96 bg-sky-100/60"></div>
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end reveal">
+          <div class="max-w-3xl"><p class="section-kicker">03 / The solution</p><h2 class="mt-4 font-display text-3xl font-extrabold text-ink sm:text-4xl">The 4-stage funnel</h2><p class="mt-5 max-w-2xl leading-8 text-muted">A deterministic workflow that progressively recovers identifiers, classifies product scope, resolves candidate relationships and produces two connected data assets.</p></div>
+          <span class="inline-flex w-fit items-center gap-2 rounded-full border border-teal-200 bg-white/80 px-4 py-2 text-xs font-bold text-teal-700"><i class="fa-solid fa-shield-halved"></i> Rules first · Review when uncertain</span>
+        </div>
+
+        <div class="relative mt-14">
+          <div class="timeline-line absolute bottom-12 left-[26px] top-12 hidden w-px md:block"></div>
+          <div class="grid gap-5 md:grid-cols-2">
+            <article class="card card-hover reveal relative p-7 md:ml-16">
+              <div class="absolute -left-[4.25rem] top-7 hidden h-10 w-10 place-items-center rounded-full border-4 border-[#f1faf8] bg-teal-600 font-display text-sm font-extrabold text-white shadow-md md:grid">01</div>
+              <div class="flex items-start justify-between gap-4"><div class="icon-tile bg-teal-50 text-teal-700"><i class="fa-solid fa-code-branch text-xl"></i></div><span class="rounded-full bg-teal-50 px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-teal-700">Stage 01</span></div>
+              <h3 class="mt-6 text-2xl font-extrabold text-ink">Inheritance</h3><p class="mt-2 text-sm font-semibold text-teal-700">Recover missing generic-code relationships</p><p class="mt-4 text-sm leading-7 text-muted">Use exact-name duplicate evidence to identify rows that may inherit an existing `gSrvCode`. Preserve the original value and route ambiguous or conflicting candidates to review instead of silently assigning a code.</p>
+              <div class="mt-6 rounded-xl border border-teal-100 bg-teal-50/70 p-4"><p class="text-[10px] font-extrabold uppercase tracking-wider text-teal-800">Evidence rule</p><div class="mt-2 flex items-center gap-2 text-xs font-semibold text-teal-900"><span class="rounded-lg bg-white px-2.5 py-2">Exact normalized name</span><i class="fa-solid fa-arrow-right"></i><span class="rounded-lg bg-white px-2.5 py-2">Candidate code link</span></div></div>
+            </article>
+            <article class="card card-hover reveal relative p-7 md:ml-16" style="transition-delay:80ms">
+              <div class="absolute -left-[4.25rem] top-7 hidden h-10 w-10 place-items-center rounded-full border-4 border-[#f1faf8] bg-sky-600 font-display text-sm font-extrabold text-white shadow-md md:grid">02</div>
+              <div class="flex items-start justify-between gap-4"><div class="icon-tile bg-sky-50 text-sky-700"><i class="fa-solid fa-filter-circle-dollar text-xl"></i></div><span class="rounded-full bg-sky-50 px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-sky-700">Stage 02</span></div>
+              <h3 class="mt-6 text-2xl font-extrabold text-ink">Scope Classifier</h3><p class="mt-2 text-sm font-semibold text-sky-700">Separate drugs from other product families</p><p class="mt-4 text-sm leading-7 text-muted">Apply deterministic rules to identify drug, biologic, supplement, device, cosmetic/personal-care and non-clinical product records. The reported initial audit placed 15,977 rows outside the core-drug scope.</p>
+              <div class="mt-6 rounded-xl border border-sky-100 bg-sky-50/70 p-4"><p class="text-[10px] font-extrabold uppercase tracking-wider text-sky-800">Classification is not search visibility</p><p class="mt-2 text-xs leading-6 text-sky-900">A separate `category` + `is_searchable` policy keeps clinically useful supplements, devices and medicated cosmetics discoverable while hiding cleaning and other non-clinical items.</p></div>
+            </article>
+            <article class="card card-hover reveal relative p-7 md:ml-16" style="transition-delay:150ms">
+              <div class="absolute -left-[4.25rem] top-7 hidden h-10 w-10 place-items-center rounded-full border-4 border-[#f1faf8] bg-violet-600 font-display text-sm font-extrabold text-white shadow-md md:grid">03</div>
+              <div class="flex items-start justify-between gap-4"><div class="icon-tile bg-violet-50 text-violet-700"><i class="fa-solid fa-diagram-project text-xl"></i></div><span class="rounded-full bg-violet-50 px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-violet-700">Stage 03</span></div>
+              <h3 class="mt-6 text-2xl font-extrabold text-ink">Graph Resolution</h3><p class="mt-2 text-sm font-semibold text-violet-700">Connect evidence-backed candidate relationships</p><p class="mt-4 text-sm leading-7 text-muted">Resolve related records through exact-code evidence, normalized clinical signatures and pack-size relationships. Candidate links are constrained by ingredient, strength, form and route; uncertain links remain review-only.</p>
+              <div class="mt-6 rounded-xl border border-violet-100 bg-violet-50/70 p-4"><p class="text-[10px] font-extrabold uppercase tracking-wider text-violet-800">Relationship signals</p><div class="mt-2 flex flex-wrap gap-2"><span class="rounded-lg bg-white px-2.5 py-2 text-xs font-semibold text-violet-800">Exact code</span><span class="rounded-lg bg-white px-2.5 py-2 text-xs font-semibold text-violet-800">Signature match</span><span class="rounded-lg bg-white px-2.5 py-2 text-xs font-semibold text-violet-800">Pack size</span></div></div>
+            </article>
+            <article class="card card-hover reveal relative p-7 md:ml-16" style="transition-delay:220ms">
+              <div class="absolute -left-[4.25rem] top-7 hidden h-10 w-10 place-items-center rounded-full border-4 border-[#f1faf8] bg-emerald-600 font-display text-sm font-extrabold text-white shadow-md md:grid">04</div>
+              <div class="flex items-start justify-between gap-4"><div class="icon-tile bg-emerald-50 text-emerald-700"><i class="fa-solid fa-layer-group text-xl"></i></div><span class="rounded-full bg-emerald-50 px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-emerald-700">Stage 04</span></div>
+              <h3 class="mt-6 text-2xl font-extrabold text-ink">Canonical Mapping</h3><p class="mt-2 text-sm font-semibold text-emerald-700">Build two connected master data assets</p><p class="mt-4 text-sm leading-7 text-muted">Create one normalized catalog of canonical products and a separate mapping table that retains every original Tamin row, service code, coverage field and relationship to its canonical record.</p>
+              <div class="mt-6 grid grid-cols-2 gap-2"><div class="rounded-xl border border-emerald-100 bg-emerald-50/70 p-3"><i class="fa-solid fa-book-medical text-emerald-700"></i><p class="mt-2 text-xs font-extrabold text-ink">Doctor catalog</p><p class="mt-1 text-[10px] text-muted">Canonical search</p></div><div class="rounded-xl border border-sky-100 bg-sky-50/70 p-3"><i class="fa-solid fa-arrows-left-right text-sky-700"></i><p class="mt-2 text-xs font-extrabold text-ink">Code mapping</p><p class="mt-1 text-[10px] text-muted">Insurance bridge</p></div></div>
+            </article>
+          </div>
+        </div>
+        <div class="reveal mt-8 rounded-2xl border border-amber-200/80 bg-amber-50/80 p-5 text-sm leading-7 text-amber-900"><i class="fa-solid fa-circle-info mr-2 text-amber-600"></i><strong>Implementation note:</strong> The current repository includes deterministic parsing, candidate linking and review controls. A fully materialized weighted graph with validated connected-component clustering should only be described as implemented once that graph stage is present and tested end-to-end.</div>
+      </div>
+    </section>
+
+    <!-- Business value -->
+    <section id="value" class="scroll-mt-24 bg-white py-24 sm:py-28">
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="mx-auto max-w-3xl text-center reveal"><p class="section-kicker">04 / Business value</p><h2 class="mt-4 font-display text-3xl font-extrabold text-ink sm:text-4xl">Why this changes the workflow</h2><p class="mt-5 leading-8 text-muted">The value is not just cleaner names. It is a reusable, explainable link between clinical concepts, source codes and insurance attributes.</p></div>
+        <div class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <article class="card card-hover reveal p-6"><div class="icon-tile bg-teal-50 text-teal-700"><i class="fa-solid fa-fingerprint text-xl"></i></div><h3 class="mt-5 text-lg font-extrabold text-ink">100% data conservation</h3><p class="mt-2 text-sm leading-7 text-muted">Every original row receives a terminal disposition and remains traceable—even when it is hidden from doctor search or held for review.</p><span class="mt-5 inline-flex items-center gap-2 text-xs font-bold text-teal-700"><i class="fa-solid fa-check-circle"></i> No silent row loss</span></article>
+          <article class="card card-hover reveal p-6" style="transition-delay:70ms"><div class="icon-tile bg-sky-50 text-sky-700"><i class="fa-solid fa-user-doctor text-xl"></i></div><h3 class="mt-5 text-lg font-extrabold text-ink">Better doctor experience</h3><p class="mt-2 text-sm leading-7 text-muted">Search by a normalized generic concept, then choose the required strength, form and relevant product variant.</p><span class="mt-5 inline-flex items-center gap-2 text-xs font-bold text-sky-700"><i class="fa-solid fa-magnifying-glass"></i> Less search clutter</span></article>
+          <article class="card card-hover reveal p-6" style="transition-delay:140ms"><div class="icon-tile bg-violet-50 text-violet-700"><i class="fa-solid fa-receipt text-xl"></i></div><h3 class="mt-5 text-lg font-extrabold text-ink">Insurance traceability</h3><p class="mt-2 text-sm leading-7 text-muted">Explicit mappings back to Tamin WS service codes preserve the relationship needed for coverage lookup and billing workflows.</p><span class="mt-5 inline-flex items-center gap-2 text-xs font-bold text-violet-700"><i class="fa-solid fa-link"></i> Source-code lineage</span></article>
+          <article class="card card-hover reveal p-6" style="transition-delay:210ms"><div class="icon-tile bg-amber-50 text-amber-700"><i class="fa-solid fa-clipboard-check text-xl"></i></div><h3 class="mt-5 text-lg font-extrabold text-ink">Audit-ready decisions</h3><p class="mt-2 text-sm leading-7 text-muted">Rule-based matching records the evidence behind each relationship. Ambiguous cases remain reviewable instead of being silently merged.</p><span class="mt-5 inline-flex items-center gap-2 text-xs font-bold text-amber-700"><i class="fa-solid fa-file-shield"></i> Explainable logic</span></article>
+        </div>
+        <div class="reveal mt-8 rounded-2xl border border-slate-200 bg-slate-50 p-5 sm:flex sm:items-center sm:justify-between sm:gap-6"><div><p class="font-extrabold text-ink">One product can have two independent statuses</p><p class="mt-1 text-sm leading-6 text-muted">Clinical searchability does not imply insurance coverage. A searchable supplement, device or cosmetic may still be outside Tamin coverage.</p></div><div class="mt-4 flex flex-wrap gap-2 sm:mt-0"><span class="badge-supplement rounded-full px-3 py-2 text-xs font-bold">Searchable</span><span class="rounded-full border border-slate-200 bg-white px-3 py-2 text-xs font-bold text-slate-600">Not covered</span></div></div>
+      </div>
+    </section>
+
+    <!-- Dev handoff -->
+    <section id="handoff" class="scroll-mt-24 relative overflow-hidden py-24 sm:py-28">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-br from-[#eef9f7] via-[#f2f8fd] to-[#f5f4ff]"></div>
+      <div class="mx-auto max-w-7xl px-5 sm:px-8">
+        <div class="reveal max-w-3xl"><p class="section-kicker">05 / Dev team handoff</p><h2 class="mt-4 font-display text-3xl font-extrabold text-ink sm:text-4xl">Two files. One connected model.</h2><p class="mt-5 leading-8 text-muted">The developer handoff separates the doctor-facing search index from the insurance mapping layer. Keep source codes as strings, not integers, so leading zeros are preserved.</p></div>
+        <div class="mt-12 grid gap-6 lg:grid-cols-2">
+          <article class="card card-hover reveal overflow-hidden">
+            <div class="border-b border-slate-100 p-7">
+              <div class="flex items-center justify-between"><div class="icon-tile bg-teal-50 text-teal-700"><i class="fa-solid fa-book-medical text-xl"></i></div><span class="rounded-full bg-teal-50 px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-teal-700">Search index</span></div>
+              <h3 class="mt-5 font-display text-2xl font-extrabold text-ink">drug_master.csv</h3><p class="mt-2 text-sm leading-7 text-muted">One row per canonical product concept, with normalized attributes and publication/searchability controls.</p>
+              <div class="mt-5 flex flex-wrap gap-2"><span class="rounded-lg bg-slate-100 px-2.5 py-1.5 text-[10px] font-bold text-slate-600">canonical_id</span><span class="rounded-lg bg-slate-100 px-2.5 py-1.5 text-[10px] font-bold text-slate-600">preferred_name</span><span class="rounded-lg bg-slate-100 px-2.5 py-1.5 text-[10px] font-bold text-slate-600">ingredient</span><span class="rounded-lg bg-slate-100 px-2.5 py-1.5 text-[10px] font-bold text-slate-600">strength / form / route</span><span class="rounded-lg bg-slate-100 px-2.5 py-1.5 text-[10px] font-bold text-slate-600">category</span><span class="rounded-lg bg-slate-100 px-2.5 py-1.5 text-[10px] font-bold text-slate-600">is_searchable</span></div>
+            </div>
+            <div class="code-panel p-6">
+              <div class="mb-3 flex items-center justify-between"><span class="text-[10px] font-extrabold uppercase tracking-[.16em] text-slate-400">SQL · doctor search</span><button class="copy-btn rounded-lg border border-slate-600 px-3 py-1.5 text-[10px] font-bold text-slate-200 transition hover:bg-slate-700" data-copy="masterQuery"><i class="fa-regular fa-copy mr-1.5"></i>Copy</button></div>
+              <pre class="overflow-x-auto text-xs leading-7"><code id="masterQuery"><span class="text-sky-300">SELECT</span> canonical_id,
+       preferred_name,
+       ingredient, strength, form, route,
+       category
+<span class="text-sky-300">FROM</span> drug_master
+<span class="text-sky-300">WHERE</span> is_searchable = <span class="text-emerald-300">TRUE</span>
+  <span class="text-sky-300">AND</span> publish_status = <span class="text-amber-200">'ready_for_search'</span>;</code></pre>
+            </div>
+          </article>
+          <article class="card card-hover reveal overflow-hidden" style="transition-delay:100ms">
+            <div class="border-b border-slate-100 p-7">
+              <div class="flex items-center justify-between"><div class="icon-tile bg-sky-50 text-sky-700"><i class="fa-solid fa-arrows-left-right text-xl"></i></div><span class="rounded-full bg-sky-50 px-3 py-1.5 text-[10px] font-extrabold uppercase tracking-wider text-sky-700">Insurance bridge</span></div>
+              <h3 class="mt-5 font-display text-2xl font-extrabold text-ink">drug_mapping.csv</h3><p class="mt-2 text-sm leading-7 text-muted">Every original Tamin row, linked to a canonical concept where resolved, with source codes and raw insurance fields preserved.</p>
+              <div class="mt-5 flex flex-wrap gap-2"><span class="rounded-lg bg-slate-100 px-2.5 py-1.5 text-[10px] font-bold text-slate-600">tamin_wsSrvCode</span><span class="rounded-lg bg-slate-100 px-2.5 py-1.5 text-[10px] font-bold text-slate-600">tamin_gSrvCode</span><span class="rounded-lg bg-slate-100 px-2.5 py-1.5 text-[10px] font-bold text-slate-600">canonical_id</span><span class="rounded-lg bg-slate-100 px-2.5 py-1.5 text-[10px] font-bold text-slate-600">srvBimSw_raw</span><span class="rounded-lg bg-slate-100 px-2.5 py-1.5 text-[10px] font-bold text-slate-600">covStatus_raw</span></div>
+            </div>
+            <div class="code-panel p-6">
+              <div class="mb-3 flex items-center justify-between"><span class="text-[10px] font-extrabold uppercase tracking-[.16em] text-slate-400">SQL · resolve Tamin codes</span><button class="copy-btn rounded-lg border border-slate-600 px-3 py-1.5 text-[10px] font-bold text-slate-200 transition hover:bg-slate-700" data-copy="mappingQuery"><i class="fa-regular fa-copy mr-1.5"></i>Copy</button></div>
+              <pre class="overflow-x-auto text-xs leading-7"><code id="mappingQuery"><span class="text-sky-300">SELECT</span>
+  m.canonical_id,
+  m.preferred_name,
+  v.tamin_wsSrvCode,
+  v.tamin_gSrvCode,
+  v.srvBimSw_raw,
+  v.covStatus_raw
+<span class="text-sky-300">FROM</span> drug_master m
+<span class="text-sky-300">JOIN</span> drug_mapping v
+  <span class="text-sky-300">ON</span> v.canonical_id = m.canonical_id
+<span class="text-sky-300">WHERE</span> m.is_searchable = <span class="text-emerald-300">TRUE</span>;</code></pre>
+            </div>
+          </article>
+        </div>
+        <div class="reveal mt-7 grid gap-4 md:grid-cols-2">
+          <div class="rounded-2xl border border-amber-200 bg-amber-50/80 p-5"><div class="flex gap-3"><i class="fa-solid fa-triangle-exclamation mt-1 text-amber-600"></i><div><p class="font-extrabold text-amber-900">Critical: import codes as VARCHAR</p><p class="mt-1 text-sm leading-6 text-amber-900/80">Do not cast service codes to integers. A value such as <code class="rounded bg-white/80 px-1.5 py-0.5 font-mono">00003</code> must remain exactly <code class="rounded bg-white/80 px-1.5 py-0.5 font-mono">00003</code>, not become <code class="rounded bg-white/80 px-1.5 py-0.5 font-mono">3</code>.</p></div></div></div>
+          <div class="rounded-2xl border border-teal-200 bg-teal-50/80 p-5"><div class="flex gap-3"><i class="fa-solid fa-list-check mt-1 text-teal-700"></i><div><p class="font-extrabold text-teal-900">Keep unresolved records auditable</p><p class="mt-1 text-sm leading-6 text-teal-900/80">Rows without an approved canonical mapping should retain their source identifiers and a review/disposition status. Never drop them just because they are not searchable.</p></div></div></div>
+        </div>
+        <div class="reveal mt-12 rounded-[1.7rem] bg-ink p-7 text-white shadow-soft sm:flex sm:items-center sm:justify-between sm:gap-8 sm:p-9">
+          <div class="max-w-2xl"><p class="text-xs font-extrabold uppercase tracking-[.18em] text-teal-300">Ready for integration</p><h3 class="mt-3 font-display text-2xl font-extrabold sm:text-3xl">A clean clinical layer, without losing the insurance trail.</h3><p class="mt-3 text-sm leading-7 text-slate-300">The catalog makes products discoverable. The mapping layer keeps every decision connected to the original Tamin record.</p></div>
+          <a href="#top" class="mt-6 inline-flex shrink-0 items-center rounded-full bg-white px-5 py-3 text-sm font-extrabold text-ink transition hover:bg-teal-50 sm:mt-0">Back to top <i class="fa-solid fa-arrow-up ml-2"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white py-8">
+    <div class="mx-auto flex max-w-7xl flex-col gap-3 px-5 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between sm:px-8">
+      <p><span class="font-extrabold text-ink">Tamin Drug Unification Pipeline</span> · Data engineering project showcase</p>
+      <p>Deterministic by design. Traceable by default.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Reveal-on-scroll micro-animation; falls back gracefully when unsupported.
+    const revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+      revealEls.forEach(el => observer.observe(el));
+    } else {
+      revealEls.forEach(el => el.classList.add('is-visible'));
+    }
+
+    // Mobile navigation.
+    const menuButton = document.getElementById('menuButton');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuButton.addEventListener('click', () => {
+      const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+      menuButton.setAttribute('aria-expanded', String(!isOpen));
+      mobileMenu.classList.toggle('hidden-menu', isOpen);
+      menuButton.innerHTML = isOpen ? '<i class="fa-solid fa-bars"></i>' : '<i class="fa-solid fa-xmark"></i>';
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden-menu');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.innerHTML = '<i class="fa-solid fa-bars"></i>';
+    }));
+
+    // Copy SQL snippets.
+    document.querySelectorAll('.copy-btn').forEach(button => {
+      button.addEventListener('click', async () => {
+        const source = document.getElementById(button.dataset.copy);
+        const text = source.innerText;
+        const original = button.innerHTML;
+        try {
+          await navigator.clipboard.writeText(text);
+          button.innerHTML = '<i class="fa-solid fa-check mr-1.5"></i>Copied';
+          button.classList.add('text-emerald-300', 'border-emerald-500');
+          setTimeout(() => { button.innerHTML = original; button.classList.remove('text-emerald-300', 'border-emerald-500'); }, 1600);
+        } catch (error) {
+          button.innerHTML = '<i class="fa-solid fa-triangle-exclamation mr-1.5"></i>Select code';
+          setTimeout(() => { button.innerHTML = original; }, 1800);
+        }
+      });
+    });
+  </script>
+</body>
+</html>

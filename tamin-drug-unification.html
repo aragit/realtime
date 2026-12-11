@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tamin Drug Unification Pipeline</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#0f2a32",
+            mist: "#f4f8f7",
+            foam: "#e8f3f0",
+            sea: "#0e7c7b",
+            seaDeep: "#0b5f62",
+            leaf: "#2f9e6b",
+            clay: "#c45c4a",
+            amber: "#c47b2b",
+            sky: "#3a7ca5",
+          },
+          fontFamily: {
+            display: ["Fraunces", "Georgia", "serif"],
+            sans: ["Source Sans 3", "system-ui", "sans-serif"],
+            mono: ["IBM Plex Mono", "ui-monospace", "monospace"],
+          },
+          boxShadow: {
+            card: "0 18px 50px -28px rgba(15, 42, 50, 0.35)",
+            lift: "0 24px 60px -30px rgba(14, 124, 123, 0.45)",
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: "Source Sans 3", system-ui, sans-serif; }
+    .grain {
+      background-image:
+        radial-gradient(ellipse 80% 50% at 10% -10%, rgba(14,124,123,.14), transparent 55%),
+        radial-gradient(ellipse 60% 40% at 100% 0%, rgba(47,158,107,.12), transparent 50%),
+        radial-gradient(ellipse 50% 40% at 80% 100%, rgba(58,124,165,.08), transparent 50%);
+    }
+    .reveal { opacity: 0; transform: translateY(18px); animation: rise .7s ease forwards; }
+    .d1 { animation-delay: .08s } .d2 { animation-delay: .16s } .d3 { animation-delay: .24s } .d4 { animation-delay: .32s }
+    @keyframes rise { to { opacity: 1; transform: none; } }
+    .step-card { transition: transform .35s ease, box-shadow .35s ease; }
+    .step-card:hover { transform: translateY(-6px); box-shadow: 0 28px 60px -32px rgba(14,124,123,.5); }
+    .nav-link { position: relative; }
+    .nav-link::after {
+      content: ""; position: absolute; left: 0; bottom: -4px; height: 2px; width: 0;
+      background: #0e7c7b; transition: width .25s ease;
+    }
+    .nav-link:hover::after { width: 100%; }
+    code, .code { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+    .pulse-dot { box-shadow: 0 0 0 0 rgba(47,158,107,.55); animation: pulse 2.2s infinite; }
+    @keyframes pulse {
+      70% { box-shadow: 0 0 0 10px rgba(47,158,107,0); }
+      100% { box-shadow: 0 0 0 0 rgba(47,158,107,0); }
+    }
+  </style>
+</head>
+<body class="bg-mist text-ink antialiased">
+  <header class="sticky top-0 z-40 border-b border-sea/10 bg-white/80 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3.5">
+      <a href="#top" class="flex items-center gap-2.5 font-semibold tracking-tight">
+        <span class="grid h-9 w-9 place-items-center rounded-xl bg-sea text-white shadow-lift">
+          <i class="fa-solid fa-notes-medical text-sm"></i>
+        </span>
+        <span>Tamin <span class="text-sea">Unify</span></span>
+      </a>
+      <nav class="hidden items-center gap-6 text-sm font-medium text-ink/70 md:flex">
+        <a class="nav-link" href="#problem">Problem</a>
+        <a class="nav-link" href="#eda">Findings</a>
+        <a class="nav-link" href="#solution">Pipeline</a>
+        <a class="nav-link" href="#value">Value</a>
+        <a class="nav-link" href="#handoff">Handoff</a>
+      </nav>
+      <a href="#handoff" class="rounded-full bg-sea px-4 py-2 text-sm font-semibold text-white shadow-card transition hover:bg-seaDeep">Dev handoff</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="grain relative overflow-hidden border-b border-sea/10">
+      <div class="mx-auto max-w-6xl px-5 pb-20 pt-16 md:pt-24">
+        <div class="reveal inline-flex items-center gap-2 rounded-full border border-sea/15 bg-white/80 px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em] text-seaDeep">
+          <span class="pulse-dot h-2 w-2 rounded-full bg-leaf"></span>
+          Deterministic clinical catalog
+        </div>
+        <h1 class="reveal d1 mt-6 max-w-4xl font-display text-4xl leading-[1.08] text-ink md:text-6xl">
+          Tamin Drug Unification Pipeline
+          <span class="block text-seaDeep">Project Showcase</span>
+        </h1>
+        <p class="reveal d2 mt-6 max-w-2xl text-lg leading-relaxed text-ink/75 md:text-xl">
+          How we transformed 59,368 chaotic insurance rows into a deterministic, doctor-ready clinical catalog.
+        </p>
+        <div class="reveal d3 mt-10 grid grid-cols-2 gap-3 sm:grid-cols-4">
+          <div class="rounded-2xl border border-white/60 bg-white/80 p-4 shadow-card backdrop-blur">
+            <div class="font-display text-3xl text-seaDeep">59,368</div>
+            <div class="mt-1 text-sm text-ink/60">Source rows, fully accounted</div>
+          </div>
+          <div class="rounded-2xl border border-white/60 bg-white/80 p-4 shadow-card backdrop-blur">
+            <div class="font-display text-3xl text-seaDeep">4</div>
+            <div class="mt-1 text-sm text-ink/60">Stages in the funnel</div>
+          </div>
+          <div class="rounded-2xl border border-white/60 bg-white/80 p-4 shadow-card backdrop-blur">
+            <div class="font-display text-3xl text-leaf">100%</div>
+            <div class="mt-1 text-sm text-ink/60">Row conservation</div>
+          </div>
+          <div class="rounded-2xl border border-white/60 bg-white/80 p-4 shadow-card backdrop-blur">
+            <div class="font-display text-3xl text-sky">2</div>
+            <div class="mt-1 text-sm text-ink/60">Master files for handoff</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="problem" class="mx-auto max-w-6xl px-5 py-20">
+      <div class="grid items-start gap-12 md:grid-cols-12">
+        <div class="md:col-span-5">
+          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-sea">01 — The problem</p>
+          <h2 class="mt-3 font-display text-4xl leading-tight">A prescription list that could not be searched</h2>
+        </div>
+        <div class="space-y-5 text-lg leading-relaxed text-ink/80 md:col-span-7">
+          <p>
+            The Iranian insurer Tamin delivered a 59,368-row Excel file meant to power drug ordering and prescription registration. It looked like a catalog. It behaved like a junk drawer.
+          </p>
+          <p>
+            Names mixed Persian and English. Brands sat next to generics with no reliable link. Strengths and dosage forms were written differently for the same medicine. Thousands of rows were missing a generic code. And non-drug items — bleach, dishwasher gel, cosmetics — lived in the same list as real medicine.
+          </p>
+          <p>
+            Doctors were frustrated. Searching one generic returned dozens of brand names. Billing often failed because the selected row did not map cleanly to a Tamin service code. The app could not tell a clinician what to prescribe, and the insurer could not explain why a claim was wrong.
+          </p>
+          <div class="grid gap-3 sm:grid-cols-3">
+            <div class="rounded-2xl bg-white p-4 shadow-card ring-1 ring-sea/10">
+              <i class="fa-solid fa-language text-sea"></i>
+              <p class="mt-2 text-sm font-semibold">Mixed languages</p>
+              <p class="mt-1 text-sm text-ink/60">Persian, English, and hybrid names in one column.</p>
+            </div>
+            <div class="rounded-2xl bg-white p-4 shadow-card ring-1 ring-sea/10">
+              <i class="fa-solid fa-tags text-amber"></i>
+              <p class="mt-2 text-sm font-semibold">Brand chaos</p>
+              <p class="mt-1 text-sm text-ink/60">One molecule, many commercial names, no grouping.</p>
+            </div>
+            <div class="rounded-2xl bg-white p-4 shadow-card ring-1 ring-sea/10">
+              <i class="fa-solid fa-file-invoice-dollar text-clay"></i>
+              <p class="mt-2 text-sm font-semibold">Broken billing</p>
+              <p class="mt-1 text-sm text-ink/60">Wrong or missing codes produced wrong claims.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="eda" class="bg-white py-20">
+      <div class="mx-auto max-w-6xl px-5">
+        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-sea">02 — EDA & audit</p>
+        <h2 class="mt-3 max-w-3xl font-display text-4xl leading-tight">The “oh no” moments</h2>
+        <p class="mt-4 max-w-2xl text-lg text-ink/70">Before any unification, the audit had to name every failure mode. These four findings shaped the rules.</p>
+
+        <div class="mt-10 grid gap-5 md:grid-cols-2">
+          <article class="rounded-3xl border border-sea/10 bg-mist p-6 shadow-card">
+            <div class="flex items-center justify-between">
+              <span class="rounded-full bg-sky/10 px-3 py-1 text-xs font-bold uppercase tracking-wide text-sky">Codes</span>
+              <i class="fa-solid fa-barcode text-sky/70"></i>
+            </div>
+            <h3 class="mt-4 font-display text-2xl">Missing codes</h3>
+            <p class="mt-2 text-ink/75">About 3,000 rows had no generic code. Same medicine, empty identifier — unusable for grouping or billing until a safe inheritance rule could fill them.</p>
+            <p class="mt-4 font-display text-4xl text-sky">~3,000</p>
+            <p class="text-sm text-ink/50">rows without a generic code</p>
+          </article>
+
+          <article class="rounded-3xl border border-sea/10 bg-mist p-6 shadow-card">
+            <div class="flex items-center justify-between">
+              <span class="rounded-full bg-clay/10 px-3 py-1 text-xs font-bold uppercase tracking-wide text-clay">Scope</span>
+              <i class="fa-solid fa-trash-can text-clay/70"></i>
+            </div>
+            <h3 class="mt-4 font-display text-2xl">Invisible trash</h3>
+            <p class="mt-2 text-ink/75">15,977 rows were not drugs. Detergents, supplements, cosmetics, and devices were mixed into the clinical list. Doctors should never see bleach while searching metformin — but supplements and pens still have a clinical place.</p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="rounded-full bg-sea px-3 py-1 text-xs font-semibold text-white">Drug</span>
+              <span class="rounded-full bg-sky px-3 py-1 text-xs font-semibold text-white">Supplement</span>
+              <span class="rounded-full bg-clay px-3 py-1 text-xs font-semibold text-white">Cleaning product</span>
+            </div>
+            <p class="mt-4 font-display text-4xl text-clay">15,977</p>
+            <p class="text-sm text-ink/50">non-drug rows in the source file</p>
+          </article>
+
+          <article class="rounded-3xl border border-sea/10 bg-mist p-6 shadow-card">
+            <div class="flex items-center justify-between">
+              <span class="rounded-full bg-amber/10 px-3 py-1 text-xs font-bold uppercase tracking-wide text-amber">Normalization</span>
+              <i class="fa-solid fa-text-height text-amber/80"></i>
+            </div>
+            <h3 class="mt-4 font-display text-2xl">The case bug</h3>
+            <p class="mt-2 text-ink/75">The exact same pack size appeared as <span class="rounded bg-white px-1.5 py-0.5 font-mono text-sm ring-1 ring-amber/20">15 G</span> and <span class="rounded bg-white px-1.5 py-0.5 font-mono text-sm ring-1 ring-amber/20">15 g</span>. String equality never grouped them. Units had to be canonicalized before any match.</p>
+          </article>
+
+          <article class="rounded-3xl border border-sea/10 bg-mist p-6 shadow-card">
+            <div class="flex items-center justify-between">
+              <span class="rounded-full bg-leaf/10 px-3 py-1 text-xs font-bold uppercase tracking-wide text-leaf">Identity</span>
+              <i class="fa-solid fa-clone text-leaf/80"></i>
+            </div>
+            <h3 class="mt-4 font-display text-2xl">The brand explosion</h3>
+            <p class="mt-2 text-ink/75">One generic — Abiraterone 250 mg tablet — showed up under six commercial names (Zytiga, Vivabi, and others), scattered across the file. Doctors scrolled brands. The catalog needed one clinical concept with brands as variants.</p>
+            <div class="mt-4 flex flex-wrap gap-2 text-xs font-semibold">
+              <span class="rounded-lg bg-white px-2.5 py-1 ring-1 ring-leaf/20">Zytiga</span>
+              <span class="rounded-lg bg-white px-2.5 py-1 ring-1 ring-leaf/20">Vivabi</span>
+              <span class="rounded-lg bg-white px-2.5 py-1 ring-1 ring-leaf/20">+ 4 brands</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="solution" class="mx-auto max-w-6xl px-5 py-20">
+      <p class="text-xs font-semibold uppercase tracking-[0.18em] text-sea">03 — The solution</p>
+      <h2 class="mt-3 font-display text-4xl leading-tight">The 4-stage funnel</h2>
+      <p class="mt-4 max-w-2xl text-lg text-ink/70">Every row enters. Every row exits with a terminal label. Nothing is dropped. Rules, not vibes, decide the merge.</p>
+
+      <ol class="mt-10 grid gap-5 md:grid-cols-2">
+        <li class="step-card relative overflow-hidden rounded-3xl bg-white p-6 shadow-card ring-1 ring-sea/10">
+          <div class="absolute -right-6 -top-8 font-display text-8xl text-sea/10">01</div>
+          <div class="relative">
+            <div class="grid h-11 w-11 place-items-center rounded-2xl bg-foam text-seaDeep"><i class="fa-solid fa-link"></i></div>
+            <h3 class="mt-4 font-display text-2xl">Stage 1 · Inheritance</h3>
+            <p class="mt-2 text-ink/75">Filled missing generic codes by matching exact name duplicates. If one row already carried a trusted code and another row shared the identical cleaned name, the code was copied. High precision, immediate coverage of roughly three thousand holes.</p>
+          </div>
+        </li>
+        <li class="step-card relative overflow-hidden rounded-3xl bg-white p-6 shadow-card ring-1 ring-sea/10">
+          <div class="absolute -right-6 -top-8 font-display text-8xl text-sea/10">02</div>
+          <div class="relative">
+            <div class="grid h-11 w-11 place-items-center rounded-2xl bg-foam text-seaDeep"><i class="fa-solid fa-filter"></i></div>
+            <h3 class="mt-4 font-display text-2xl">Stage 2 · Scope classifier</h3>
+            <p class="mt-2 text-ink/75">Deterministic rules separated clinical items from non-clinical noise. 15,977 non-drug rows were classified — cleaning products hidden from search, while supplements, devices, and medicated cosmetics stay searchable with a clear badge.</p>
+            <div class="mt-4 flex flex-wrap gap-2 text-xs font-semibold">
+              <span class="rounded-full bg-sea px-3 py-1 text-white">Drug · searchable</span>
+              <span class="rounded-full bg-sky px-3 py-1 text-white">Supplement · searchable</span>
+              <span class="rounded-full bg-amber px-3 py-1 text-white">Device · searchable</span>
+              <span class="rounded-full bg-clay px-3 py-1 text-white">Cleaning · hidden</span>
+            </div>
+          </div>
+        </li>
+        <li class="step-card relative overflow-hidden rounded-3xl bg-white p-6 shadow-card ring-1 ring-sea/10">
+          <div class="absolute -right-6 -top-8 font-display text-8xl text-sea/10">03</div>
+          <div class="relative">
+            <div class="grid h-11 w-11 place-items-center rounded-2xl bg-foam text-seaDeep"><i class="fa-solid fa-share-nodes"></i></div>
+            <h3 class="mt-4 font-display text-2xl">Stage 3 · Graph resolution</h3>
+            <p class="mt-2 text-ink/75">A knowledge graph linked rows with explicit edges: exact code, clinical signature (ingredient + strength + form + route), and pack size. Connected components became one clinical concept. Brands collapse; different strengths stay apart.</p>
+          </div>
+        </li>
+        <li class="step-card relative overflow-hidden rounded-3xl bg-white p-6 shadow-card ring-1 ring-sea/10">
+          <div class="absolute -right-6 -top-8 font-display text-8xl text-sea/10">04</div>
+          <div class="relative">
+            <div class="grid h-11 w-11 place-items-center rounded-2xl bg-foam text-seaDeep"><i class="fa-solid fa-file-export"></i></div>
+            <h3 class="mt-4 font-display text-2xl">Stage 4 · Canonical mapping</h3>
+            <p class="mt-2 text-ink/75">Two master files leave the funnel. One is the doctor search index. The other is the bridge back to every original Tamin code, so coverage and billing stay attached to the source row — never mixed into the clinical identity.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="mt-8 flex flex-col items-center gap-2 text-sm font-medium text-seaDeep md:flex-row md:justify-center md:gap-3">
+        <span class="rounded-full bg-foam px-4 py-2">59,368 raw rows</span>
+        <i class="fa-solid fa-arrow-right hidden text-sea/40 md:inline"></i>
+        <span class="rounded-full bg-foam px-4 py-2">Inherit · Classify · Graph · Map</span>
+        <i class="fa-solid fa-arrow-right hidden text-sea/40 md:inline"></i>
+        <span class="rounded-full bg-sea px-4 py-2 text-white">Doctor catalog + code bridge</span>
+      </div>
+    </section>
+
+    <section id="value" class="bg-ink py-20 text-white">
+      <div class="mx-auto max-w-6xl px-5">
+        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-emerald-200/80">04 — Business value</p>
+        <h2 class="mt-3 font-display text-4xl leading-tight">Why this is a game-changer</h2>
+        <div class="mt-10 grid gap-5 md:grid-cols-2">
+          <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+            <i class="fa-solid fa-shield-halved text-emerald-300"></i>
+            <h3 class="mt-3 font-display text-2xl">100% data conservation</h3>
+            <p class="mt-2 text-white/75">Not a single row was lost. Every Tamin code is accounted for — mapped, classified, or held for review. An auditor can ask about any source row and get an answer.</p>
+          </div>
+          <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+            <i class="fa-solid fa-user-doctor text-emerald-300"></i>
+            <h3 class="mt-3 font-display text-2xl">Doctor experience</h3>
+            <p class="mt-2 text-white/75">Clinicians search one generic name and pick a strength. No more scrolling through fifty brands. Searchable supplements and devices stay available; cleaning products do not.</p>
+          </div>
+          <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+            <i class="fa-solid fa-receipt text-emerald-300"></i>
+            <h3 class="mt-3 font-display text-2xl">Insurance accuracy</h3>
+            <p class="mt-2 text-white/75">Exact mapping to Tamin WS codes keeps billing honest. Coverage stays on the variant, not baked into the clinical concept, so “not covered” never means “not prescribable.”</p>
+          </div>
+          <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+            <i class="fa-solid fa-scale-balanced text-emerald-300"></i>
+            <h3 class="mt-3 font-display text-2xl">Audit-ready</h3>
+            <p class="mt-2 text-white/75">Deterministic rules mean we can explain exactly why two drugs merged — exact code, signature match, or pack — and why a third stayed separate.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="handoff" class="mx-auto max-w-6xl px-5 py-20">
+      <p class="text-xs font-semibold uppercase tracking-[0.18em] text-sea">05 — Dev team handoff</p>
+      <h2 class="mt-3 font-display text-4xl leading-tight">Two CSVs. One search bar. One billing join.</h2>
+      <p class="mt-4 max-w-2xl text-lg text-ink/70">The web app never reads the raw Excel. It reads the catalog for search and the mapping for insurance codes.</p>
+
+      <div class="mt-10 grid gap-6 lg:grid-cols-2">
+        <article class="overflow-hidden rounded-3xl bg-white shadow-card ring-1 ring-sea/10">
+          <div class="flex items-center justify-between border-b border-sea/10 px-5 py-4">
+            <div>
+              <h3 class="font-display text-xl">drug_master.csv</h3>
+              <p class="text-sm text-ink/60">Clean search index for the doctor UI</p>
+            </div>
+            <span class="rounded-full bg-leaf/10 px-3 py-1 text-xs font-bold text-leaf">Search</span>
+          </div>
+          <div class="space-y-4 p-5 text-sm leading-relaxed text-ink/75">
+            <p>One row per clinical concept: canonical name, category, searchable flag, strength, form, and route. The search bar only returns rows doctors should see.</p>
+            <pre class="overflow-x-auto rounded-2xl bg-ink p-4 text-[13px] leading-relaxed text-emerald-100"><code>SELECT unified_id, name, category, strength, form
+FROM drug_master
+WHERE is_searchable = TRUE
+  AND name ILIKE '%abiraterone%';</code></pre>
+            <p class="text-xs text-ink/50">Badges come from <span class="font-mono">category</span>: Drug, Supplement, Device, Cosmetic. Cleaning stays <span class="font-mono">is_searchable = FALSE</span>.</p>
+          </div>
+        </article>
+
+        <article class="overflow-hidden rounded-3xl bg-white shadow-card ring-1 ring-sea/10">
+          <div class="flex items-center justify-between border-b border-sea/10 px-5 py-4">
+            <div>
+              <h3 class="font-display text-xl">drug_mapping.csv</h3>
+              <p class="text-sm text-ink/60">Bridge from concepts back to Tamin codes</p>
+            </div>
+            <span class="rounded-full bg-sky/10 px-3 py-1 text-xs font-bold text-sky">Billing</span>
+          </div>
+          <div class="space-y-4 p-5 text-sm leading-relaxed text-ink/75">
+            <p>Every original insurance code points at one unified concept. Coverage and tariff stay on the variant so claims still speak Tamin’s language.</p>
+            <pre class="overflow-x-auto rounded-2xl bg-ink p-4 text-[13px] leading-relaxed text-emerald-100"><code>SELECT m.tamin_code, m.coverage_status, d.name
+FROM drug_mapping AS m
+JOIN drug_master AS d
+  ON d.unified_id = m.unified_id
+WHERE m.tamin_code = :selected_code;</code></pre>
+            <p class="text-xs text-ink/50">Join key is <span class="font-mono">unified_id</span>. Never bill from the display name alone.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="mt-8 overflow-hidden rounded-3xl border border-sea/10 bg-foam">
+        <div class="grid grid-cols-12 gap-2 border-b border-sea/10 px-4 py-3 text-xs font-semibold uppercase tracking-wide text-ink/50">
+          <div class="col-span-3">unified_id</div>
+          <div class="col-span-4">name</div>
+          <div class="col-span-2">category</div>
+          <div class="col-span-3">search</div>
+        </div>
+        <div class="divide-y divide-sea/10 text-sm">
+          <div class="grid grid-cols-12 items-center gap-2 px-4 py-3">
+            <div class="col-span-3 font-mono text-xs">L2_0001</div>
+            <div class="col-span-4">Abiraterone 250 mg tablet</div>
+            <div class="col-span-2"><span class="rounded-full bg-sea px-2.5 py-0.5 text-xs font-semibold text-white">Drug</span></div>
+            <div class="col-span-3 text-leaf font-semibold">Searchable</div>
+          </div>
+          <div class="grid grid-cols-12 items-center gap-2 px-4 py-3">
+            <div class="col-span-3 font-mono text-xs">ANC_0001</div>
+            <div class="col-span-4">Whey protein powder</div>
+            <div class="col-span-2"><span class="rounded-full bg-sky px-2.5 py-0.5 text-xs font-semibold text-white">Supplement</span></div>
+            <div class="col-span-3 text-leaf font-semibold">Searchable</div>
+          </div>
+          <div class="grid grid-cols-12 items-center gap-2 px-4 py-3">
+            <div class="col-span-3 font-mono text-xs">ANC_0004</div>
+            <div class="col-span-4">Dishwasher gel</div>
+            <div class="col-span-2"><span class="rounded-full bg-clay px-2.5 py-0.5 text-xs font-semibold text-white">Cleaning</span></div>
+            <div class="col-span-3 text-ink/40 font-semibold">Hidden</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-sea/10 bg-white">
+    <div class="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-8 text-sm text-ink/55 sm:flex-row sm:items-center sm:justify-between">
+      <p>Tamin Drug Unification Pipeline · Deterministic clinical catalog</p>
+      <p>59,368 rows in. Zero rows lost.</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,6 @@
+﻿row_id,wsSrvCode,gSrvCode,name,scope,bucket,scope_disposition,scope_reason,scope_matched_rule_name,r1_detail_reason,r1_detail_rule,answer_source_file
+0,50181,50181,"(18F) FLUDEOXYGLUCOSE 10 mCi INJECTION, SOLUTION PARENTERAL",radiopharmaceutical,A,in_scope_drug,,,radiopharmaceutical,R1_radiopharmaceutical,out_v2_full/rows_audited.csv
+1,66715,50181,"(18F) FLUDEOXYGLUCOSE 10 mCi INJECTION, SOLUTION PARENTERAL",radiopharmaceutical,A,in_scope_drug,,,radiopharmaceutical,R1_radiopharmaceutical,out_v2_full/rows_audited.csv
+8,74148,53544,"153 Sm-EDTMP 150 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL",radiopharmaceutical,A,in_scope_drug,,,radiopharmaceutical,R1_radiopharmaceutical,out_v2_full/rows_audited.csv
+9,74162,53548,"18F-FBP 5 mCi INJECTION, SOLUTION PARENTERAL",radiopharmaceutical,A,in_scope_drug,,,radiopharmaceutical,R1_radiopharmaceutical,out_v2_full/rows_audited.csv
+251,74144,53553,"AC-225-DOTATATE 0.2 mCi INJECTION, SOLUTION PARENTERAL",radiopharmaceutical,A,in_scope_drug,,,radiopharmaceutical,R1_radiopharmaceutical,out_v2_full/rows_audited.csv

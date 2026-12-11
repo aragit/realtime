@@ -1,0 +1,38 @@
+{
+  "rows": 6,
+  "max_len": 59,
+  "rows_at_max": 1,
+  "share_at_max": 0.16666666666666666,
+  "mean_len": 46.0,
+  "percentiles": {
+    "p50": 49.5,
+    "p90": 57.5,
+    "p95": 58.25,
+    "p99": 58.85,
+    "p99.9": 58.985
+  },
+  "counts_at_or_above": {
+    ">=60": 0,
+    ">=80": 0,
+    ">=100": 0,
+    ">=120": 0,
+    ">=150": 0,
+    ">=200": 0,
+    ">=255": 0
+  },
+  "counts_near_max": {
+    "54": 0,
+    "55": 0,
+    "56": 2,
+    "57": 0,
+    "58": 0,
+    "59": 1
+  },
+  "histogram_bin10": {
+    "20-29": 1,
+    "40-49": 2,
+    "50-59": 3
+  },
+  "suspected_source_cap": false,
+  "interpretation": "No pile-up at the maximum -> no evidence of a hard cap in the source column."
+}

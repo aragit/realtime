@@ -1,0 +1,39 @@
+{
+  "source_file": "out_v2_full/out_of_scope_register.csv and out_v2_full/rows_audited.csv",
+  "total_rows": 59368,
+  "total": 15977,
+  "out_of_scope_total": 15977,
+  "by_reason": {
+    "cleaning_product": 518,
+    "cosmetic": 13111,
+    "device": 45,
+    "food": 3,
+    "radiopharmaceutical": 0,
+    "supplement": 2300,
+    "unknown_non_drug": 0,
+    "vaccine_biologic": 0,
+    "veterinary": 0
+  },
+  "by_confidence_bucket": {
+    "0.9-1.0": 15977,
+    "0.5-0.9": 0,
+    "<0.5": 0,
+    "unknown": 0
+  },
+  "unknown_non_drug_ratio": 0.0,
+  "scope_radiopharmaceutical_rows": 157,
+  "in_scope_drug_with_L2_concept": 17270,
+  "in_scope_drug_without_L2_concept": 15020,
+  "scope_disposition": {
+    "in_scope_drug_with_L2_concept": 17270,
+    "in_scope_drug_without_L2_concept": 15020,
+    "out_of_scope": 15977,
+    "needs_review": 11101
+  },
+  "r1_detail_matches_total": 148,
+  "r1_detail_matches_by_disposition": {
+    "in_scope_drug": 143,
+    "needs_review": 5
+  },
+  "r1_out_of_scope_rows": 0
+}

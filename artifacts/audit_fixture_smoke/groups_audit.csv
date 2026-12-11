@@ -1,0 +1,7 @@
+﻿gSrvCode,rows,bucket,scope,reasons,anchor,consensus_ingredients,consensus_strength,consensus_form,consensus_route,consensus_pack,registry_status,n_distinct_signatures,deviant_examples
+1001,1,A,drug,,yes,ROSUVASTATIN,10mg,TABLET,ORAL,,,1.0,
+1002,1,A,drug,,yes,METFORMIN,500mg,TABLET,ORAL,,,1.0,
+1003,1,OUT_OF_SCOPE,cosmetic_personal_care,non-drug scope,,,,,,,,,
+1004,1,OUT_OF_SCOPE,cosmetic_personal_care,non-drug scope,,,,,,,,,
+1005,1,A,radiopharmaceutical,,yes,(18F) FLUDEOXYGLUCOSE,10mCi,INJECTION,PARENTERAL,,,1.0,
+1006,1,A,vaccine_biologic,,yes,ALBUMIN (HUMAN),20%,INJECTION,PARENTERAL,50mL,,1.0,

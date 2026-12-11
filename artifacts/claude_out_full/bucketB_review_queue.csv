@@ -1,0 +1,228 @@
+﻿gSrvCode,rows,bucket,scope,reasons,anchor,consensus_ingredients,consensus_strength,consensus_form,consensus_route,consensus_pack,registry_status,n_distinct_signatures,deviant_examples
+50378,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,ACETAMINOPHEN / CHLORPHENIRAMINE / DEXTROMETHORPHAN / PHENYLEPHRINE,160mg/1mg/5mg/2.5mg/5mL,SYRUP,ORAL,200mL,mismatch,1.0,
+13710,4,B,drug,hard:ingredientx1,yes,ADULT COLD PREPARATIONS (4-11),325mg/2mg/5mg,CAPSULE,ORAL,,not_in_registry,2.0,"12231:ingredient:COLD-GEL CAPSULE, LIQUID FILLED ORAL 325 mg/2 mg/5 mg"
+51965,3,B,drug,hard:ingredientx1,yes,ADULT COLD PREPARATIONS (4-4),325mg/10mg/25mg,TABLET,ORAL,,not_in_registry,2.0,12226:ingredient:COLD OUT TABLET ORAL 325 mg/10 mg/25 mg
+21667,3,B,drug,hard:strengthx1,yes,ADULT COLD PREPARATIONS (5-2),500mg/10mg/5mg,CAPSULE,ORAL,,not_in_registry,2.0,"51082:strength:SOFT COLD-DAY CAPSULE, LIQUID FILLED ORAL 500 mg/5 mg/10 mg"
+52419,7,B,drug,hard:strengthx1,yes,ADULT COLD PREPARATIONS (5-4),650mg/20mg/10mg,POWDER|RECON_SOLN,ORAL,,not_in_registry,2.0,"21510:strength:FLUSIP COLD & COUGH DAY POWDER, FOR SOLUTION ORAL 650 mg/10 mg/20 mg"
+05966,19,B,drug/vaccine_biologic,"soft:scope_vote_vaccine_biologicx17/drugx2;antigen_sets:HIB vs INFLUENZA;registry_mismatch;hard:antigen_mixx1,registry_mismatchx1",yes,GC FLU VACCINE,,INJECTION,PARENTERAL,1dose,mismatch,1.0,
+08777,8,B,drug,"registry_mismatch;hard:ingredientx1,strengthx1,formx1,registry_mismatchx1",yes,PROSTAGLANDIN E1 (ALPROSTADIL),20mcg,INJECTION|POWDER|RECON_SOLN,PARENTERAL,,mismatch,3.0,"2226:ingredient:ALPROSTADIL INJECTION, POWDER, FOR SOLUTION PARENTERAL 20 ug || 10393:strength+form:CAVERJECT INJECTION, SOLUTION, CONCENTRATE PARENTERAL 20 ug/1mL"
+00050,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,ALUMINIUM HYDROXIDE / MAGNESIUM HYDROXIDE / SIMETHICONE,200mg/200mg/25mg,TABLET|CHEW,ORAL,,mismatch,1.0,
+00049,4,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,ALUMINIUM HYDROXIDE / MAGNESIUM HYDROXIDE / SIMETHICONE,225mg/200mg/25mg/5mL,SUSPENSION,ORAL,240mL,mismatch,1.0,
+00048,1,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,ALUMINIUM HYDROXIDE / MAGNESIUM HYDROXIDE,200mg/200mg,TABLET|CHEW,ORAL,,mismatch,1.0,
+00047,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,ALUMINIUM HYDROXIDE / MAGNESIUM HYDROXIDE,225mg/200mg/5mL,SUSPENSION,ORAL,240mL,mismatch,1.0,
+18556,3,B,drug,"registry_mismatch;hard:formx1,registry_mismatchx1",yes,IRINOTECAN,20mg/1mL,INJECTION|CONC|SOLN,PARENTERAL,15mL,mismatch,2.0,2281:form:ALVINOTEC INJECTION PARENTERAL 20 mg/1mL 15 mL
+02089,9,B,drug,"registry_mismatch;hard:formx3,ingredientx1,registry_mismatchx1",yes,IRINOTECAN,20mg/1mL,INJECTION|CONC|SOLN,PARENTERAL,2mL,mismatch,3.0,2282:form:ALVINOTEC INJECTION PARENTERAL 20 mg/1mL 2 mL || 10003:form:CAMPTO INJECTION PARENTERAL 20 mg/1mL 2 mL || 27333:ingredient+form:IRINOTECAN HYDROCHIORIDE 20 mg/1mL 2 mL INJECTION PARENTERAL
+20081,2,B,drug/supplement_food,scope_mix_with_nondrug:drug/supplement_food;hard:scope_mixx1,yes,AMINO ACID,10%,INJECTION,INTRAVENOUS,500mL,not_in_registry,1.0,
+53310,3,B,drug/supplement_food,scope_mix_with_nondrug:drug/supplement_food;hard:scope_mixx1,yes,AMINO ACID,10%,INJECTION,INTRAVENOUS,100mL,not_in_registry,1.0,
+00056,2,B,drug/supplement_food,scope_mix_with_nondrug:drug/supplement_food;hard:scope_mixx1,yes,AMINO ACID,10%,INJECTION,INTRAVENOUS,250mL,partial(strength),1.0,
+19892,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,AMINO ACID,10%,INJECTION,INTRAVENOUS,250mL,mismatch,1.0,
+50865,2,B,drug/supplement_food,scope_mix_with_nondrug:drug/supplement_food;hard:scope_mixx1,yes,AMINO ACID,5%,INJECTION,INTRAVENOUS,500mL,not_in_registry,1.0,
+19923,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,AMINO ACID,5%,INJECTION,INTRAVENOUS,250mL,mismatch,1.0,
+19926,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,AMINO ACID,5%,INJECTION,INTRAVENOUS,500mL,mismatch,1.0,
+50964,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,AMLODIPINE / HYDROCHLOROTHIAZIDE / VALSARTAN,10mg/160mg/12.5mg,TABLET,ORAL,,mismatch,1.0,
+14860,15,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,AMLODIPINE / VALSARTAN,5mg/160mg,TABLET,ORAL,,mismatch,1.0,
+50920,5,B,drug,hard:strengthx1,yes,DIHYDROTESTOSTERONE,2.5%,GEL,TOPICAL,80g,not_in_registry,2.0,3033:strength:ANDRACTIM GEL TOPICAL 50 mg/5g
+52460,5,B,drug,hard:ingredientx1,yes,ANTIHISTAMINE DECONGESTANT (2),4mg/10mg,TABLET,ORAL,,not_in_registry,2.0,3352:ingredient:ANTIHISTAMINE DECONGESTANT 4 mg/10 mg TABLET ORAL
+02371,3,B,vaccine_biologic,registry_mismatch;hard:registry_mismatchx1,yes,ANTITHYMOCYTE IMMUNOGLOBULIN,25mg,INJECTION|LYO|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+02079,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,ARSENIC TRIOXIDE,0.1%,INJECTION,PARENTERAL,10mL,mismatch,1.0,
+00110,1,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,ASA / CODEINE,500mg/10mg,TABLET,ORAL,,mismatch,1.0,
+00113,7,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,ASPARAGINASE 10000,,INJECTION|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+00121,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,ATROPINE,1%,SOLUTION,OPHTHALMIC,10mL,mismatch,1.0,
+02667,4,B,device/vaccine_biologic,"scope_mix_with_nondrug:device/vaccine_biologic;registry_mismatch;hard:scope_mixx1,registry_mismatchx1",yes,INTERFERON BETA-1A 6000000,,INJECTION|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+18672,3,B,drug,hard:formx1,yes,AZITHROMYCIN,,SUSPENSION|ER,ORAL,2g,partial(form),2.0,"59150:form:ZITHROMAX SD POWDER, FOR SOLUTION ORAL 2 g"
+01402,3,B,unknown,hard:formx1,no,,,INJECTION|SUSP,INTRAVESICAL,3mL,in_registry_no_anchor,2.0,"6334:form:BCG INJECTION, POWDER, LYOPHILIZED, FOR SUSPENSION INTRAVESICAL"
+00133,6,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,BECLOMETHASONE,50mcg/1dose,INHALANT,RESPIRATORY,,mismatch,1.0,
+00135,1,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,BELLADONNA PB,,ELIXIR,ORAL,60mL,mismatch,1.0,
+12560,7,B,unknown/vaccine_biologic,hard:formx1,yes,INTERFERON BETA-1B 9600000,,INJECTION|POWDER|RECON_SOLN,PARENTERAL,,not_in_registry,3.0,19664:form:EXTAVIA® POWDER INJ
+00153,5,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,BETAMETHASONE ACETATE) / BETAMETHASONE LA (BETAMETHASONE AS,3mg/3mg/1mL,INJECTION|ER|SUSP,PARENTERAL,,mismatch,1.0,
+00170,9,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,BLEOMYCIN 15,,INJECTION|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+17793,5,B,drug,"hard:strengthx3,formx3",yes,BUDESONIDE,200mcg/1dose,POWDER|METERED,RESPIRATORY,200dose,ingredient_only,2.0,9271:strength+form:BUDECORT INHALANT RESPIRATORY (INHALATION) 200 ug/1{Puff} 200 {Puff} || 9274:strength+form:BUDENA INHALANT RESPIRATORY (INHALATION) 200 ug/1{Puff} 200 {Puff} || 9394:strength+form:BUDIAIR INHALANT RESPIRATORY (INHALATION) 200 ug/1{Puff} 200 {Puff}
+21368,6,B,drug,"hard:strengthx2,formx2",yes,BUDESONIDE / FORMOTEROL,160mcg/4.5mcg/1dose,POWDER|METERED,RESPIRATORY,120dose,ingredient_only,2.0,"9272:strength+form:BUDEFORM AEROSOL, METERED RESPIRATORY 160 ug/4.5 ug/1{Puff} 120 {Puff} || 45198:strength+form:PULMOTON POWDER PRE-DISPENSED AEROSOL, METERED RESPIRATORY 160 ug/4.5 "
+08209,12,B,drug,hard:formx5,yes,BUDESONIDE,64mcg/1dose,SPRAY,NASAL,,partial(form),2.0,9273:form:BUDENA INHALANT NASAL 64 ug/1{dose} 120 {Puff} || 9275:form:BUDENIX INHALANT NASAL 64 ug/1{dose} 120 {Puff} || 9389:form:BUDESONIDE INHALANT NASAL 64 ug/1{dose} 120 {Puff} || 37568:form:NAXONELLA INHALANT NASAL 64 ug/1{dose} 120 {Puff}
+16503,5,B,drug,"hard:strengthx1,formx1",yes,BUDESONIDE / FORMOTEROL,320mcg/9mcg/1dose,POWDER|METERED,RESPIRATORY,60dose,ingredient_only,2.0,9303:strength+form:BUDESONIDE / FORMOTEROL FUMARATE 320 ug/9 ug CAPSULE RESPIRATORY [DIVE
+08889,6,B,device/drug,scope_mix_with_nondrug:device/drug;hard:scope_mixx1,yes,BUDESONIDE,0.25mg/1mL,SUSPENSION,RESPIRATORY,2mL,confirmed,1.0,
+52306,4,B,device/drug,scope_mix_with_nondrug:device/drug;hard:scope_mixx1,yes,BUDESONIDE,0.5mg/1mL,SUSPENSION,RESPIRATORY,2mL,not_in_registry,1.0,
+13080,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,BUDESONIDE,400mcg/1dose,POWDER|METERED,RESPIRATORY,100dose,mismatch,1.0,
+06700,5,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,BUSULFAN,6mg/1mL,INJECTION,PARENTERAL,10mL,mismatch,1.0,
+50610,6,B,unknown,hard:ingredientx2,yes,DOXORUBICIN HYDROCHLORIDE (PEGYLATED),2mg/1mL,,,10mL,not_in_registry,3.0,"9638:ingredient:CAELYX INJECTABLE, LIPOSOMAL PARENTERAL 2 mg/1mL 10 mL || 50298:ingredient:SINADOXOSOME INJECTABLE, LIPOSOMAL PARENTERAL 2 mg/1mL 10 mL"
+00194,6,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,CALCITONIN 50,,INJECTION,PARENTERAL,1mL,mismatch,1.0,
+53690,2,B,drug,hard:formx1,yes,CALCIUM FOLINATE,350mg,INJECTION|POWDER,PARENTERAL,,not_in_registry,2.0,9839:form:CALCIUM FOLINATE INJECTION 350 mg
+53689,2,B,drug,hard:formx1,yes,CALCIUM FOLINATE,50mg,INJECTION|POWDER,PARENTERAL,,not_in_registry,2.0,9840:form:CALCIUM FOLINATE INJECTION 50 mg
+09437,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,CARBAMAZEPINE,100mg/5mL,SUSPENSION,ORAL,250mL,mismatch,1.0,
+02114,6,B,drug,hard:ingredientx1,yes,CARBAMAZEPINE,200mg,TABLET|ER,ORAL,,confirmed,2.0,"52967:ingredient:TEGRETOL TABLET, EXTENDED RELEASE ORAL 200 mg"
+01420,6,B,drug,hard:ingredientx1,yes,CARBAMAZEPINE,400mg,TABLET|ER,ORAL,,confirmed,2.0,"52968:ingredient:TEGRETOL TABLET, EXTENDED RELEASE ORAL 400 mg"
+04795,16,B,drug,hard:formx7,yes,FLUTICASONE / SALMETEROL,25mcg/125mcg/1dose,AEROSOL|METERED,RESPIRATORY,120dose,partial(form),2.0,10388:form:CATOSIN PLUS INHALANT RESPIRATORY (INHALATION) 25 ug/125 ug/1{dose} 12 || 21507:form:FLUSALMEX INHALANT RESPIRATORY (INHALATION) 25 ug/125 ug/1{dose} 120 { || 21563:form:FLUTICORT PLUS INHALANT RESPIRATORY (INHALATION) 25 ug/125 ug/1{dose}  || 48101:form:SALMEFLO INHALANT RESPIRATORY (INHALATION) 25 ug/125 ug/1{dose} 120 {d
+01755,5,B,drug/vaccine_biologic,soft:scope_vote_drugx3/vaccine_biologicx2;hard:ingredientx1,yes,MYCOPHENOLATE MOFETIL,250mg,CAPSULE,ORAL,,confirmed,2.0,10665:ingredient:CELLCEPT® 250MG CAP
+01753,10,B,drug/vaccine_biologic,soft:scope_vote_drugx6/vaccine_biologicx4;hard:ingredientx1,yes,MYCOPHENOLATE MOFETIL,500mg,TABLET,ORAL,,confirmed,2.0,10666:ingredient:CELLCEPT® 500MG TAB
+15691,1,B,vaccine_biologic,registry_mismatch;hard:registry_mismatchx1,yes,CETUXIMAB,5mg/1mL,INJECTION,PARENTERAL,20mL,mismatch,1.0,
+22925,16,B,drug,hard:formx5,yes,DIMETHYL,120mg,CAPSULE|DR,ORAL,,partial(form),2.0,11348:form:CINNOTEC CAPSULE ORAL 120 mg || 15618:form:DIPHOSEL CAPSULE ORAL 120 mg || 52877:form:TECFIDERA CAPSULE ORAL 120 mg || 52929:form:TECZIFUMA CAPSULE ORAL 120 mg
+22926,15,B,drug,hard:formx5,yes,DIMETHYL,240mg,CAPSULE|DR,ORAL,,partial(form),2.0,11349:form:CINNOTEC CAPSULE ORAL 240 mg || 15619:form:DIPHOSEL CAPSULE ORAL 240 mg || 52878:form:TECFIDERA CAPSULE ORAL 240 mg || 52930:form:TECZIFUMA CAPSULE ORAL 240 mg
+13238,8,B,vaccine_biologic,registry_mismatch;hard:registry_mismatchx1,yes,COAGULATION FACTOR VIII (HUMAN PLASMA DERIVED) 250,,INJECTION|LYO|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+12544,10,B,vaccine_biologic,registry_mismatch;hard:registry_mismatchx1,yes,COAGULATION FACTOR VIII (HUMAN PLASMA DERIVED) 500,,INJECTION|LYO|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+52933,4,B,vaccine_biologic,hard:formx1,no,,,INJECTION|LYO|POWDER,PARENTERAL,,not_in_registry,2.0,"17240:form:EFMOROCTOCOG ALFA COAGULATION FACTOR VIII, Long Acting 500 [iU] INJECT"
+10730,10,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,COLISTIMETHATE SODIUM 1000000,,INJECTION|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+50030,7,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,COLISTIMETHATE SODIUM 4500000,,INJECTION|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+50833,4,B,drug,hard:strengthx1,yes,LINACLOTIDE,145mcg,CAPSULE,ORAL,,not_in_registry,2.0,12528:strength:CONSTELLA CAPSULE ORAL 140 mg
+00366,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,CROTAMITON,10%,CREAM,TOPICAL,30g,mismatch,1.0,
+10541,9,B,drug,hard:ingredientx2,yes,SIMETHICONE (DIMETHICONE ACTIVATED),125mg,CAPSULE,ORAL,,not_in_registry,2.0,"15331:ingredient:DIMETHICONE CAPSULE, LIQUID FILLED ORAL 125 mg || 15337:ingredient:DIMETHICONE CAPSULE, GELATIN COATED ORAL 125 mg"
+00376,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,DACARBAZINE,100mg,INJECTION|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+00377,5,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,DACARBAZINE,200mg,INJECTION|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+02262,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,DALTEPARIN SODIUM 12500,,INJECTION,PARENTERAL,0.2mL,mismatch,1.0,
+02259,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,DALTEPARIN SODIUM 25000,,INJECTION,PARENTERAL,0.2mL,mismatch,1.0,
+02354,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,DALTEPARIN SODIUM 7500,,INJECTION,PARENTERAL,0.3mL,mismatch,1.0,
+00383,1,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,DAPSONE,100mg,TABLET,ORAL,,mismatch,1.0,
+07054,6,B,drug,"hard:ingredientx1,formx1",yes,DEFERASIROX,125mg,TABLET|RECON_SUSP,ORAL,,confirmed,2.0,19613:ingredient+form:EXJADE® 125MG TAB
+06659,6,B,drug,"hard:ingredientx1,formx1",yes,DEFERASIROX,250mg,TABLET|RECON_SUSP,ORAL,,confirmed,2.0,19614:ingredient+form:EXJADE® 250MG TAB
+08997,7,B,drug,"hard:ingredientx1,formx1",yes,DEFERASIROX,500mg,TABLET|RECON_SUSP,ORAL,,confirmed,2.0,19615:ingredient+form:EXJADE® 500MG TAB
+00386,6,B,drug/unknown,hard:ingredientx1,yes,DEFEROXAMINE,500mg,INJECTION|POWDER|RECON_SOLN,PARENTERAL,,not_in_registry,2.0,14593:ingredient:DESFERAL® 500MG VIAL
+00395,1,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,DEXTROSE / SODIUM CHLORIDE,3.33%/0.3%,INJECTION,INTRAVENOUS,1000mL,mismatch,1.0,
+04907,8,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,DEXTROSE / SODIUM CHLORIDE,3.33%/0.3%,INJECTION,INTRAVENOUS,500mL,mismatch,1.0,
+02125,1,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,DEXTROSE / SODIUM CHLORIDE,5%/0.45%,INJECTION,INTRAVENOUS,500mL,mismatch,1.0,
+00392,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,DEXTROSE / SODIUM CHLORIDE,5%/0.9%,INJECTION,INTRAVENOUS,1000mL,mismatch,1.0,
+02040,1,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,DEXTROSE / SODIUM CHLORIDE,5%/0.9%,INJECTION,INTRAVENOUS,250mL,mismatch,1.0,
+00393,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,DEXTROSE / SODIUM CHLORIDE,5%/0.9%,INJECTION,INTRAVENOUS,500mL,mismatch,1.0,
+00426,4,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,DICLOFENAC DIETHYLAMMONIUM,1%,GEL,TOPICAL,60g,mismatch,1.0,
+01132,6,B,drug,hard:ingredientx1,yes,SIMETHICONE (DIMETHICONE ACTIVATED),40mg/1mL,SUSPENSION,ORAL,30mL,partial(form),2.0,"15332:ingredient:DIMETHICONE SUSPENSION, DROPS ORAL 40 mg/1mL 30 mL"
+01131,5,B,drug,hard:ingredientx1,yes,SIMETHICONE (DIMETHICONE ACTIVATED),40mg,TABLET|CHEW,ORAL,,confirmed,2.0,"15333:ingredient:DIMETHICONE TABLET, CHEWABLE ORAL 40 mg"
+02256,2,B,vaccine_biologic,antigen_sets:DIPHTHERIA+PERTUSSIS+TETANUS vs PERTUSSIS+TETANUS;hard:antigen_mixx1,yes,DIPHTERIA TOXOID / PERTUSSIS VACCINE / TETANUS TOXOID,,INJECTION|SUSP,PARENTERAL,0.5mL,not_in_registry,1.0,
+52474,4,B,drug,hard:formx2,yes,DOXYCYCLINE,100mg,CAPSULE,ORAL,,not_in_registry,2.0,"16444:form:DOXYCYCLINE (AS HYCLATE) 100 mg CAPSULE, DELAYED RELEASE ORAL [DOXENT] || 16447:form:DOXYCYCLINE (AS HYCLATE) 100 mg CAPSULE, DELAYED RELEASE ORAL [STADOX]"
+52449,2,B,drug,hard:formx1,yes,DUTASTERIDE / TAMSULOSIN,0.5mg/0.4mg,CAPSULE,ORAL,,not_in_registry,2.0,"16933:form:DUTASTERIDE / TAMSULOSIN 0.5 mg/0.4 mg CAPSULE, EXTENDED RELEASE ORAL"
+01871,14,B,drug,"hard:strengthx4,ingredientx1",yes,VALPROATE,333mg/145mg,TABLET|ER,ORAL,,partial(strength),3.0,"18318:strength:EPIVAL TABLET, EXTENDED RELEASE ORAL 500 mg || 40899:strength:ORLEPT LA TABLET, EXTENDED RELEASE ORAL 500 mg || 45583:strength:RAHAKIN TABLET, EXTENDED RELEASE ORAL 500 mg || 55689:ingredient+strength:VALPROATE SANDOZ TABLET, EXTENDED RELEASE ORAL 500 mg"
+04965,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,EPOETIN 10000,,INJECTION,PARENTERAL,1mL,mismatch,1.0,
+00501,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,EPOETIN 2000,,INJECTION,PARENTERAL,1mL,mismatch,1.0,
+04486,4,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,EPOETIN 4000,,INJECTION,PARENTERAL,1mL,mismatch,1.0,
+07470,4,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,EPTIFIBATIDE,2mg/1mL,INJECTION,PARENTERAL,10mL,mismatch,1.0,
+00493,7,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,CAFFEINE / ERGOTAMINE,1mg/100mg,TABLET,ORAL,,mismatch,1.0,
+03005,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,ESTRADIOL,10mcg,TABLET,VAGINAL,,mismatch,1.0,
+08000,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,ETHANOL,70%,SOLUTION,,1L,mismatch,1.0,
+00093,7,B,vaccine_biologic,registry_mismatch;hard:registry_mismatchx1,yes,FACTOR IX 500,,INJECTION|LYO|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+22419,2,B,vaccine_biologic,registry_mismatch;hard:registry_mismatchx1,yes,1000 1000 / FACTOR VIII / VON WILLEBRAND FACTOR 1000,,INJECTION|LYO|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+12423,2,B,vaccine_biologic,registry_mismatch;hard:registry_mismatchx1,yes,600 / FACTOR VIII / VON WILLEBRAND FACTOR 250,,INJECTION|LYO|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+09563,2,B,vaccine_biologic,registry_mismatch;hard:registry_mismatchx1,yes,1200 / FACTOR VIII / VON WILLEBRAND FACTOR 500,,INJECTION|LYO|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+01987,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,FENTANYL,25mcg,PATCH,TRANSDERMAL,,mismatch,1.0,
+00533,1,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,666 / DESOXYRIBONUCLEASE 1 / FIBRINOLYSIN,,OINTMENT,TOPICAL,,mismatch,1.0,
+08530,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,FLUCONAZOLE,2mg/1mL,INJECTION,PARENTERAL,50mL,mismatch,1.0,
+00550,6,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,FLUOROURACIL,50mg/1mL,INJECTION,PARENTERAL,5mL,mismatch,1.0,
+00553,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,FLUPHENAZINE,1mg,TABLET,ORAL,1mL,mismatch,1.0,
+00554,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,FLUPHENAZINE,2.5mg,TABLET,ORAL,,mismatch,1.0,
+04927,14,B,drug,hard:formx5,yes,FLUTICASONE / SALMETEROL,25mcg/250mcg/1dose,AEROSOL|METERED,RESPIRATORY,120dose,partial(form),2.0,21508:form:FLUSALMEX INHALANT RESPIRATORY (INHALATION) 25 ug/250 ug/1{dose} 120 { || 21564:form:FLUTICORT PLUS INHALANT RESPIRATORY (INHALATION) 25 ug/250 ug/1{dose}  || 48102:form:SALMEFLO INHALANT RESPIRATORY (INHALATION) 25 ug/250 ug/1{dose} 120 {d || 49229:form:SERETIDE INHALANT RESPIRATORY (INHALATION) 25 ug/250 ug/1{dose} 120 {d
+04793,11,B,drug,hard:formx5,yes,FLUTICASONE / SALMETEROL,25mcg/50mcg/1dose,AEROSOL|METERED,RESPIRATORY,120dose,partial(form),2.0,21509:form:FLUSALMEX INHALANT RESPIRATORY (INHALATION) 25 ug/50 ug/1{dose} 120 {d || 21565:form:FLUTICORT PLUS INHALANT RESPIRATORY (INHALATION) 25 ug/50 ug/1{dose} 1 || 48103:form:SALMEFLO INHALANT RESPIRATORY (INHALATION) 25 ug/50 ug/1{dose} 120 {do || 49230:form:SERETIDE INHALANT RESPIRATORY (INHALATION) 25 ug/50 ug/1{dose} 120 {do
+50345,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,75 / FOLLITROPIN ALFA / LUTROPIN ALFA 150,,INJECTION|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+05760,10,B,drug,hard:formx3,yes,FORMOTEROL,12mcg,CAPSULE,RESPIRATORY,,confirmed,2.0,21681:form:FORADIL POWDER RESPIRATORY 12 ug || 21689:form:FORMAGAL POWDER RESPIRATORY 12 ug || 21739:form:FORMOPEN POWDER RESPIRATORY 12 ug
+04538,4,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,GADOTERATE MEGLUMINE,376.9mg/1mL,INJECTION,PARENTERAL,10mL,mismatch,1.0,
+04025,9,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,GADOTERATE MEGLUMINE,376.9mg/1mL,INJECTION,PARENTERAL,15mL,mismatch,1.0,
+00589,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,GENTAMICIN,3mg/1mL,SOLUTION,OPHTHALMIC,5mL,mismatch,1.0,
+00597,1,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,GLUCAGON,1mg,INJECTION|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+00616,7,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,HALOPERIDOL,50mg/1mL,INJECTION,PARENTERAL,1mL,mismatch,1.0,
+00617,1,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,HALOPERIDOL,0.5mg,TABLET,ORAL,,mismatch,1.0,
+07197,1,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,HEMODIALYSIS CONCENTRATED I,,SOLUTION|CONC,INTRAVENOUS,4920mL,mismatch,1.0,
+07198,1,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,HEMODIALYSIS CONCENTRATED II,,SOLUTION|CONC,INTRAVENOUS,4920mL,mismatch,1.0,
+07196,1,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,HEMODIALYSIS CONCENTRATED II ACIDIC,,SOLUTION|CONC,HEMODIALYSIS,4920mL,mismatch,1.0,
+00625,3,B,drug,"registry_mismatch;hard:ingredientx1,registry_mismatchx1",yes,HEPARIN SODIUM 10000,,INJECTION,PARENTERAL,1mL,mismatch,2.0,25031:ingredient:HEPARIN INJECTION PARENTERAL 10000 [iU] 1 mL
+00624,5,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,HEPARIN SODIUM 5000,,INJECTION,PARENTERAL,1mL,mismatch,1.0,
+51136,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,IFOSFAMIDE,40mg/1mL,INJECTION,PARENTERAL,25mL,mismatch,1.0,
+02080,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,IMIGLUCERASE 200,,INJECTION|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+13536,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,IMIGLUCERASE 400,,INJECTION|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+06583,4,B,drug,"hard:ingredientx1,strengthx1",yes,IMIQUIMOD,5%,CREAM,TOPICAL,250mg,confirmed,2.0,26404:ingredient+strength:IMIQUIMOD 0.05/1 250 mg CREAM TOPICAL [ALDARA]
+20306,5,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,INSULIN ASPART 100,,INJECTION,PARENTERAL,3mL,mismatch,1.0,
+02666,8,B,device/vaccine_biologic,"scope_mix_with_nondrug:device/vaccine_biologic;registry_mismatch;hard:scope_mixx1,registry_mismatchx1",yes,INTERFERON BETA-1A 12000000,,INJECTION,PARENTERAL,0.5mL,mismatch,1.0,
+02090,10,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,IRINOTECAN,20mg/1mL,INJECTION|CONC|SOLN,PARENTERAL,5mL,mismatch,1.0,
+00721,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,ISOXSUPRINE,10mg,TABLET,ORAL,,mismatch,1.0,
+00723,1,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,KETAMINE,50mg/1mL,INJECTION,PARENTERAL,10mL,mismatch,1.0,
+51895,10,B,drug,hard:formx1,yes,L-CARNITINE,100mg/1mL,SOLUTION,ORAL,10mL,not_in_registry,2.0,29297:form:L-CARNITIN LIQUID ORAL 1 g 10 mL
+00744,3,B,drug,hard:formx1,yes,L-CARNITINE,,TABLET|CHEW,ORAL,1g,confirmed,2.0,29348:form:L-CARNITINE TABLET ORAL 1 g
+00743,4,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,L-CARNITINE,200mg/1mL,INJECTION,PARENTERAL,5mL,mismatch,1.0,
+18626,4,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,LEVOFLOXACIN,0.5%,SOLUTION,OPHTHALMIC,5mL,mismatch,1.0,
+00578,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,LINDANE,1%,SHAMPOO,TOPICAL,60mL,mismatch,1.0,
+02149,3,B,drug,"registry_mismatch;hard:ingredientx1,registry_mismatchx1",yes,LIPID INFUSION,20%,INJECTION,INTRAVENOUS,250mL,mismatch,2.0,"50778:ingredient:SMOFLIPID INJECTION, SOLUTION INTRAVENOUS 250 mL"
+50001,3,B,drug,hard:ingredientx1,yes,LIPID INFUSION,20%,INJECTION,INTRAVENOUS,500mL,not_in_registry,2.0,"31258:ingredient:LIPOFUNDIN MCT/LCT 20% INJECTION, SOLUTION INTRAVENOUS"
+20923,4,B,drug/unknown,hard:formx1,yes,LORATADINE,10mg,CAPSULE,ORAL,,not_in_registry,2.0,48017:form:SAJ ANTI CHAP CREAM WITH ALMOND OIL 60 MILLILITER
+07467,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,ESTRADIOL CYPIONATE / MEDROXYPROGESTERONE,50mg/10mg/1mL,INJECTION,PARENTERAL,0.5mL,mismatch,1.0,
+00798,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,MEGLUMINE COMPOUND,66%/10%,INJECTION,PARENTERAL,100mL,mismatch,1.0,
+04682,3,B,vaccine_biologic,registry_mismatch;hard:registry_mismatchx1,yes,MENINGOCOCCAL VACCINE ACYW-135,,INJECTION,PARENTERAL,5mL,mismatch,1.0,
+00804,10,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,75 / MENOTROPINS 75,,INJECTION|LYO|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+00856,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,MINOXIDIL,20mg/1mL,SOLUTION,TOPICAL,60mL,mismatch,1.0,
+14202,3,B,drug,registry_mismatch;hard:registry_mismatchx1;soft:packx1,yes,MULTIVITAMIN,,INJECTION|LYO|POWDER|RECON_SOLN,PARENTERAL,10mL,mismatch,2.0,
+11861,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,NAPHAZOLINE,0.05%,SPRAY,NASAL,20mL,mismatch,1.0,
+08448,11,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,SORAFENIB,200mg,TABLET,ORAL,,mismatch,1.0,
+50047,7,B,drug,hard:formx1,yes,NOREPINEPHRINE,1mg/1mL,INJECTION|CONC|SOLN,PARENTERAL,4mL,partial(form),2.0,38506:form:NOREPINE INJECTION PARENTERAL 0.1 % 4 mL
+00924,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,NYSTATIN 100000,,TABLET,VAGINAL,,mismatch,1.0,
+00923,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,NYSTATIN 100000,,OINTMENT,TOPICAL,15g,mismatch,1.0,
+00925,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,NYSTATIN 100000,,POWDER|RECON_SUSP,ORAL,1mL,mismatch,1.0,
+00926,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,NYSTATIN 500000,,TABLET,ORAL,,mismatch,1.0,
+52693,3,B,drug,hard:formx1,yes,OXCARBAZEPINE,150mg,TABLET|ER,ORAL,,not_in_registry,2.0,41272:form:OXCARBAZEPINE 150 mg TABLET ORAL [ICTAZ]
+52694,3,B,drug,hard:formx1,yes,OXCARBAZEPINE,300mg,TABLET|ER,ORAL,,not_in_registry,2.0,41281:form:OXCARBAZEPINE 300 mg TABLET ORAL [ICTAZ]
+20629,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,OXYCODONE,20mg,TABLET|ER,ORAL,,mismatch,1.0,
+13898,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,OXYMETAZOLINE,0.05%,SPRAY,NASAL,20mL,mismatch,1.0,
+00939,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,OXYTOCIN 10,,INJECTION,PARENTERAL,1mL,mismatch,1.0,
+01026,5,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,POTASSIUM AMINOBENZOIC ACID (POTABA),500mg,TABLET,ORAL,,mismatch,1.0,
+13879,3,B,vaccine_biologic,registry_mismatch;hard:registry_mismatchx1,yes,PACLITAXEL (ALBUMIN BAND) NANO,100mg,INJECTION|POWDER|RECON_SUSP|SUSP,PARENTERAL,,mismatch,1.0,
+50404,4,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,PANCREATIN 10000,,CAPSULE|DR,ORAL,,mismatch,1.0,
+12312,8,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,PANCREATIN 25000,,CAPSULE|DR,ORAL,,mismatch,1.0,
+00944,1,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,PANCREATIN 8000,,TABLET|DR,ORAL,,mismatch,1.0,
+00968,5,B,device/drug,"scope_mix_with_nondrug:device/drug;registry_mismatch;hard:scope_mixx1,registry_mismatchx1",yes,300000 / 300000 / PENICILLIN 6-3-3 600000,,INJECTION|POWDER,PARENTERAL,,mismatch,1.0,
+00958,3,B,device/drug,"scope_mix_with_nondrug:device/drug;registry_mismatch;hard:scope_mixx1,registry_mismatchx1",yes,PENICILLIN G BENZATHIN 1200000,,INJECTION|POWDER,PARENTERAL,,mismatch,1.0,
+00959,2,B,device/drug,"scope_mix_with_nondrug:device/drug;registry_mismatch;hard:scope_mixx1,registry_mismatchx1",yes,PENICILLIN G POTASSIUM 1000000,,INJECTION|POWDER,PARENTERAL,,mismatch,1.0,
+00960,2,B,device/drug,"scope_mix_with_nondrug:device/drug;registry_mismatch;hard:scope_mixx1,registry_mismatchx1",yes,PENICILLIN G POTASSIUM 5000000,,INJECTION|POWDER,PARENTERAL,,mismatch,1.0,
+00961,3,B,device/drug,scope_mix_with_nondrug:device/drug;hard:scope_mixx1,no,,,INJECTION|POWDER,PARENTERAL,,not_in_registry,1.0,
+00962,4,B,device/drug,scope_mix_with_nondrug:device/drug;hard:scope_mixx1,no,,,INJECTION|POWDER,PARENTERAL,,not_in_registry,1.0,
+00957,2,B,device/drug,"scope_mix_with_nondrug:device/drug;registry_mismatch;hard:scope_mixx1,registry_mismatchx1",yes,PENICILLIN G SODIUM 5000000,,INJECTION|POWDER,PARENTERAL,,mismatch,1.0,
+52402,2,B,device/drug,scope_mix_with_nondrug:device/drug;hard:scope_mixx1,yes,PENICILLIN V,250mg/5mL,POWDER|RECON_SUSP,ORAL,100mL,not_in_registry,1.0,
+00966,4,B,device/drug,scope_mix_with_nondrug:device/drug;hard:scope_mixx1,yes,PENICILLIN V,500mg,TABLET,ORAL,,confirmed,1.0,
+19051,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,PERITONEAL DIALYSIS IV ICODEXTRINE BASED,7.5g/100mL,SOLUTION,,2L,mismatch,1.0,
+00992,1,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,PHENYLEPHRINE / ZINC,0.12%/0.25%,SOLUTION,OPHTHALMIC,10mL,mismatch,1.0,
+12330,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,PHENYLEPHRINE,0.25%,SPRAY,NASAL,20mL,mismatch,1.0,
+00989,4,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,PHENYLEPHRINE,0.5%,SOLUTION,NASAL,10mL,mismatch,1.0,
+10141,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,PHENYLEPHRINE,0.5%,SPRAY,NASAL,20mL,mismatch,1.0,
+14109,4,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,PHOSPHATE (ORGANIC),216mg/1mL,INJECTION,PARENTERAL,20mL,mismatch,1.0,
+02094,1,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,PIROXICAM,20mg,SUPPOSITORY,RECTAL,,mismatch,1.0,
+00941,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,POTASSIUM CHLORIDE CONCENTRATED,2mEq/1mL,INJECTION|CONC|SOLN,INTRAVENOUS,50mL,mismatch,1.0,
+06323,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,PRALIDOXIME,200mg,INJECTION|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+05804,7,B,drug,hard:ingredientx1,yes,TACROLIMUS,0.5mg,CAPSULE,ORAL,,confirmed,2.0,44753:ingredient:PROGRAF® 0.5MG CAP
+02083,8,B,drug,hard:ingredientx1,yes,TACROLIMUS,1mg,CAPSULE,ORAL,,confirmed,2.0,44754:ingredient:PROGRAF® 1MG CAP
+01778,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,PROPAFENONE,300mg,TABLET,ORAL,,mismatch,1.0,
+00042,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,PROSTAGLANDIN E1 (ALPROSTADIL),0.5mg/1mL,INJECTION,PARENTERAL,1mL,mismatch,1.0,
+52741,3,B,drug,hard:formx1,yes,PROSTAGLANDIN E2,10mg,INSERT|ER,VAGINAL,,not_in_registry,2.0,"44971:form:PROSTAGLANDIN E2 INSERT, ER VAGINAL 10 mg"
+51241,2,B,radiopharmaceutical,"hard:strengthx1,formx1",yes,SUPTC) PYROPHOSPHATE / TECHNETIUM (SUP99M,14mg,INJECTION|POWDER,INTRAVENOUS,,not_in_registry,2.0,45236:strength+form:PYP (SODIUM PYROPHOSPHATE DECAHYDRATE) INJECTION INTRAVENOUS 80 mCi
+01092,3,B,vaccine_biologic,registry_mismatch;hard:registry_mismatchx1,yes,RABIES IMMUNE GLOBULIN (HUMAN) 150,,INJECTION,PARENTERAL,2mL,mismatch,1.0,
+53314,4,B,vaccine_biologic,"biologic_cores=2;hard:ingredientx1,biologic_multi_corex1",yes,RABIES IMMUNE GLOBULIN 200,,INJECTION,PARENTERAL,5mL,not_in_registry,2.0,45450:ingredient:RABIES IMMUNE GLOBULIN (HUMAN) 200 [iU]/1mL 5 mL INJECTION PARENTERAL
+04022,3,B,drug,hard:ingredientx1,yes,SIROLIMUS,1mg,TABLET,ORAL,,confirmed,2.0,45739:ingredient:RAPAMUNE® 1MG TAB
+02182,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,REMIFENTANIL,1mg,INJECTION|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+02183,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,REMIFENTANIL,2mg,INJECTION|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+02184,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,REMIFENTANIL,5mg,INJECTION|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+20184,7,B,drug,hard:formx1;soft:saltx1,yes,FLUTICASONE / SALMETEROL,50mcg/250mcg/1dose,DISC,RESPIRATORY,60dose,confirmed,2.0,48176:form:SALMETEROL / FLUTICASONE CAPSULE RESPIRATORY 50 ug/250 ug/1{dose} 60{d
+20922,3,B,drug/unknown,hard:formx1,yes,HYDROCHLOROTHIAZIDE / VALSARTAN,320mg/12.5mg,TABLET,ORAL,,not_in_registry,2.0,48015:form:SAJ ANTI CHAP CREAM 50 MILLILITER
+52005,7,B,cosmetic_personal_care/unknown,scope_mix_with_nondrug:cosmetic_personal_care/unknown;hard:scope_mixx1,yes,SALICYLIC ACID,40%,,,,not_in_registry,1.0,
+13800,2,B,cosmetic_personal_care/drug,scope_mix_with_nondrug:cosmetic_personal_care/drug;hard:scope_mixx1,yes,SALICYLIC ACID COMPOUND,16.7%/16.7%,SOLUTION,TOPICAL,18mL,not_in_registry,1.0,
+01121,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,SELEGILINE,5mg,TABLET,ORAL,,mismatch,1.0,
+02458,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,SIMVASTATIN,10mg,TABLET,ORAL,,mismatch,1.0,
+01136,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,SODIUM TETRADECYL,1%,INJECTION,PARENTERAL,2mL,mismatch,1.0,
+51816,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,SODIUM TETRADECYL,0.5%,INJECTION,PARENTERAL,2mL,mismatch,1.0,
+01137,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,SODIUM TETRADECYL,3%,INJECTION,PARENTERAL,2mL,mismatch,1.0,
+50024,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,SOMATROPIN 15,,INJECTION,PARENTERAL,1.5mL,mismatch,1.0,
+20878,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,SOMATROPIN 16,,INJECTION|LYO|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+24054,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,SOMATROPIN 30,,INJECTION,PARENTERAL,2.7mL,mismatch,1.0,
+01166,4,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,SPECTINOMYCIN,,INJECTION|POWDER|RECON_SOLN,PARENTERAL,2g,mismatch,1.0,
+14155,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,STIRIPENTOL,250mg,CAPSULE,ORAL,,mismatch,1.0,
+15846,5,B,vaccine_biologic,registry_mismatch;hard:registry_mismatchx1,yes,STREPTOKINASE 1500000,,INJECTION|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+01172,2,B,vaccine_biologic,registry_mismatch;hard:registry_mismatchx1,yes,STREPTOKINASE 750000,,INJECTION|POWDER|RECON_SOLN,PARENTERAL,,mismatch,1.0,
+52157,5,B,drug,hard:strengthx1,yes,TESTOSTERONE,1%,GEL,TOPICAL,5g,not_in_registry,2.0,53298:strength:TESTOGEL GEL TOPICAL 50 mg/5g
+17675,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,TIROFIBAN,0.25mg/1mL,INJECTION,PARENTERAL,50mL,mismatch,1.0,
+04578,4,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,TOLTERODINE,1mg,TABLET,ORAL,,mismatch,1.0,
+04579,4,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,TOLTERODINE,2mg,TABLET,ORAL,,mismatch,1.0,
+01266,11,B,drug,hard:ingredientx2,yes,TRIPTORELIN,3.75mg,INJECTION|ER|LYO|POWDER|RECON_SUSP|SUSP,PARENTERAL,,confirmed,2.0,"55103:ingredient:TRIPTORELIN (AS ACETATE) Microspheres 3.75 mg INJECTION, POWDER, LYOPH || 55104:ingredient:TRIPTORELIN (AS ACETATE) Microspheres 3.75 mg INJECTION, POWDER, LYOPH"
+01742,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,TROPICAMIDE,1%,SOLUTION,OPHTHALMIC,10mL,mismatch,1.0,
+07669,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,VALPROATE,200mg/5mL,SYRUP,ORAL,120mL,mismatch,1.0,
+01291,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,85 / VITAMIN A / VITAMIN D 850,,OINTMENT,TOPICAL,30g,mismatch,1.0,
+01286,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,VITAMIN A 250,,OINTMENT,OPHTHALMIC,5g,mismatch,1.0,
+01372,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,VITAMIN A 25000,,CAPSULE,ORAL,,mismatch,1.0,
+01287,1,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,VITAMIN A 25000,,TABLET|CHEW,ORAL,,mismatch,1.0,
+01371,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,VITAMIN A 50000,,CAPSULE,ORAL,,mismatch,1.0,
+01289,1,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,VITAMIN A 50000,,TABLET,ORAL,,mismatch,1.0,
+01288,1,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,VITAMIN A 50000,,INJECTION,PARENTERAL,1mL,mismatch,1.0,
+01292,4,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,VITAMIN B1 (THIAMINE),100mg,TABLET,ORAL,,mismatch,1.0,
+01293,11,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,VITAMIN B1 (THIAMINE),300mg,TABLET,ORAL,,mismatch,1.0,
+01814,3,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,VITAMIN D3 300000,,INJECTION,PARENTERAL,1mL,mismatch,1.0,
+01303,4,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,VITAMIN D3 50000,,CAPSULE,ORAL,,mismatch,1.0,
+01306,1,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,VITAMIN E 100,,INJECTION,PARENTERAL,1mL,mismatch,1.0,
+01004,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,VITAMIN K1 (PHYTOMENADIONE),2mg/1mL,INJECTION,PARENTERAL,0.5mL,mismatch,1.0,

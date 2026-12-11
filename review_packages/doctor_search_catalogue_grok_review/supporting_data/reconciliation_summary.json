@@ -1,0 +1,33 @@
+{
+  "total_ws_records": 59368,
+  "single_ingredient_unaffected": 57527,
+  "multi_ingredient": 1841,
+  "pairing_corrupted": 1776,
+  "pairing_preserved": 65,
+  "changed_stable_ids": 22765,
+  "combination_extraction_related": 242,
+  "other_normalization_changes": 22523,
+  "review_queue_records": 11236,
+  "arithmetic_reconciliation": "57527 + 1841 = 59368",
+  "eleven_record_discrepancy": "RESOLVED - all 1841 multi-ingredient accounted for; original categories (1495+335) overlapped",
+  "sort_corrupts_pairing_percentage": 96.47,
+  "pairing_preserved_percentage": 3.53,
+  "ws_00001_evidence": {
+    "raw_source": "ACETAMINOPHEN / CAFFEINE / ASA 162.5mg/32.5mg/325mg TABLET ORAL",
+    "original_ingredient_order": "ACETAMINOPHEN, CAFFEINE, ASA",
+    "previously_reported_was_alphabetically_sorted": true,
+    "parser_extracted": "ACETAMINOPHEN, ASA, CAFFEINE"
+  },
+  "ws_60001_evidence": {
+    "raw_source": "ACETAMINOPHEN / CAFFEINE / ASA 162.5mg/32.5mg/325mg TABLET ORAL [AXAR]",
+    "original_ingredient_order": "ACETAMINOPHEN, CAFFEINE, ASA",
+    "previously_reported_was_alphabetically_sorted": true,
+    "parser_extracted": "ACETAMINOPHEN, ASA, CAFFEINE"
+  },
+  "sorting_status_distribution": {
+    "PAIRING_CORRUPTED": 1776,
+    "PAIRING_PRESERVED": 65,
+    "total": 1841
+  },
+  "final_decision": "CONTRADICTIONS RESOLVED"
+}

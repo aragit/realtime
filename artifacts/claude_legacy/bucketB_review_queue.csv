@@ -1,0 +1,3 @@
+﻿gSrvCode,rows,bucket,scope,reasons,anchor,consensus_ingredients,consensus_strength,consensus_form,consensus_route,consensus_pack,registry_status,n_distinct_signatures,deviant_examples
+08000,2,B,drug,registry_mismatch;hard:registry_mismatchx1,yes,ETHANOL,70%,SOLUTION,,1L,mismatch,1,
+05966,19,B,drug/vaccine_biologic,"soft:scope_vote_vaccine_biologicx17/drugx2;antigen_sets:HIB vs INFLUENZA;registry_mismatch;hard:antigen_mixx1,registry_mismatchx1",yes,GC FLU VACCINE,,INJECTION,PARENTERAL,1dose,mismatch,1,

@@ -1,0 +1,41 @@
+sample_reason,wsSrvCode,gSrvCode,name,srvBimSw,covStatus,product_type,forms,routes,strengths,conflicts,dup_leading_code
+covered_drug_like,19011,nan,ABIRATERONE ACETATE 250 mg TABLET ORAL,1,تحت پوشش,clinical/pharmaceutical-like,TABLET,ORAL,250 mg,,False
+covered_drug_like,52063,nan,ABIRATERONE ACETATE 500 mg TABLET ORAL,1,تحت پوشش,clinical/pharmaceutical-like,TABLET,ORAL,500 mg,,False
+covered_drug_like,09245,nan,"ACAMPROSATE 300 mg TABLET, DELAYED RELEASE ORAL",1,تحت پوشش,clinical/pharmaceutical-like,TABLET,ORAL,300 mg,,False
+covered_drug_like,02015,nan,ACARBOSE 100 mg TABLET ORAL,1,تحت پوشش,clinical/pharmaceutical-like,TABLET,ORAL,100 mg,,False
+covered_drug_like,02016,nan,ACARBOSE 50 mg TABLET ORAL,1,تحت پوشش,clinical/pharmaceutical-like,TABLET,ORAL,50 mg,,False
+covered_drug_like,00001,nan,ACETAMINOPHEN / CAFFEINE / ASA 162.5 mg/32.5 mg/325 mg TABLET ORAL,1,تحت پوشش,clinical/pharmaceutical-like,TABLET,ORAL,162.5 mg|32.5 mg|325 mg,,False
+covered_drug_like,52312,nan,ACETAMINOPHEN / CODEINE PHOSPHATE 300 mg/10 mg TABLET ORAL,1,تحت پوشش,clinical/pharmaceutical-like,TABLET,ORAL,300 mg|10 mg,,False
+covered_drug_like,02243,nan,ACETAMINOPHEN / CODEINE PHOSPHATE 300 mg/20 mg TABLET ORAL,1,تحت پوشش,clinical/pharmaceutical-like,TABLET,ORAL,300 mg|20 mg,,False
+uncovered_drug_like,43792,43792,100% CREATINE POWDER ORAL 300 g,2,بدون پوشش,clinical/pharmaceutical-like,POWDER,ORAL,300 g,,False
+uncovered_drug_like,43263,43263,100% WHEY PROTEIN CONCENTRATE POWDER ORAL 2.27 kg,2,بدون پوشش,clinical/pharmaceutical-like,POWDER,ORAL,2.27 kg,,False
+uncovered_drug_like,40775,40775,100% WHEY PROTEIN POWDER ORAL 1 kg,2,بدون پوشش,clinical/pharmaceutical-like,POWDER,ORAL,1 kg,,False
+uncovered_drug_like,40776,40776,100% WHEY PROTEIN POWDER ORAL 1.5 kg,2,بدون پوشش,clinical/pharmaceutical-like,POWDER,ORAL,1.5 kg,,False
+uncovered_drug_like,44249,44249,11 VITAMIN B TABLET ORAL,2,بدون پوشش,clinical/pharmaceutical-like,TABLET,ORAL,,,False
+uncovered_drug_like,74148,53544,"153 Sm-EDTMP 150 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL",2,بدون پوشش,clinical/pharmaceutical-like,INJECTION|POWDER|SOLUTION,PARENTERAL,150 mg,,False
+uncovered_drug_like,74162,53548,"18F-FBP 5 mCi INJECTION, SOLUTION PARENTERAL",2,بدون پوشش,clinical/pharmaceutical-like,INJECTION|SOLUTION,PARENTERAL,,,False
+uncovered_drug_like,74147,53547,"18F-FES 5 mCi INJECTION, SOLUTION PARENTERAL",2,بدون پوشش,clinical/pharmaceutical-like,INJECTION|SOLUTION,PARENTERAL,,,False
+cosmeceutical_personal_care,20000,20000,2004 CREAM ANTI CRACK 170 MILLILITER,nan,خالی (تأمین اعلام نکرده),cosmeceutical/personal-care/otc-like,CREAM,,,,False
+cosmeceutical_personal_care,20001,20001,2004 CREAM ANTI FRECKLE 170 MILLILITER,nan,خالی (تأمین اعلام نکرده),cosmeceutical/personal-care/otc-like,CREAM,,,,False
+cosmeceutical_personal_care,31310,31310,2004 HANDSUN CREAM ANTI ACNE CREAM TOPICAL 170 mL,2,بدون پوشش,cosmeceutical/personal-care/otc-like,CREAM,TOPICAL,170 mL,,False
+cosmeceutical_personal_care,28491,28491,2004 VISIT CEDAR EXTRACT SHAMPOO SOLUTION TOPICAL 400 mL,2,بدون پوشش,cosmeceutical/personal-care/otc-like,SHAMPOO|SOLUTION,TOPICAL,400 mL,SHAMPOO+SOLUTION,False
+cosmeceutical_personal_care,29981,29981,2004 VISIT MOISTURIZING CREAM CONTAINING ALOE VERA EXTRACT LOTION TOPICAL 250 mL,2,بدون پوشش,cosmeceutical/personal-care/otc-like,CREAM|LOTION,TOPICAL,250 mL,,False
+cosmeceutical_personal_care,25549,25549,3DCOOL COMPLETE MOUTHWASH SOLUTION SOLUTION TOPICAL 350 mL,2,بدون پوشش,cosmeceutical/personal-care/otc-like,MOUTHWASH|SOLUTION,TOPICAL,350 mL,,False
+cosmeceutical_personal_care,29659,29659,3DCOOL HYDRATING HAIR MASK WITH RINSING LOTION TOPICAL 250 mL,2,بدون پوشش,cosmeceutical/personal-care/otc-like,LOTION|MASK,TOPICAL,250 mL,MASK+LOTION,False
+cosmeceutical_personal_care,20002,20002,3DCOOL MOISTURIZING AND HYDRATING CREAM FOR DRY SKIN 100 MILLILITER,nan,خالی (تأمین اعلام نکرده),cosmeceutical/personal-care/otc-like,CREAM,,,,False
+conflict_dup_or_noise,32293,32293,3DCOOL SHAMPOO FOR DRY HAIR GEL TOPICAL 100 mL,2,بدون پوشش,cosmeceutical/personal-care/otc-like,GEL|SHAMPOO,TOPICAL,100 mL,SHAMPOO+GEL,False
+conflict_dup_or_noise,81263,81263,ABN COMPOSITE-8 CHOCOLATE ICE CREAM POWDER ORAL 1.816 kg,nan,خالی (تأمین اعلام نکرده),mixed/ambiguous,CREAM|POWDER,ORAL,1.816 kg,topical-product-with-systemic-route,False
+conflict_dup_or_noise,28132,28132,ACHRA BODY WASH SHAMPOO SOLUTION TOPICAL 400 mL,2,بدون پوشش,cosmeceutical/personal-care/otc-like,SHAMPOO|SOLUTION,TOPICAL,400 mL,SHAMPOO+SOLUTION,False
+conflict_dup_or_noise,28090,28090,ACHRA HAIR SHAMPOO CONTAIN ARGAN OIL SOLUTION TOPICAL 400 mL,2,بدون پوشش,cosmeceutical/personal-care/otc-like,SHAMPOO|SOLUTION,TOPICAL,400 mL,SHAMPOO+SOLUTION,False
+conflict_dup_or_noise,28120,28120,ACHRA HAIR SHAMPOO CONTAIN CAFFEINE WITH COFFEE FRAGRANCE SOLUTION TOPICAL 400 mL,2,بدون پوشش,cosmeceutical/personal-care/otc-like,SHAMPOO|SOLUTION,TOPICAL,400 mL,SHAMPOO+SOLUTION,False
+conflict_dup_or_noise,28119,28119,ACHRA MILD HAIR SHAMPOO WITH KERATIN SOLUTION TOPICAL 400 mL,2,بدون پوشش,cosmeceutical/personal-care/otc-like,SHAMPOO|SOLUTION,TOPICAL,400 mL,SHAMPOO+SOLUTION,False
+conflict_dup_or_noise,29423,29423,ACTIVE BABY CREAMY BODY SHAMPOO SOLUTION TOPICAL 250 mL,2,بدون پوشش,cosmeceutical/personal-care/otc-like,SHAMPOO|SOLUTION,TOPICAL,250 mL,SHAMPOO+SOLUTION,False
+conflict_dup_or_noise,29207,29207,ACTIVE BABY SHAMPOO AND CONDITIONER SOLUTION TOPICAL 280 mL,2,بدون پوشش,cosmeceutical/personal-care/otc-like,SHAMPOO|SOLUTION,TOPICAL,280 mL,SHAMPOO+SOLUTION,False
+multi_signature_gSrvCode,66173,18384,"3,4 DIAMINOPYRIDINE TABLET ORAL 20 mg",nan,خالی (تأمین اعلام نکرده),clinical/pharmaceutical-like,TABLET,ORAL,20 mg,,False
+multi_signature_gSrvCode,66346,20003,ABACAVIR (AS SULFATE) 300 mg TABLET ORAL,nan,خالی (تأمین اعلام نکرده),clinical/pharmaceutical-like,TABLET,ORAL,300 mg,,False
+multi_signature_gSrvCode,20003,20003,ABACAVIR (AS SULFATE) 300 mg TABLET ORAL,2,بدون پوشش,clinical/pharmaceutical-like,TABLET,ORAL,300 mg,,False
+multi_signature_gSrvCode,73652,20003,ABACAVIR (AS SULFATE) 300 mg TABLET ORAL [A-BEC],2,بدون پوشش,clinical/pharmaceutical-like,TABLET,ORAL,300 mg,,False
+multi_signature_gSrvCode,72595,20003,ABACAVIR (AS SULFATE) 300 mg TABLET ORAL [ABACWON],nan,خالی (تأمین اعلام نکرده),clinical/pharmaceutical-like,TABLET,ORAL,300 mg,,False
+multi_signature_gSrvCode,72766,53278,"ABATACEPT 250 mg INJECTION, POWDER, FOR SOLUTION PARENTERAL",2,بدون پوشش,clinical/pharmaceutical-like,INJECTION|POWDER|SOLUTION,PARENTERAL,250 mg,,False
+multi_signature_gSrvCode,53278,53278,"ABATACEPT 250 mg INJECTION, POWDER, FOR SOLUTION PARENTERAL",2,بدون پوشش,clinical/pharmaceutical-like,INJECTION|POWDER|SOLUTION,PARENTERAL,250 mg,,False
+multi_signature_gSrvCode,72933,53278,"ABATACEPT 250 mg INJECTION, POWDER, FOR SOLUTION PARENTERAL [ORENCIA]",2,بدون پوشش,clinical/pharmaceutical-like,INJECTION|POWDER|SOLUTION,PARENTERAL,250 mg,,False

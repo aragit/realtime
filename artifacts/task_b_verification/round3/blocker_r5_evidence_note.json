@@ -1,0 +1,15 @@
+{
+  "current_pattern": "\\b(?:CREAM|LOTION|SHAMPOO|CONDITIONER|SOAP|TOOTHPASTE|TOOTH PASTE|BATH SOAP|FACE MASK|SUNSCREEN|HAND AND FACE|MOISTURIZING|ANTI CRACK|ANTI FRECKLE|ANTI ACNE|WHITENING)\\b|\\b(SHAMPOO|CONDITIONER|BODY WASH|HAIR MASK|MASK|MOISTURI[ZS]\\w*|SUNSCREEN|SUN CARE|MOUTHWASH|TOOTHPASTE|DEODORANT|LIP BALM|SOAP|WIPES?|CLEANSER|TONER|MICELLAR|HAIR (?:OIL|SERUM|COLOR|DYE|SPRAY|GEL)|FACE WASH|SCRUB|PERFUME|COLOGNE|NAIL|SHAVING|AFTER ?SHAVE|BODY (?:LOTION|CREAM|MIST|BUTTER)|HAND CREAM|FOOT CREAM|ANTI[- ]?(?:ACNE|WRINKLE|AGING)|HYDRATING|EXTRACT|ARGAN)\\b",
+  "example_row_id": 16,
+  "example": "2004 VISIT CEDAR EXTRACT SHAMPOO SOLUTION TOPICAL 400 mL",
+  "current_evidence": "EXTRACT",
+  "current_final": {
+    "scope": "cosmetic_personal_care",
+    "bucket": "OUT_OF_SCOPE",
+    "scope_reason": "cosmetic",
+    "matched_rule_name": "R5_cosmetic"
+  },
+  "other_cedar_extract_rows": "The other CEDAR EXTRACT shampoo rows have evidence SHAMPOO because SHAMPOO occurs before EXTRACT in those names.",
+  "why": "SHAMPOO already precedes EXTRACT inside COSMETIC_OUT_RE, so alternation order is not the issue. regex search scans left to right in the string; in row 16 EXTRACT occurs before SHAMPOO, so the first match is EXTRACT. To report SHAMPOO as the preferred evidence, the code would need to scan all matches and apply a specificity priority, not merely reorder the alternation.",
+  "change_made": "none; classifier logic was not modified in round3"
+}

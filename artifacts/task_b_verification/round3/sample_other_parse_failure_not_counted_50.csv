@@ -1,0 +1,51 @@
+﻿row_id,wsSrvCode,name,scope,bucket,scope_disposition,scope_reason,prior_reason,other_subcategory,r6_keyword_match,extended_supplement_match,persian_transliteration_match
+11523,86500,CITROMOL POWDER ORAL 1 g 1 g,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+26742,68547,"INFLUENZA VACCINE, INACTIVATED, TRIVALENT 1 {dose} INJECTION PARENTERAL [INFLUVAC VACCINE]",vaccine_biologic,B,needs_review,,other,parse_failure_not_counted,False,False,False
+52253,83963,SUPRABION SUPRABION SOLUTION ORAL 1 g 25 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+55259,92933,TYMASIN PLUS SYRUP ORAL 150 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+16643,92492,DRAHURA HC ULCER SOLUTION ORAL 120 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+22857,93398,GERDOO OIL ORAL 120 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+35114,88286,MILK BEBELAC PREMATURE POWDER ORAL 400 g,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+32402,40181,MAGNUM PHARMA 1976 SUPER GOLD MASS POWDER ORAL 6.804 kg,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+40606,83342,OPD PHARMA POWER PRO POWDER ORAL 2.27 kg,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+1474,64283,AGRIPPAL VACCINE INJECTION PARENTERAL 1 {dose},vaccine_biologic,B,needs_review,,other,parse_failure_not_counted,False,False,False
+44834,88469,PRONUBEN BABY ADVANCE 1 POWDER ORAL 400 g,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+44805,95148,PROMMUNE SYRUP ORAL 60 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+6411,88486,BEBELAC 1 POWDER ORAL 400 g,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+32556,80794,MAINTAINING MUSCLE POWDER ORAL 490 g,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+11113,81966,CHO-A PHARM BIOTONE SOLUTION ORAL 15 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+9262,80205,BSN SYNTHA-6 POWDER ORAL 2.268 kg,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+11494,40248,CITPOWER SOLUTION ORAL 10 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+45288,87512,QNT AAKG TABLET ORAL 4 g,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+32560,88697,MAJAN COBIOTIC 3 POWDER ORAL 350 g,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+2802,87259,AMS PEDIA WELL BASIC LIQUID ORAL 30 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+38682,92696,NOSCATEM SYRUP ORAL 120 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+8424,92997,BOILACT DROP ORAL 5 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+38467,91203,NOGHO FAVAKEH PHYTOBILE SYRUP ORAL 200 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+5086,87373,AURA HYDRA GLOW POWDER ORAL 8.5 g,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+43816,85420,PNC PUMP POWDER ORAL 23 g,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+17019,85578,EASY CALCIREX SYRUP ORAL 180 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+6418,88568,BEBELAC JUNIOR 4 POWDER ORAL 400 g,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+6818,88691,BELLAKT COMFORT ACTIVE POWDER ORAL 350 g,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+58741,92954,ZAFARAN ZB DROPS ORAL 15 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+5985,92349,BARHANG SANABEL SYRUP ORAL 240 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+31332,44598,LIQO UP LIQUID ORAL 120 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+44272,41161,PRE WORK OUT V5 POWDER ORAL 599 g,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+32501,94662,MAHLOUL E NOQREH SOLUTION ORAL 250 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+39245,88666,NUTRICA XLYS LOW TRY MAXAMAID POWDER ORAL 500 g,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+48241,41182,SAMFIT POWDER ORAL 1 g 300 g,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+41977,92738,PECTOGOL SYRUP ORAL 120 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+39990,83260,OKOPHARM MEGA BASIC POWDER ORAL 500 g,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+26038,92581,IBEROGOL SOLUTION ORAL 30 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+55877,41087,VANA BURN TABLET ORAL 1 g,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+3170,90077,ANISON ANISOGASTER SYRUP ORAL 200 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+29043,41915,KLEVIKIDS LIQUID ORAL 10 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+45579,95540,RAHA SOLUTION ORAL 120 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+28557,82768,KAREN RIGENTA POWDER ORAL 250 g,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+14035,92469,DENTAHERB DROPS DENTAL 5 mL,unknown,U,needs_review,,other,parse_failure_not_counted,False,False,False
+20089,95995,FARABIOTIC REUTEFLOR DROPS ORAL 5 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+46980,92830,ROGHAN KARCHAK NOSHAD OIL ORAL 37 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+38091,41628,NEXTYLE NEUROSTYLE SOLUTION ORAL 10 mL,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+22641,82380,GENESTAR C5 RIPPED POWDER ORAL 360 g,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+47746,43532,RUN TECH MASS PLUS POWDER ORAL 900 g,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False
+9258,80212,BSN SYNTHA-6 EDGE POWDER ORAL 1.846 kg,unverified_product,U,needs_review,,other,parse_failure_not_counted,False,False,False

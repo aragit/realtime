@@ -1,0 +1,4140 @@
+{
+  "dataset": {
+    "path": "/home/mobius/drug_dupp/claude/Tamin-drugs.xlsx",
+    "sheet": "داروهای تأمین",
+    "rows": 59368,
+    "columns": [
+      "کد دارو در تأمین (wsSrvCode)",
+      "کد ژنریک (gSrvCode)",
+      "نام دارو",
+      "کد پوشش (srvBimSw)",
+      "وضعیت پوشش"
+    ],
+    "column_map": {
+      "wsSrvCode": "کد دارو در تأمین (wsSrvCode)",
+      "gSrvCode": "کد ژنریک (gSrvCode)",
+      "name": "نام دارو",
+      "srvBimSw": "کد پوشش (srvBimSw)",
+      "covStatus": "وضعیت پوشش"
+    }
+  },
+  "schema": [
+    {
+      "column": "کد دارو در تأمین (wsSrvCode)",
+      "dtype": "object",
+      "inferred": "int",
+      "null_count": 0,
+      "null_pct": 0.0,
+      "placeholder_count": 0,
+      "placeholder_pct": 0.0,
+      "nonempty_count": 59368,
+      "unique_nonempty": 59368
+    },
+    {
+      "column": "کد ژنریک (gSrvCode)",
+      "dtype": "object",
+      "inferred": "int",
+      "null_count": 3175,
+      "null_pct": 5.348,
+      "placeholder_count": 3175,
+      "placeholder_pct": 5.348,
+      "nonempty_count": 56193,
+      "unique_nonempty": 45752
+    },
+    {
+      "column": "نام دارو",
+      "dtype": "object",
+      "inferred": "str",
+      "null_count": 0,
+      "null_pct": 0.0,
+      "placeholder_count": 0,
+      "placeholder_pct": 0.0,
+      "nonempty_count": 59368,
+      "unique_nonempty": 55484
+    },
+    {
+      "column": "کد پوشش (srvBimSw)",
+      "dtype": "object",
+      "inferred": "int",
+      "null_count": 24624,
+      "null_pct": 41.4769,
+      "placeholder_count": 24624,
+      "placeholder_pct": 41.4769,
+      "nonempty_count": 34744,
+      "unique_nonempty": 3
+    },
+    {
+      "column": "وضعیت پوشش",
+      "dtype": "object",
+      "inferred": "str",
+      "null_count": 0,
+      "null_pct": 0.0,
+      "placeholder_count": 0,
+      "placeholder_pct": 0.0,
+      "nonempty_count": 59368,
+      "unique_nonempty": 4
+    }
+  ],
+  "duplicates": {
+    "exact_duplicate_rows": 0,
+    "case_insensitive_duplicate_rows": 0,
+    "exact_duplicate_pct": 0.0,
+    "case_insensitive_duplicate_pct": 0.0
+  },
+  "id_uniqueness": {
+    "کد دارو در تأمین (wsSrvCode)": {
+      "nonempty": 59368,
+      "unique_nonempty": 59368,
+      "duplicate_rows": 0,
+      "duplicate_values": 0,
+      "top_duplicates": {}
+    },
+    "کد ژنریک (gSrvCode)": {
+      "nonempty": 56193,
+      "unique_nonempty": 45752,
+      "duplicate_rows": 13697,
+      "duplicate_values": 3256,
+      "top_duplicates": {
+        "08979": 40,
+        "15754": 29,
+        "52138": 26,
+        "06454": 25,
+        "52137": 24,
+        "06788": 24,
+        "05842": 23,
+        "07125": 23,
+        "11472": 23,
+        "08904": 23,
+        "00817": 23,
+        "50640": 22,
+        "22428": 21,
+        "00931": 21,
+        "01923": 20
+      }
+    }
+  },
+  "string_noise": {
+    "کد دارو در تأمین (wsSrvCode)": {
+      "excel_formula_errors": {
+        "#REF!": 0,
+        "#NAME?": 0,
+        "#VALUE!": 0,
+        "#N/A": 0,
+        "#NULL!": 0,
+        "#DIV/0!": 0,
+        "#NUM!": 0
+      },
+      "non_ascii_rows": 0,
+      "stray_punct_rows": 0,
+      "very_short_rows": 0,
+      "mixed_script_rows": 0
+    },
+    "کد ژنریک (gSrvCode)": {
+      "excel_formula_errors": {
+        "#REF!": 0,
+        "#NAME?": 0,
+        "#VALUE!": 0,
+        "#N/A": 0,
+        "#NULL!": 0,
+        "#DIV/0!": 0,
+        "#NUM!": 0
+      },
+      "non_ascii_rows": 0,
+      "stray_punct_rows": 0,
+      "very_short_rows": 0,
+      "mixed_script_rows": 0
+    },
+    "نام دارو": {
+      "excel_formula_errors": {
+        "#REF!": 0,
+        "#NAME?": 0,
+        "#VALUE!": 0,
+        "#N/A": 0,
+        "#NULL!": 0,
+        "#DIV/0!": 0,
+        "#NUM!": 0
+      },
+      "non_ascii_rows": 39,
+      "stray_punct_rows": 0,
+      "very_short_rows": 0,
+      "mixed_script_rows": 4,
+      "duplicated_leading_code_rows": 0,
+      "duplicated_leading_code_examples": []
+    },
+    "کد پوشش (srvBimSw)": {
+      "excel_formula_errors": {
+        "#REF!": 0,
+        "#NAME?": 0,
+        "#VALUE!": 0,
+        "#N/A": 0,
+        "#NULL!": 0,
+        "#DIV/0!": 0,
+        "#NUM!": 0
+      },
+      "non_ascii_rows": 0,
+      "stray_punct_rows": 0,
+      "very_short_rows": 34744,
+      "mixed_script_rows": 0
+    },
+    "وضعیت پوشش": {
+      "excel_formula_errors": {
+        "#REF!": 0,
+        "#NAME?": 0,
+        "#VALUE!": 0,
+        "#N/A": 0,
+        "#NULL!": 0,
+        "#DIV/0!": 0,
+        "#NUM!": 0
+      },
+      "non_ascii_rows": 59368,
+      "stray_punct_rows": 0,
+      "very_short_rows": 0,
+      "mixed_script_rows": 0
+    }
+  },
+  "name_token_parsing": {
+    "rows_with_any_form_token": 55535,
+    "rows_with_any_route_token": 57173,
+    "rows_with_any_strength_token": 49333,
+    "rows_with_any_pack_token": 37783,
+    "top_forms": [
+      [
+        "SOLUTION",
+        12081
+      ],
+      [
+        "TABLET",
+        11605
+      ],
+      [
+        "CREAM",
+        9811
+      ],
+      [
+        "POWDER",
+        7210
+      ],
+      [
+        "CAPSULE",
+        5494
+      ],
+      [
+        "INJECTION",
+        5361
+      ],
+      [
+        "SHAMPOO",
+        2700
+      ],
+      [
+        "GEL",
+        2321
+      ],
+      [
+        "SYRUP",
+        1439
+      ],
+      [
+        "LOTION",
+        1240
+      ],
+      [
+        "EMULSION",
+        1166
+      ],
+      [
+        "SERUM",
+        1063
+      ],
+      [
+        "SUSPENSION",
+        965
+      ],
+      [
+        "DROPS",
+        957
+      ],
+      [
+        "MASK",
+        888
+      ],
+      [
+        "SUNSCREEN",
+        714
+      ],
+      [
+        "SPRAY",
+        491
+      ],
+      [
+        "OINTMENT",
+        457
+      ],
+      [
+        "SOAP",
+        442
+      ],
+      [
+        "FOAM",
+        244
+      ],
+      [
+        "SUPPOSITORY",
+        165
+      ],
+      [
+        "MOUTHWASH",
+        158
+      ],
+      [
+        "GRANULE",
+        152
+      ],
+      [
+        "SCRUB",
+        141
+      ],
+      [
+        "AEROSOL",
+        132
+      ]
+    ],
+    "top_routes": [
+      [
+        "ORAL",
+        25924
+      ],
+      [
+        "TOPICAL",
+        24726
+      ],
+      [
+        "PARENTERAL",
+        4663
+      ],
+      [
+        "INTRAVENOUS",
+        593
+      ],
+      [
+        "OPHTHALMIC",
+        459
+      ],
+      [
+        "NASAL",
+        266
+      ],
+      [
+        "VAGINAL",
+        176
+      ],
+      [
+        "RECTAL",
+        158
+      ],
+      [
+        "INTRAMUSCULAR",
+        83
+      ],
+      [
+        "SUBLINGUAL",
+        65
+      ],
+      [
+        "SUBCUTANEOUS",
+        61
+      ],
+      [
+        "INHALATION",
+        30
+      ],
+      [
+        "OTIC",
+        20
+      ],
+      [
+        "IV",
+        12
+      ],
+      [
+        "BUCCAL",
+        3
+      ]
+    ],
+    "top_strength_units": [
+      [
+        "ml",
+        29978
+      ],
+      [
+        "mg",
+        17468
+      ],
+      [
+        "g",
+        7849
+      ],
+      [
+        "l",
+        2721
+      ],
+      [
+        "kg",
+        1338
+      ],
+      [
+        "iu",
+        420
+      ],
+      [
+        "%",
+        366
+      ],
+      [
+        "meq",
+        37
+      ],
+      [
+        "mg/ml",
+        33
+      ],
+      [
+        "mcg",
+        17
+      ],
+      [
+        "iu/ml",
+        1
+      ]
+    ],
+    "top_pack_units": [
+      [
+        "ml",
+        29978
+      ],
+      [
+        "g",
+        7849
+      ],
+      [
+        "l",
+        2721
+      ],
+      [
+        "kg",
+        1338
+      ],
+      [
+        "tablet",
+        124
+      ],
+      [
+        "capsule",
+        80
+      ],
+      [
+        "sachet",
+        1
+      ]
+    ],
+    "product_type_dosage_form_conflicts": {
+      "count": 2568,
+      "examples": [
+        {
+          "row_index": 16,
+          "name": "2004 VISIT CEDAR EXTRACT SHAMPOO SOLUTION TOPICAL 400 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 22,
+          "name": "3DCOOL HYDRATING HAIR MASK WITH RINSING LOTION TOPICAL 250 mL",
+          "conflicts": [
+            "MASK+LOTION"
+          ]
+        },
+        {
+          "row_index": 25,
+          "name": "3DCOOL SHAMPOO FOR DRY HAIR GEL TOPICAL 100 mL",
+          "conflicts": [
+            "SHAMPOO+GEL"
+          ]
+        },
+        {
+          "row_index": 197,
+          "name": "ABN COMPOSITE-8 CHOCOLATE ICE CREAM POWDER ORAL 1.816 kg",
+          "conflicts": [
+            "topical-product-with-systemic-route"
+          ]
+        },
+        {
+          "row_index": 668,
+          "name": "ACHRA BODY WASH SHAMPOO SOLUTION TOPICAL 400 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 672,
+          "name": "ACHRA HAIR SHAMPOO CONTAIN ARGAN OIL SOLUTION TOPICAL 400 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 673,
+          "name": "ACHRA HAIR SHAMPOO CONTAIN CAFFEINE WITH COFFEE FRAGRANCE SOLUTION TOPICAL 400 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 676,
+          "name": "ACHRA MILD HAIR SHAMPOO WITH KERATIN SOLUTION TOPICAL 400 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 795,
+          "name": "ACTIVE BABY CREAMY BODY SHAMPOO SOLUTION TOPICAL 250 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 797,
+          "name": "ACTIVE BABY SHAMPOO AND CONDITIONER SOLUTION TOPICAL 280 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 798,
+          "name": "ACTIVE BABY SHAMPOO SOLUTION TOPICAL 250 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 799,
+          "name": "ACTIVE BABY SHAMPOO WITH CONDITIONER SOLUTION TOPICAL 280 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 800,
+          "name": "ACTIVE BODY AND FACE AND HEAD 3 IN 1 BABY SHAMPOO SOLUTION TOPICAL 400 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 801,
+          "name": "ACTIVE BODY SHAMPOO SUITABLE FOR NORMAL SKIN SOLUTION TOPICAL 400 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 806,
+          "name": "ACTIVE CREAMY SCRUB SHAMPOO FOR FACE & BODY SOLUTION TOPICAL 400 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 808,
+          "name": "ACTIVE FACE AND BODY CREAMY SHAMPOO CONTAINING EXFOLIATING DERATIN (SCRUB) SOLUTION TOPICAL 400 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 844,
+          "name": "ACTIVE SHAMPOO BABY SOLUTION TOPICAL 250 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 845,
+          "name": "ACTIVE SOFT ACTIVE CREAMY BODY SHAMPOO SOLUTION TOPICAL 250 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 846,
+          "name": "ACTIVE SOFT BABY CREAMY BODY SHAMPOO SOLUTION TOPICAL 250 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 847,
+          "name": "ACTIVE SOFT BABY SHAMPOO 3IN1 HAIR & FACE & BODY SOLUTION TOPICAL 400 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 848,
+          "name": "ACTIVE SOFT BABY SHAMPOO SOLUTION TOPICAL 250 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 849,
+          "name": "ACTIVE SOFT BABY SHAMPOO WITH CONDITIONER SOLUTION TOPICAL 280 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 850,
+          "name": "ACTIVE SOFT BODY SHAMPOO CREAMY CONTAINING VITAMIN B5 SOLUTION TOPICAL 400 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 851,
+          "name": "ACTIVE SOFT BODY SHAMPOO FOR DRY SKIN SOLUTION TOPICAL 400 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 852,
+          "name": "ACTIVE SOFT BODY SHAMPOO FOR NORMAL SKIN SOLUTION TOPICAL 400 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 853,
+          "name": "ACTIVE SOFT BODY SHAMPOO FOR OILY SKIN SOLUTION TOPICAL 400 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 854,
+          "name": "ACTIVE SOFT BODY SHAMPOO FOR SENSITIVE SKIN SOLUTION TOPICAL 400 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 855,
+          "name": "ACTIVE SOFT BODY SHAMPOO WITH VITAMIN B5 SOLUTION TOPICAL 400 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 856,
+          "name": "ACTIVE SOFT CREAMY SCRUB SHAMPOO FOR FACE & BODY SOLUTION TOPICAL 400 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        },
+        {
+          "row_index": 864,
+          "name": "ACTIVE SOFT MAN BODY SHAMPOO CONTAINING VITAMIN B5 SOLUTION TOPICAL 400 mL",
+          "conflicts": [
+            "SHAMPOO+SOLUTION"
+          ]
+        }
+      ]
+    }
+  },
+  "coverage_domain": {
+    "crosstab": [
+      {
+        "srvBimSw": "0",
+        "covStatus": "بدون پوشش",
+        "count": 0,
+        "pct": 0.0
+      },
+      {
+        "srvBimSw": "0",
+        "covStatus": "تحت پوشش",
+        "count": 0,
+        "pct": 0.0
+      },
+      {
+        "srvBimSw": "0",
+        "covStatus": "خالی (تأمین اعلام نکرده)",
+        "count": 0,
+        "pct": 0.0
+      },
+      {
+        "srvBimSw": "0",
+        "covStatus": "کد ۰ (نامشخص)",
+        "count": 25,
+        "pct": 0.0421
+      },
+      {
+        "srvBimSw": "1",
+        "covStatus": "بدون پوشش",
+        "count": 0,
+        "pct": 0.0
+      },
+      {
+        "srvBimSw": "1",
+        "covStatus": "تحت پوشش",
+        "count": 3264,
+        "pct": 5.4979
+      },
+      {
+        "srvBimSw": "1",
+        "covStatus": "خالی (تأمین اعلام نکرده)",
+        "count": 0,
+        "pct": 0.0
+      },
+      {
+        "srvBimSw": "1",
+        "covStatus": "کد ۰ (نامشخص)",
+        "count": 0,
+        "pct": 0.0
+      },
+      {
+        "srvBimSw": "2",
+        "covStatus": "بدون پوشش",
+        "count": 31455,
+        "pct": 52.9831
+      },
+      {
+        "srvBimSw": "2",
+        "covStatus": "تحت پوشش",
+        "count": 0,
+        "pct": 0.0
+      },
+      {
+        "srvBimSw": "2",
+        "covStatus": "خالی (تأمین اعلام نکرده)",
+        "count": 0,
+        "pct": 0.0
+      },
+      {
+        "srvBimSw": "2",
+        "covStatus": "کد ۰ (نامشخص)",
+        "count": 0,
+        "pct": 0.0
+      },
+      {
+        "srvBimSw": "<EMPTY>",
+        "covStatus": "بدون پوشش",
+        "count": 0,
+        "pct": 0.0
+      },
+      {
+        "srvBimSw": "<EMPTY>",
+        "covStatus": "تحت پوشش",
+        "count": 0,
+        "pct": 0.0
+      },
+      {
+        "srvBimSw": "<EMPTY>",
+        "covStatus": "خالی (تأمین اعلام نکرده)",
+        "count": 24624,
+        "pct": 41.4769
+      },
+      {
+        "srvBimSw": "<EMPTY>",
+        "covStatus": "کد ۰ (نامشخص)",
+        "count": 0,
+        "pct": 0.0
+      }
+    ],
+    "srvBimSw_counts": {
+      "2": 31455,
+      "<EMPTY>": 24624,
+      "1": 3264,
+      "0": 25
+    },
+    "covStatus_counts": {
+      "بدون پوشش": 31455,
+      "خالی (تأمین اعلام نکرده)": 24624,
+      "تحت پوشش": 3264,
+      "کد ۰ (نامشخص)": 25
+    },
+    "product_type_counts": {
+      "clinical/pharmaceutical-like": 31935,
+      "cosmeceutical/personal-care/otc-like": 19358,
+      "unknown": 7450,
+      "mixed/ambiguous": 625
+    },
+    "product_type_by_covStatus": [
+      {
+        "وضعیت پوشش": "بدون پوشش",
+        "_ptype": "clinical/pharmaceutical-like",
+        "count": 7683
+      },
+      {
+        "وضعیت پوشش": "بدون پوشش",
+        "_ptype": "cosmeceutical/personal-care/otc-like",
+        "count": 17605
+      },
+      {
+        "وضعیت پوشش": "بدون پوشش",
+        "_ptype": "mixed/ambiguous",
+        "count": 476
+      },
+      {
+        "وضعیت پوشش": "بدون پوشش",
+        "_ptype": "unknown",
+        "count": 5691
+      },
+      {
+        "وضعیت پوشش": "تحت پوشش",
+        "_ptype": "clinical/pharmaceutical-like",
+        "count": 2859
+      },
+      {
+        "وضعیت پوشش": "تحت پوشش",
+        "_ptype": "cosmeceutical/personal-care/otc-like",
+        "count": 111
+      },
+      {
+        "وضعیت پوشش": "تحت پوشش",
+        "_ptype": "mixed/ambiguous",
+        "count": 3
+      },
+      {
+        "وضعیت پوشش": "تحت پوشش",
+        "_ptype": "unknown",
+        "count": 291
+      },
+      {
+        "وضعیت پوشش": "خالی (تأمین اعلام نکرده)",
+        "_ptype": "clinical/pharmaceutical-like",
+        "count": 21368
+      },
+      {
+        "وضعیت پوشش": "خالی (تأمین اعلام نکرده)",
+        "_ptype": "cosmeceutical/personal-care/otc-like",
+        "count": 1642
+      },
+      {
+        "وضعیت پوشش": "خالی (تأمین اعلام نکرده)",
+        "_ptype": "mixed/ambiguous",
+        "count": 146
+      },
+      {
+        "وضعیت پوشش": "خالی (تأمین اعلام نکرده)",
+        "_ptype": "unknown",
+        "count": 1468
+      },
+      {
+        "وضعیت پوشش": "کد ۰ (نامشخص)",
+        "_ptype": "clinical/pharmaceutical-like",
+        "count": 25
+      }
+    ],
+    "product_type_by_srvBimSw": [
+      {
+        "کد پوشش (srvBimSw)": "0",
+        "_ptype": "clinical/pharmaceutical-like",
+        "count": 25
+      },
+      {
+        "کد پوشش (srvBimSw)": "1",
+        "_ptype": "clinical/pharmaceutical-like",
+        "count": 2859
+      },
+      {
+        "کد پوشش (srvBimSw)": "1",
+        "_ptype": "cosmeceutical/personal-care/otc-like",
+        "count": 111
+      },
+      {
+        "کد پوشش (srvBimSw)": "1",
+        "_ptype": "mixed/ambiguous",
+        "count": 3
+      },
+      {
+        "کد پوشش (srvBimSw)": "1",
+        "_ptype": "unknown",
+        "count": 291
+      },
+      {
+        "کد پوشش (srvBimSw)": "2",
+        "_ptype": "clinical/pharmaceutical-like",
+        "count": 7683
+      },
+      {
+        "کد پوشش (srvBimSw)": "2",
+        "_ptype": "cosmeceutical/personal-care/otc-like",
+        "count": 17605
+      },
+      {
+        "کد پوشش (srvBimSw)": "2",
+        "_ptype": "mixed/ambiguous",
+        "count": 476
+      },
+      {
+        "کد پوشش (srvBimSw)": "2",
+        "_ptype": "unknown",
+        "count": 5691
+      },
+      {
+        "کد پوشش (srvBimSw)": "<EMPTY>",
+        "_ptype": "clinical/pharmaceutical-like",
+        "count": 21368
+      },
+      {
+        "کد پوشش (srvBimSw)": "<EMPTY>",
+        "_ptype": "cosmeceutical/personal-care/otc-like",
+        "count": 1642
+      },
+      {
+        "کد پوشش (srvBimSw)": "<EMPTY>",
+        "_ptype": "mixed/ambiguous",
+        "count": 146
+      },
+      {
+        "کد پوشش (srvBimSw)": "<EMPTY>",
+        "_ptype": "unknown",
+        "count": 1468
+      }
+    ]
+  },
+  "grouping_fanout": {
+    "gSrvCode_fanout": {
+      "groups_total": 45752,
+      "groups_multi_signature": 3162,
+      "groups_multi_norm_name": 3162,
+      "top_examples": [
+        {
+          "gSrvCode": "08979",
+          "row_count": 40,
+          "distinct_signatures": 40,
+          "distinct_norm_names": 40,
+          "examples": [
+            {
+              "wsSrvCode": "65090",
+              "name": "ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "200 mg|325 mg|40 mg"
+            },
+            {
+              "wsSrvCode": "68882",
+              "name": "ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [ACETAMIN COMPOUND]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "200 mg|325 mg|40 mg"
+            },
+            {
+              "wsSrvCode": "65091",
+              "name": "ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [ACIFEN]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "200 mg|325 mg|40 mg"
+            },
+            {
+              "wsSrvCode": "74265",
+              "name": "ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [ADEEVE EXTRA]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "200 mg|325 mg|40 mg"
+            },
+            {
+              "wsSrvCode": "65092",
+              "name": "ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [AMIPHEN PLUS]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "200 mg|325 mg|40 mg"
+            },
+            {
+              "wsSrvCode": "65093",
+              "name": "ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [ARYAFEN]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "200 mg|325 mg|40 mg"
+            },
+            {
+              "wsSrvCode": "73222",
+              "name": "ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [BEHESTAFEN]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "200 mg|325 mg|40 mg"
+            },
+            {
+              "wsSrvCode": "65094",
+              "name": "ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [CAFIPAIN]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "200 mg|325 mg|40 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "15754",
+          "row_count": 29,
+          "distinct_signatures": 29,
+          "distinct_norm_names": 29,
+          "examples": [
+            {
+              "wsSrvCode": "65850",
+              "name": "ARASIMET TABLET ORAL 50 mg/500 mg",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "50 mg|500 mg"
+            },
+            {
+              "wsSrvCode": "65851",
+              "name": "BIOSITAL-M TABLET ORAL 50 mg/500 mg",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "50 mg|500 mg"
+            },
+            {
+              "wsSrvCode": "65852",
+              "name": "GLIBRA TABLET ORAL 50 mg/500 mg",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "50 mg|500 mg"
+            },
+            {
+              "wsSrvCode": "65853",
+              "name": "JANUMIX TABLET ORAL 50 mg/500 mg",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "50 mg|500 mg"
+            },
+            {
+              "wsSrvCode": "65854",
+              "name": "METGLIPT TABLET ORAL 50 mg/500 mg",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "50 mg|500 mg"
+            },
+            {
+              "wsSrvCode": "65855",
+              "name": "METJAN TABLET ORAL 50 mg/500 mg",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "50 mg|500 mg"
+            },
+            {
+              "wsSrvCode": "65856",
+              "name": "SITAFORBET TABLET ORAL 50 mg/500 mg",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "50 mg|500 mg"
+            },
+            {
+              "wsSrvCode": "65857",
+              "name": "SITAFORMIN TABLET ORAL 50 mg/500 mg",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "50 mg|500 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "06454",
+          "row_count": 25,
+          "distinct_signatures": 25,
+          "distinct_norm_names": 25,
+          "examples": [
+            {
+              "wsSrvCode": "64465",
+              "name": "ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "64466",
+              "name": "ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [AMISTOR]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "64467",
+              "name": "ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [ARYSTATIN]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "64468",
+              "name": "ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [BIOROZ]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "64469",
+              "name": "ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [CRESROS]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "64470",
+              "name": "ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [CRESTOSAD]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "64471",
+              "name": "ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [FARESTOR]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "64472",
+              "name": "ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [LIPOMISS]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "52138",
+          "row_count": 26,
+          "distinct_signatures": 24,
+          "distinct_norm_names": 24,
+          "examples": [
+            {
+              "wsSrvCode": "67335",
+              "name": "EMPAGLIFLOZIN 10 mg TABLET ORAL",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "60598",
+              "name": "EMPAGLIFLOZIN 10 mg TABLET ORAL [EMABET]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "69512",
+              "name": "EMPAGLIFLOZIN 10 mg TABLET ORAL [EMIFLOZ]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "60599",
+              "name": "EMPAGLIFLOZIN 10 mg TABLET ORAL [EMPADIANCE]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "73376",
+              "name": "EMPAGLIFLOZIN 10 mg TABLET ORAL [EMPAFO]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "73411",
+              "name": "EMPAGLIFLOZIN 10 mg TABLET ORAL [EMPAGLIBET]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "70381",
+              "name": "EMPAGLIFLOZIN 10 mg TABLET ORAL [EMPAGLOSE]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "69758",
+              "name": "EMPAGLIFLOZIN 10 mg TABLET ORAL [EMPAGLUCO]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "06788",
+          "row_count": 24,
+          "distinct_signatures": 24,
+          "distinct_norm_names": 24,
+          "examples": [
+            {
+              "wsSrvCode": "64616",
+              "name": "ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            },
+            {
+              "wsSrvCode": "64617",
+              "name": "ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [AMISTOR]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            },
+            {
+              "wsSrvCode": "64618",
+              "name": "ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ARYSTATIN]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            },
+            {
+              "wsSrvCode": "64619",
+              "name": "ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [BIOROZ]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            },
+            {
+              "wsSrvCode": "64620",
+              "name": "ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [CRESROS]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            },
+            {
+              "wsSrvCode": "64621",
+              "name": "ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [CRESTOSAD]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            },
+            {
+              "wsSrvCode": "64622",
+              "name": "ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [FARESTOR]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            },
+            {
+              "wsSrvCode": "64623",
+              "name": "ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [LIPOMISS]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "52137",
+          "row_count": 24,
+          "distinct_signatures": 23,
+          "distinct_norm_names": 23,
+          "examples": [
+            {
+              "wsSrvCode": "67336",
+              "name": "EMPAGLIFLOZIN 25 mg TABLET ORAL",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "25 mg"
+            },
+            {
+              "wsSrvCode": "60591",
+              "name": "EMPAGLIFLOZIN 25 mg TABLET ORAL [EMABET]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "25 mg"
+            },
+            {
+              "wsSrvCode": "69510",
+              "name": "EMPAGLIFLOZIN 25 mg TABLET ORAL [EMIFLOZ]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "25 mg"
+            },
+            {
+              "wsSrvCode": "60592",
+              "name": "EMPAGLIFLOZIN 25 mg TABLET ORAL [EMPADIANCE]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "25 mg"
+            },
+            {
+              "wsSrvCode": "73382",
+              "name": "EMPAGLIFLOZIN 25 mg TABLET ORAL [EMPAFO]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "25 mg"
+            },
+            {
+              "wsSrvCode": "73414",
+              "name": "EMPAGLIFLOZIN 25 mg TABLET ORAL [EMPAGLIBET]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "25 mg"
+            },
+            {
+              "wsSrvCode": "70378",
+              "name": "EMPAGLIFLOZIN 25 mg TABLET ORAL [EMPAGLOSE]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "25 mg"
+            },
+            {
+              "wsSrvCode": "69757",
+              "name": "EMPAGLIFLOZIN 25 mg TABLET ORAL [EMPAGLUCO]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "25 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "00817",
+          "row_count": 23,
+          "distinct_signatures": 23,
+          "distinct_norm_names": 23,
+          "examples": [
+            {
+              "wsSrvCode": "61975",
+              "name": "METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "500 mg"
+            },
+            {
+              "wsSrvCode": "71616",
+              "name": "METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [APO-METFORMIN]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "500 mg"
+            },
+            {
+              "wsSrvCode": "61976",
+              "name": "METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [CHEMFORMIN]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "500 mg"
+            },
+            {
+              "wsSrvCode": "61977",
+              "name": "METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [GLOBETGUT]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "500 mg"
+            },
+            {
+              "wsSrvCode": "61978",
+              "name": "METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [GLUCANO]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "500 mg"
+            },
+            {
+              "wsSrvCode": "61979",
+              "name": "METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [GLUCODOR]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "500 mg"
+            },
+            {
+              "wsSrvCode": "61980",
+              "name": "METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [GLUCOFF]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "500 mg"
+            },
+            {
+              "wsSrvCode": "61981",
+              "name": "METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [GLUCOPHAGE]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "500 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "05842",
+          "row_count": 23,
+          "distinct_signatures": 23,
+          "distinct_norm_names": 23,
+          "examples": [
+            {
+              "wsSrvCode": "64205",
+              "name": "IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS",
+              "forms": "INJECTION",
+              "routes": "INTRAVENOUS",
+              "strengths": "100 mL|1mL|50 mg"
+            },
+            {
+              "wsSrvCode": "72359",
+              "name": "IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [EMGLOBULIN]",
+              "forms": "INJECTION",
+              "routes": "INTRAVENOUS",
+              "strengths": "100 mL|1mL|50 mg"
+            },
+            {
+              "wsSrvCode": "64206",
+              "name": "IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [FLEBOGAMMA DIF]",
+              "forms": "INJECTION",
+              "routes": "INTRAVENOUS",
+              "strengths": "100 mL|1mL|50 mg"
+            },
+            {
+              "wsSrvCode": "64207",
+              "name": "IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [FLEBOGOMMA]",
+              "forms": "INJECTION",
+              "routes": "INTRAVENOUS",
+              "strengths": "100 mL|1mL|50 mg"
+            },
+            {
+              "wsSrvCode": "70046",
+              "name": "IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [FLEGAMMOPLEX]",
+              "forms": "INJECTION",
+              "routes": "INTRAVENOUS",
+              "strengths": "100 mL|1mL|50 mg"
+            },
+            {
+              "wsSrvCode": "72564",
+              "name": "IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [GLOBUCEL VF]",
+              "forms": "INJECTION",
+              "routes": "INTRAVENOUS",
+              "strengths": "100 mL|1mL|50 mg"
+            },
+            {
+              "wsSrvCode": "73770",
+              "name": "IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [GLOBUCEL]",
+              "forms": "INJECTION",
+              "routes": "INTRAVENOUS",
+              "strengths": "100 mL|1mL|50 mg"
+            },
+            {
+              "wsSrvCode": "64208",
+              "name": "IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [IG VENA]",
+              "forms": "INJECTION",
+              "routes": "INTRAVENOUS",
+              "strengths": "100 mL|1mL|50 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "07125",
+          "row_count": 23,
+          "distinct_signatures": 23,
+          "distinct_norm_names": 23,
+          "examples": [
+            {
+              "wsSrvCode": "64714",
+              "name": "BISOPROLOL FUMARATE 5 mg TABLET ORAL",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "5 mg"
+            },
+            {
+              "wsSrvCode": "69656",
+              "name": "BISOPROLOL FUMARATE 5 mg TABLET ORAL [ARTIBET]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "5 mg"
+            },
+            {
+              "wsSrvCode": "64715",
+              "name": "BISOPROLOL FUMARATE 5 mg TABLET ORAL [BETALCO]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "5 mg"
+            },
+            {
+              "wsSrvCode": "70468",
+              "name": "BISOPROLOL FUMARATE 5 mg TABLET ORAL [BIBETA]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "5 mg"
+            },
+            {
+              "wsSrvCode": "72906",
+              "name": "BISOPROLOL FUMARATE 5 mg TABLET ORAL [BISCORDINE]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "5 mg"
+            },
+            {
+              "wsSrvCode": "64716",
+              "name": "BISOPROLOL FUMARATE 5 mg TABLET ORAL [BISOFAR]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "5 mg"
+            },
+            {
+              "wsSrvCode": "72839",
+              "name": "BISOPROLOL FUMARATE 5 mg TABLET ORAL [BISOFUMARAY]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "5 mg"
+            },
+            {
+              "wsSrvCode": "74442",
+              "name": "BISOPROLOL FUMARATE 5 mg TABLET ORAL [BISOPRIN]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "5 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "08904",
+          "row_count": 23,
+          "distinct_signatures": 23,
+          "distinct_norm_names": 23,
+          "examples": [
+            {
+              "wsSrvCode": "65071",
+              "name": "BISOPROLOL FUMARATE 10 mg TABLET ORAL",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "69667",
+              "name": "BISOPROLOL FUMARATE 10 mg TABLET ORAL [ARTIBET]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "65072",
+              "name": "BISOPROLOL FUMARATE 10 mg TABLET ORAL [BETALCO]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "70576",
+              "name": "BISOPROLOL FUMARATE 10 mg TABLET ORAL [BIBETA]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "72907",
+              "name": "BISOPROLOL FUMARATE 10 mg TABLET ORAL [BISCORDINE]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "70577",
+              "name": "BISOPROLOL FUMARATE 10 mg TABLET ORAL [BISOBLOC]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "65073",
+              "name": "BISOPROLOL FUMARATE 10 mg TABLET ORAL [BISOFAR]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "72840",
+              "name": "BISOPROLOL FUMARATE 10 mg TABLET ORAL [BISOFUMARAY]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "11472",
+          "row_count": 23,
+          "distinct_signatures": 23,
+          "distinct_norm_names": 23,
+          "examples": [
+            {
+              "wsSrvCode": "65444",
+              "name": "BISOPROLOL FUMARATE 2.5 mg TABLET ORAL",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "2.5 mg"
+            },
+            {
+              "wsSrvCode": "69684",
+              "name": "BISOPROLOL FUMARATE 2.5 mg TABLET ORAL [ARTIBET]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "2.5 mg"
+            },
+            {
+              "wsSrvCode": "65445",
+              "name": "BISOPROLOL FUMARATE 2.5 mg TABLET ORAL [BETALCO]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "2.5 mg"
+            },
+            {
+              "wsSrvCode": "70069",
+              "name": "BISOPROLOL FUMARATE 2.5 mg TABLET ORAL [BIBETA]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "2.5 mg"
+            },
+            {
+              "wsSrvCode": "72905",
+              "name": "BISOPROLOL FUMARATE 2.5 mg TABLET ORAL [BISCORDINE]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "2.5 mg"
+            },
+            {
+              "wsSrvCode": "65446",
+              "name": "BISOPROLOL FUMARATE 2.5 mg TABLET ORAL [BISOFAR]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "2.5 mg"
+            },
+            {
+              "wsSrvCode": "72837",
+              "name": "BISOPROLOL FUMARATE 2.5 mg TABLET ORAL [BISOFUMARAY]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "2.5 mg"
+            },
+            {
+              "wsSrvCode": "74495",
+              "name": "BISOPROLOL FUMARATE 2.5 mg TABLET ORAL [BISOPRIN]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "2.5 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "50640",
+          "row_count": 22,
+          "distinct_signatures": 22,
+          "distinct_norm_names": 22,
+          "examples": [
+            {
+              "wsSrvCode": "66845",
+              "name": "DAPOXETINE (AS HYDROCHLORIDE) 30 mg TABLET ORAL",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "30 mg"
+            },
+            {
+              "wsSrvCode": "66846",
+              "name": "DAPOXETINE (AS HYDROCHLORIDE) 30 mg TABLET ORAL [ALDAPOX]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "30 mg"
+            },
+            {
+              "wsSrvCode": "74828",
+              "name": "DAPOXETINE (AS HYDROCHLORIDE) 30 mg TABLET ORAL [DAPICO]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "30 mg"
+            },
+            {
+              "wsSrvCode": "66847",
+              "name": "DAPOXETINE (AS HYDROCHLORIDE) 30 mg TABLET ORAL [DAPODELAY]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "30 mg"
+            },
+            {
+              "wsSrvCode": "66848",
+              "name": "DAPOXETINE (AS HYDROCHLORIDE) 30 mg TABLET ORAL [DAPODEX]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "30 mg"
+            },
+            {
+              "wsSrvCode": "66849",
+              "name": "DAPOXETINE (AS HYDROCHLORIDE) 30 mg TABLET ORAL [DAPOFORCE]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "30 mg"
+            },
+            {
+              "wsSrvCode": "66850",
+              "name": "DAPOXETINE (AS HYDROCHLORIDE) 30 mg TABLET ORAL [DAPOGIL]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "30 mg"
+            },
+            {
+              "wsSrvCode": "66851",
+              "name": "DAPOXETINE (AS HYDROCHLORIDE) 30 mg TABLET ORAL [DAPOGRA]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "30 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "00931",
+          "row_count": 21,
+          "distinct_signatures": 21,
+          "distinct_norm_names": 21,
+          "examples": [
+            {
+              "wsSrvCode": "62163",
+              "name": "OMEPRAZOLE 20 mg CAPSULE, DELAYED RELEASE PELLETS ORAL",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            },
+            {
+              "wsSrvCode": "62164",
+              "name": "OMEPRAZOLE 20 mg CAPSULE, DELAYED RELEASE PELLETS ORAL [ACTOP]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            },
+            {
+              "wsSrvCode": "62165",
+              "name": "OMEPRAZOLE 20 mg CAPSULE, DELAYED RELEASE PELLETS ORAL [CHEMOZOLE]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            },
+            {
+              "wsSrvCode": "62166",
+              "name": "OMEPRAZOLE 20 mg CAPSULE, DELAYED RELEASE PELLETS ORAL [EXIPRAZOLE]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            },
+            {
+              "wsSrvCode": "62167",
+              "name": "OMEPRAZOLE 20 mg CAPSULE, DELAYED RELEASE PELLETS ORAL [GASTROMEX]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            },
+            {
+              "wsSrvCode": "62168",
+              "name": "OMEPRAZOLE 20 mg CAPSULE, DELAYED RELEASE PELLETS ORAL [MEPRAZON]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            },
+            {
+              "wsSrvCode": "62169",
+              "name": "OMEPRAZOLE 20 mg CAPSULE, DELAYED RELEASE PELLETS ORAL [MERAZOLE]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            },
+            {
+              "wsSrvCode": "62170",
+              "name": "OMEPRAZOLE 20 mg CAPSULE, DELAYED RELEASE PELLETS ORAL [OMEBIOZOLE]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "22428",
+          "row_count": 21,
+          "distinct_signatures": 21,
+          "distinct_norm_names": 21,
+          "examples": [
+            {
+              "wsSrvCode": "66492",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 50 mg TABLET ORAL",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "50 mg"
+            },
+            {
+              "wsSrvCode": "66493",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 50 mg TABLET ORAL [BIOSITAL]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "50 mg"
+            },
+            {
+              "wsSrvCode": "66494",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 50 mg TABLET ORAL [DIABETOSE]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "50 mg"
+            },
+            {
+              "wsSrvCode": "66495",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 50 mg TABLET ORAL [DIAPTIN]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "50 mg"
+            },
+            {
+              "wsSrvCode": "66496",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 50 mg TABLET ORAL [GLIPLESS]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "50 mg"
+            },
+            {
+              "wsSrvCode": "69450",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 50 mg TABLET ORAL [GLYSTA]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "50 mg"
+            },
+            {
+              "wsSrvCode": "71555",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 50 mg TABLET ORAL [JANOREN]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "50 mg"
+            },
+            {
+              "wsSrvCode": "66497",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 50 mg TABLET ORAL [JANUPTIN]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "50 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "01923",
+          "row_count": 20,
+          "distinct_signatures": 20,
+          "distinct_norm_names": 20,
+          "examples": [
+            {
+              "wsSrvCode": "63162",
+              "name": "OMNICIN CAPSULE, EXTENDED RELEASE ORAL 0.4 mg",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "0.4 mg"
+            },
+            {
+              "wsSrvCode": "63158",
+              "name": "TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "0.4 mg"
+            },
+            {
+              "wsSrvCode": "63159",
+              "name": "TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [MAXULOSIN]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "0.4 mg"
+            },
+            {
+              "wsSrvCode": "63160",
+              "name": "TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [MODALUSIN]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "0.4 mg"
+            },
+            {
+              "wsSrvCode": "68769",
+              "name": "TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [OMNICINE]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "0.4 mg"
+            },
+            {
+              "wsSrvCode": "63161",
+              "name": "TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [OMNIC]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "0.4 mg"
+            },
+            {
+              "wsSrvCode": "71688",
+              "name": "TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [OMNILOSE]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "0.4 mg"
+            },
+            {
+              "wsSrvCode": "63163",
+              "name": "TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [PROSTAM]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "0.4 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "16303",
+          "row_count": 20,
+          "distinct_signatures": 20,
+          "distinct_norm_names": 20,
+          "examples": [
+            {
+              "wsSrvCode": "65921",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "100 mg"
+            },
+            {
+              "wsSrvCode": "65922",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [BIOSITAL]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "100 mg"
+            },
+            {
+              "wsSrvCode": "65923",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [DIABETOSE]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "100 mg"
+            },
+            {
+              "wsSrvCode": "65924",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [DIAPTIN]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "100 mg"
+            },
+            {
+              "wsSrvCode": "65925",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [GLIPLESS]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "100 mg"
+            },
+            {
+              "wsSrvCode": "69407",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [GLYSTA]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "100 mg"
+            },
+            {
+              "wsSrvCode": "71554",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [JANOREN]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "100 mg"
+            },
+            {
+              "wsSrvCode": "65926",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [JANUPTIN]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "100 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "17597",
+          "row_count": 20,
+          "distinct_signatures": 20,
+          "distinct_norm_names": 20,
+          "examples": [
+            {
+              "wsSrvCode": "66056",
+              "name": "RIVAROXABAN 10 mg TABLET ORAL",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "70131",
+              "name": "RIVAROXABAN 10 mg TABLET ORAL [ARELETO]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "66057",
+              "name": "RIVAROXABAN 10 mg TABLET ORAL [AXABIN]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "66058",
+              "name": "RIVAROXABAN 10 mg TABLET ORAL [CLOTOVER]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "66059",
+              "name": "RIVAROXABAN 10 mg TABLET ORAL [CLOTOX]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "66060",
+              "name": "RIVAROXABAN 10 mg TABLET ORAL [PREXABAN]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "66061",
+              "name": "RIVAROXABAN 10 mg TABLET ORAL [RIVADAX]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            },
+            {
+              "wsSrvCode": "66062",
+              "name": "RIVAROXABAN 10 mg TABLET ORAL [RIVALBAN]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "10 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "50005",
+          "row_count": 20,
+          "distinct_signatures": 20,
+          "distinct_norm_names": 20,
+          "examples": [
+            {
+              "wsSrvCode": "98635",
+              "name": "RIVADAX TABLET ORAL 15 mg",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "15 mg"
+            },
+            {
+              "wsSrvCode": "98636",
+              "name": "RIVALBAN TABLET ORAL 15 mg",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "15 mg"
+            },
+            {
+              "wsSrvCode": "66656",
+              "name": "RIVAROXABAN 15 mg TABLET ORAL",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "15 mg"
+            },
+            {
+              "wsSrvCode": "70317",
+              "name": "RIVAROXABAN 15 mg TABLET ORAL [ARELETO]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "15 mg"
+            },
+            {
+              "wsSrvCode": "66657",
+              "name": "RIVAROXABAN 15 mg TABLET ORAL [AXABIN]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "15 mg"
+            },
+            {
+              "wsSrvCode": "66658",
+              "name": "RIVAROXABAN 15 mg TABLET ORAL [CLOTOVER]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "15 mg"
+            },
+            {
+              "wsSrvCode": "66659",
+              "name": "RIVAROXABAN 15 mg TABLET ORAL [CLOTOX]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "15 mg"
+            },
+            {
+              "wsSrvCode": "66660",
+              "name": "RIVAROXABAN 15 mg TABLET ORAL [PREXABAN]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "15 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "15478",
+          "row_count": 20,
+          "distinct_signatures": 19,
+          "distinct_norm_names": 19,
+          "examples": [
+            {
+              "wsSrvCode": "65833",
+              "name": "JANUMIX TABLET ORAL 50 mg/1000 mg",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "1000 mg|50 mg"
+            },
+            {
+              "wsSrvCode": "65834",
+              "name": "METGLIPT TABLET ORAL 50 mg/1000 mg",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "1000 mg|50 mg"
+            },
+            {
+              "wsSrvCode": "65835",
+              "name": "METJAN TABLET ORAL 50 mg/1000 mg",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "1000 mg|50 mg"
+            },
+            {
+              "wsSrvCode": "65832",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/1000 mg TABLET ORAL",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "1000 mg|50 mg"
+            },
+            {
+              "wsSrvCode": "69399",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/1000 mg TABLET ORAL [DICEMIA]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "1000 mg|50 mg"
+            },
+            {
+              "wsSrvCode": "73341",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/1000 mg TABLET ORAL [JANODUO]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "1000 mg|50 mg"
+            },
+            {
+              "wsSrvCode": "70110",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/1000 mg TABLET ORAL [JANUMET]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "1000 mg|50 mg"
+            },
+            {
+              "wsSrvCode": "68222",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/1000 mg TABLET ORAL [JANUMIX]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "1000 mg|50 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "05966",
+          "row_count": 19,
+          "distinct_signatures": 19,
+          "distinct_norm_names": 19,
+          "examples": [
+            {
+              "wsSrvCode": "64283",
+              "name": "AGRIPPAL VACCINE INJECTION PARENTERAL 1 {dose}",
+              "forms": "INJECTION",
+              "routes": "PARENTERAL",
+              "strengths": ""
+            },
+            {
+              "wsSrvCode": "64284",
+              "name": "FLUAD VACCINE INJECTION PARENTERAL 1 {dose}",
+              "forms": "INJECTION",
+              "routes": "PARENTERAL",
+              "strengths": ""
+            },
+            {
+              "wsSrvCode": "64285",
+              "name": "GC FLU QUADRIVALENT VACCINE INJECTION PARENTERAL 1 {dose}",
+              "forms": "INJECTION",
+              "routes": "PARENTERAL",
+              "strengths": ""
+            },
+            {
+              "wsSrvCode": "64286",
+              "name": "GC FLU VACCINE INJECTION PARENTERAL 1 {dose}",
+              "forms": "INJECTION",
+              "routes": "PARENTERAL",
+              "strengths": ""
+            },
+            {
+              "wsSrvCode": "64287",
+              "name": "GRIPPOL PLUS VACCINE INJECTION PARENTERAL 1 {dose}",
+              "forms": "INJECTION",
+              "routes": "PARENTERAL",
+              "strengths": ""
+            },
+            {
+              "wsSrvCode": "64282",
+              "name": "HEMOPHILUS INFLUENZAE TYPE B VACCINE INJECTION PARENTERAL 1 {dose}",
+              "forms": "INJECTION",
+              "routes": "PARENTERAL",
+              "strengths": ""
+            },
+            {
+              "wsSrvCode": "68536",
+              "name": "INFLUENZA VACCINE, INACTIVATED, TRIVALENT 1 {dose} INJECTION PARENTERAL",
+              "forms": "INJECTION",
+              "routes": "PARENTERAL",
+              "strengths": ""
+            },
+            {
+              "wsSrvCode": "68540",
+              "name": "INFLUENZA VACCINE, INACTIVATED, TRIVALENT 1 {dose} INJECTION PARENTERAL [AGRIPPAL VACCINE]",
+              "forms": "INJECTION",
+              "routes": "PARENTERAL",
+              "strengths": ""
+            }
+          ]
+        },
+        {
+          "gSrvCode": "13974",
+          "row_count": 19,
+          "distinct_signatures": 19,
+          "distinct_norm_names": 19,
+          "examples": [
+            {
+              "wsSrvCode": "65725",
+              "name": "ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "40 mg"
+            },
+            {
+              "wsSrvCode": "65726",
+              "name": "ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [BESTPRAZOLE]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "40 mg"
+            },
+            {
+              "wsSrvCode": "65727",
+              "name": "ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [EMOZUL]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "40 mg"
+            },
+            {
+              "wsSrvCode": "71444",
+              "name": "ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [ES OMPICARE]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "40 mg"
+            },
+            {
+              "wsSrvCode": "74613",
+              "name": "ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [ESACINA]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "40 mg"
+            },
+            {
+              "wsSrvCode": "65728",
+              "name": "ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [ESO-CAP]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "40 mg"
+            },
+            {
+              "wsSrvCode": "65729",
+              "name": "ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [ESOMAN]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "40 mg"
+            },
+            {
+              "wsSrvCode": "72339",
+              "name": "ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [ESOMEPRAKIM]",
+              "forms": "CAPSULE",
+              "routes": "ORAL",
+              "strengths": "40 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "22429",
+          "row_count": 19,
+          "distinct_signatures": 19,
+          "distinct_norm_names": 19,
+          "examples": [
+            {
+              "wsSrvCode": "66510",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "25 mg"
+            },
+            {
+              "wsSrvCode": "66511",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [BIOSITAL]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "25 mg"
+            },
+            {
+              "wsSrvCode": "66512",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [DIABETOSE]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "25 mg"
+            },
+            {
+              "wsSrvCode": "66513",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [GLIPLESS]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "25 mg"
+            },
+            {
+              "wsSrvCode": "69451",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [GLYSTA]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "25 mg"
+            },
+            {
+              "wsSrvCode": "66514",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [JANUPTIN]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "25 mg"
+            },
+            {
+              "wsSrvCode": "66515",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [JANUSAD]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "25 mg"
+            },
+            {
+              "wsSrvCode": "66516",
+              "name": "SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [JANUVEX]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "25 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "22856",
+          "row_count": 19,
+          "distinct_signatures": 19,
+          "distinct_norm_names": 19,
+          "examples": [
+            {
+              "wsSrvCode": "66546",
+              "name": "RIVAROXABAN 20 mg TABLET ORAL",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            },
+            {
+              "wsSrvCode": "70192",
+              "name": "RIVAROXABAN 20 mg TABLET ORAL [ARELETO]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            },
+            {
+              "wsSrvCode": "66547",
+              "name": "RIVAROXABAN 20 mg TABLET ORAL [AXABIN]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            },
+            {
+              "wsSrvCode": "66548",
+              "name": "RIVAROXABAN 20 mg TABLET ORAL [CLOTOVER]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            },
+            {
+              "wsSrvCode": "66549",
+              "name": "RIVAROXABAN 20 mg TABLET ORAL [CLOTOX]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            },
+            {
+              "wsSrvCode": "66550",
+              "name": "RIVAROXABAN 20 mg TABLET ORAL [PREXABAN]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            },
+            {
+              "wsSrvCode": "66551",
+              "name": "RIVAROXABAN 20 mg TABLET ORAL [RIVADAX]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            },
+            {
+              "wsSrvCode": "69453",
+              "name": "RIVAROXABAN 20 mg TABLET ORAL [RIVALTO]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "20 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "51883",
+          "row_count": 19,
+          "distinct_signatures": 19,
+          "distinct_norm_names": 19,
+          "examples": [
+            {
+              "wsSrvCode": "60302",
+              "name": "LINAGLIPTIN 5 mg TABLET ORAL",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "5 mg"
+            },
+            {
+              "wsSrvCode": "69485",
+              "name": "LINAGLIPTIN 5 mg TABLET ORAL [DIAJENIX]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "5 mg"
+            },
+            {
+              "wsSrvCode": "71487",
+              "name": "LINAGLIPTIN 5 mg TABLET ORAL [DIPETA]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "5 mg"
+            },
+            {
+              "wsSrvCode": "68832",
+              "name": "LINAGLIPTIN 5 mg TABLET ORAL [GLIPTINO]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "5 mg"
+            },
+            {
+              "wsSrvCode": "70353",
+              "name": "LINAGLIPTIN 5 mg TABLET ORAL [JABTIN]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "5 mg"
+            },
+            {
+              "wsSrvCode": "74603",
+              "name": "LINAGLIPTIN 5 mg TABLET ORAL [JARIGLU]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "5 mg"
+            },
+            {
+              "wsSrvCode": "72492",
+              "name": "LINAGLIPTIN 5 mg TABLET ORAL [LAGIPTA]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "5 mg"
+            },
+            {
+              "wsSrvCode": "70840",
+              "name": "LINAGLIPTIN 5 mg TABLET ORAL [LENAKIM]",
+              "forms": "TABLET",
+              "routes": "ORAL",
+              "strengths": "5 mg"
+            }
+          ]
+        },
+        {
+          "gSrvCode": "00027",
+          "row_count": 20,
+          "distinct_signatures": 18,
+          "distinct_norm_names": 18,
+          "examples": [
+            {
+              "wsSrvCode": "73528",
+              "name": "ALBUMIN (HUMAN) 0.2/1 50 mL INJECTION, SOLUTION PARENTERAL [ALBUCEL]",
+              "forms": "INJECTION|SOLUTION",
+              "routes": "PARENTERAL",
+              "strengths": "50 mL"
+            },
+            {
+              "wsSrvCode": "60052",
+              "name": "ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL",
+              "forms": "INJECTION|SOLUTION",
+              "routes": "PARENTERAL",
+              "strengths": "50 mL"
+            },
+            {
+              "wsSrvCode": "70224",
+              "name": "ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL [ALBINUX]",
+              "forms": "INJECTION|SOLUTION",
+              "routes": "PARENTERAL",
+              "strengths": "50 mL"
+            },
+            {
+              "wsSrvCode": "60053",
+              "name": "ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL [ALBIOMIN]",
+              "forms": "INJECTION|SOLUTION",
+              "routes": "PARENTERAL",
+              "strengths": "50 mL"
+            },
+            {
+              "wsSrvCode": "72486",
+              "name": "ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL [ALBUCEL]",
+              "forms": "INJECTION|SOLUTION",
+              "routes": "PARENTERAL",
+              "strengths": "50 mL"
+            },
+            {
+              "wsSrvCode": "73395",
+              "name": "ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL [ALBUJINE]",
+              "forms": "INJECTION|SOLUTION",
+              "routes": "PARENTERAL",
+              "strengths": "50 mL"
+            },
+            {
+              "wsSrvCode": "60054",
+              "name": "ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL [ALBUMAN]",
+              "forms": "INJECTION|SOLUTION",
+              "routes": "PARENTERAL",
+              "strengths": "50 mL"
+            },
+            {
+              "wsSrvCode": "74449",
+              "name": "ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL [ALBUMEON]",
+              "forms": "INJECTION|SOLUTION",
+              "routes": "PARENTERAL",
+              "strengths": "50 mL"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "pdf_registry": {
+    "path": "/home/mobius/drug_dupp/claude/26.pdf",
+    "parsed": true,
+    "rows": 8132,
+    "header_detected": [
+      "تکرش مان",
+      "یراجت مان",
+      "کیرنژ مان",
+      "کیرنژ دک",
+      "IRC"
+    ],
+    "columns_detected": [
+      "maker",
+      "trade_name",
+      "generic_name",
+      "generic_code",
+      "irc"
+    ],
+    "excel_error_rows": 28,
+    "excel_error_examples": [
+      {
+        "page": 25,
+        "maker": "دام نازاسوراد",
+        "trade_name": "Folic Acid 1",
+        "generic_name": "#REF!",
+        "generic_code": "562",
+        "irc": ""
+      },
+      {
+        "page": 55,
+        "maker": "یمیشویب رتخاب",
+        "trade_name": "Biosuit",
+        "generic_name": "#REF!",
+        "generic_code": "1540",
+        "irc": ""
+      },
+      {
+        "page": 59,
+        "maker": "رتسگ بای افش",
+        "trade_name": "ORLEPT LA 500MG ER TABLET",
+        "generic_name": "#REF!",
+        "generic_code": "1871",
+        "irc": ""
+      },
+      {
+        "page": 66,
+        "maker": "داپ نیهب ییوراد",
+        "trade_name": "Amzoate 2g/10 ml",
+        "generic_name": "#REF!",
+        "generic_code": "1934",
+        "irc": ""
+      },
+      {
+        "page": 66,
+        "maker": "داپ نیهب ییوراد",
+        "trade_name": "Amzoate 2g/10 ml",
+        "generic_name": "#REF!",
+        "generic_code": "1934",
+        "irc": ""
+      },
+      {
+        "page": 71,
+        "maker": "وراد ناریا",
+        "trade_name": "Vitamin B Complex",
+        "generic_name": "#REF!",
+        "generic_code": "2101",
+        "irc": ""
+      },
+      {
+        "page": 71,
+        "maker": "یدیبع رتکد یزاسوراد",
+        "trade_name": "ferro Fort Gyn",
+        "generic_name": "#REF!",
+        "generic_code": "2101",
+        "irc": ""
+      },
+      {
+        "page": 102,
+        "maker": "هوسا یزاسوراد",
+        "trade_name": "SUNITENT® 50MG CAP",
+        "generic_name": "#REF!",
+        "generic_code": "7804",
+        "irc": ""
+      },
+      {
+        "page": 108,
+        "maker": "ناحیروبا یزاسوراد",
+        "trade_name": "Eplerenone 25",
+        "generic_name": "#REF!",
+        "generic_code": "9626",
+        "irc": ""
+      },
+      {
+        "page": 108,
+        "maker": "ناحیروبا یزاسوراد",
+        "trade_name": "Eplerenone 50",
+        "generic_name": "#REF!",
+        "generic_code": "9644",
+        "irc": ""
+      },
+      {
+        "page": 109,
+        "maker": "هوسا یزاسوراد",
+        "trade_name": "SUNITENT® 25MG CAP",
+        "generic_name": "#REF!",
+        "generic_code": "9753",
+        "irc": ""
+      },
+      {
+        "page": 109,
+        "maker": "هوسا یزاسوراد",
+        "trade_name": "SUNITENT® 12.5MG CAP",
+        "generic_name": "#REF!",
+        "generic_code": "9988",
+        "irc": ""
+      },
+      {
+        "page": 111,
+        "maker": "یباراف یزاس وراد",
+        "trade_name": "faralex (for day) tablet",
+        "generic_name": "#REF!",
+        "generic_code": "11045",
+        "irc": ""
+      },
+      {
+        "page": 112,
+        "maker": "یمیشویب رتخاب",
+        "trade_name": "Tenobiovir Plus 200/300",
+        "generic_name": "#REF!",
+        "generic_code": "11460",
+        "irc": ""
+      },
+      {
+        "page": 119,
+        "maker": "وراد نیوا",
+        "trade_name": "Berinin P",
+        "generic_name": "#REF!",
+        "generic_code": "15891",
+        "irc": ""
+      },
+      {
+        "page": 119,
+        "maker": "وراد نیوا",
+        "trade_name": "Berinin P",
+        "generic_name": "#REF!",
+        "generic_code": "15891",
+        "irc": ""
+      },
+      {
+        "page": 120,
+        "maker": "وراد نیژور",
+        "trade_name": "THYROGEN 1.1 MG",
+        "generic_name": "#REF!",
+        "generic_code": "16153",
+        "irc": ""
+      },
+      {
+        "page": 121,
+        "maker": "هوسا یزاس وراد",
+        "trade_name": "RETELIES® 10.4U VIAL",
+        "generic_name": "#REF!",
+        "generic_code": "16665",
+        "irc": ""
+      },
+      {
+        "page": 122,
+        "maker": "ناحیروبا یزاسوراد",
+        "trade_name": "Rivaroxaban 10",
+        "generic_name": "#REF!",
+        "generic_code": "17597",
+        "irc": ""
+      },
+      {
+        "page": 130,
+        "maker": "وراد نیژور",
+        "trade_name": "Aubagio 14mg",
+        "generic_name": "#REF!",
+        "generic_code": "22698",
+        "irc": ""
+      }
+    ],
+    "null_or_empty_generic_code": 0,
+    "null_or_empty_generic_name": 28,
+    "generic_code_multi_signature": {
+      "groups_total": 2079,
+      "groups_multi_signature": 381,
+      "top_examples": [
+        {
+          "generic_code": "2419",
+          "row_count": 11,
+          "distinct_signature_count": 6,
+          "forms": [
+            "POWDER",
+            "SUSPENSION"
+          ],
+          "routes": [
+            "ORAL"
+          ],
+          "strengths": [
+            "1 mL",
+            "100 mL",
+            "100 mg",
+            "20 mg",
+            "200 mg",
+            "5 mL",
+            "50 mL"
+          ],
+          "packs": [
+            "1 mL",
+            "100 mL",
+            "5 mL",
+            "50 mL"
+          ],
+          "examples": [
+            {
+              "trade_name": "LOPRAX 100 MG/5 ML-100ML S",
+              "generic_name": "HCEELFFI XLIIFMEE 2 P YOEWARDSER, FOR SUSPENSION ORAL 100 mg/5 mL 100 mL",
+              "irc": "",
+              "page": 25
+            },
+            {
+              "trade_name": "CEFIXAN 100MG/5ML 100ML",
+              "generic_name": "CEFIXIME POWDER, FOR SUSPENSION ORAL 100 mg/5 mL 100 mL",
+              "irc": "",
+              "page": 77
+            },
+            {
+              "trade_name": "ZAXIME 100MG/5ML",
+              "generic_name": "CEFIXIME POWDER, FOR SUSPENSION ORAL 100 mg/5 mL 100 mL",
+              "irc": "",
+              "page": 77
+            },
+            {
+              "trade_name": "CEFIXIME 100 MG/5 ML 100 ML",
+              "generic_name": "CEFIXIME POWDER, FOR SUSPENSION ORAL 100 mg/5 mL 100 mL",
+              "irc": "",
+              "page": 77
+            },
+            {
+              "trade_name": "IRAPRAX 100 MG/ 5ML- 100ML",
+              "generic_name": "CEFIXIME POWDER, FOR SUSPENSION ORAL 100 mg/5 mL 100 mL",
+              "irc": "",
+              "page": 77
+            },
+            {
+              "trade_name": "CEFIXIME 100MG/5ML 100ML",
+              "generic_name": "CEFIXIME POWDER, FOR SUSPENSION ORAL 100 mg/5 mL 100 mL",
+              "irc": "",
+              "page": 77
+            }
+          ]
+        },
+        {
+          "generic_code": "5951",
+          "row_count": 25,
+          "distinct_signature_count": 5,
+          "forms": [
+            "CAPSULE",
+            "TABLET"
+          ],
+          "routes": [
+            "ORAL"
+          ],
+          "strengths": [
+            "10 mg",
+            "2 mg",
+            "25 mg",
+            "325 mg",
+            "4 mg",
+            "5 mg",
+            "500 mg",
+            "650 mg"
+          ],
+          "packs": [],
+          "examples": [
+            {
+              "trade_name": "EXACOLD SHELF LIFE 4 YEARS",
+              "generic_name": "ADULT COLD PREPARATION (4) TABLET ORAL 325 mg/5 mg/2 mg",
+              "irc": "",
+              "page": 10
+            },
+            {
+              "trade_name": "Night Cold",
+              "generic_name": "ADULT COLD PREPARATION-4 TAB",
+              "irc": "",
+              "page": 89
+            },
+            {
+              "trade_name": "COLD STOP RAZAK® TAB",
+              "generic_name": "ADULT COLD PREPARATION-4 TAB",
+              "irc": "",
+              "page": 89
+            },
+            {
+              "trade_name": "NIGHT COLD 500/5/25 MG",
+              "generic_name": "ADULT COLD PREPARATIONS(4-1) TABLET ORAL 500 mg/5 mg/25 mg",
+              "irc": "",
+              "page": 89
+            },
+            {
+              "trade_name": "RAHAMOON NO 100",
+              "generic_name": "ADULT COLD PREPARATIONS(4-1) TABLET ORAL 500 mg/5 mg/25 mg",
+              "irc": "",
+              "page": 89
+            },
+            {
+              "trade_name": "MINOO ADULT COLD 500/5/25",
+              "generic_name": "MAGD ULT COLD PREPARATIONS(4-1) TABLET ORAL 500 mg/5 mg/25 mg",
+              "irc": "",
+              "page": 89
+            }
+          ]
+        },
+        {
+          "generic_code": "728",
+          "row_count": 18,
+          "distinct_signature_count": 5,
+          "forms": [
+            "SYRUP"
+          ],
+          "routes": [
+            "ORAL"
+          ],
+          "strengths": [
+            "1 mg",
+            "100 mL",
+            "120 mL",
+            "5mL",
+            "60 mL"
+          ],
+          "packs": [
+            "100 mL",
+            "120 mL",
+            "5mL",
+            "60 mL"
+          ],
+          "examples": [
+            {
+              "trade_name": "KETOTIFEN FUMARATE 1MG/5M",
+              "generic_name": "LK ETOTIFEN SYRUP ORAL 1 mg/5mL 60 mL",
+              "irc": "",
+              "page": 31
+            },
+            {
+              "trade_name": "KETOTIFEN-EMAD 1MG/5ML 12",
+              "generic_name": "0K METLO CTHIFAENNG SEY TRHUEP MOARANLU 1F AmCgT/U5RmINL G12 S0IT mEL",
+              "irc": "",
+              "page": 31
+            },
+            {
+              "trade_name": "KETOTIFEN-ALHAVI 1MG/5ML",
+              "generic_name": "KETOTIFEN SYRUP ORAL 1 mg/5mL 120 mL",
+              "irc": "",
+              "page": 31
+            },
+            {
+              "trade_name": "KETOTIFEN 1MG/5ML 120ML",
+              "generic_name": "KETOTIFEN SYRUP ORAL 1 mg/5mL 120 mL",
+              "irc": "",
+              "page": 31
+            },
+            {
+              "trade_name": "KOTAMEX 1MG/5ML",
+              "generic_name": "KETOTIFEN SYRUP ORAL 1 mg/5mL 120 mL",
+              "irc": "",
+              "page": 31
+            },
+            {
+              "trade_name": "KETOTIFEN-HAKIM 1MG/5ML 1",
+              "generic_name": "2K0E MTOL TNIEFWEN F SOYRRMUPU OLARTAILO 1N mg/5mL 120 mL",
+              "irc": "",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "generic_code": "4",
+          "row_count": 15,
+          "distinct_signature_count": 5,
+          "forms": [
+            "SOLUTION"
+          ],
+          "routes": [
+            "ORAL"
+          ],
+          "strengths": [
+            "0L",
+            "120 mL",
+            "120 mg",
+            "5mL",
+            "60 mL"
+          ],
+          "packs": [
+            "0L",
+            "120 mL",
+            "5mL",
+            "60 mL"
+          ],
+          "examples": [
+            {
+              "trade_name": "CHILDREN CORIZAN PAIN & FEV",
+              "generic_name": "EARC 1E2T0AMMGIN/5OMPHL E 1N2 S0OMLLU 2T IYOENAR OSR SAHLE 1L2F 0L ImFEg/5mL 120 mL",
+              "irc": "",
+              "page": 1
+            },
+            {
+              "trade_name": "CHILDREN CORIZAN PAIN & FEV",
+              "generic_name": "EARC 1E2T0AMMGIN/5OMPHL E 1N2 S0OMLLU ATCIOETNA O HREABLE 1I-2S0T RmAgW/5 GmILV A12U0D mANL-RED SYMRISE",
+              "irc": "",
+              "page": 1
+            },
+            {
+              "trade_name": "ACETAMINOPHEN 120MG/5ML",
+              "generic_name": "6A0CMETLA MINOPHEN SOLUTION ORAL 120 mg/5mL 60 mL",
+              "irc": "",
+              "page": 1
+            },
+            {
+              "trade_name": "ACETAMINOPHEN 120 MG/5ML",
+              "generic_name": "ACETAMINOPHEN SOLUTION ORAL 120 mg/5mL 60 mL",
+              "irc": "",
+              "page": 1
+            },
+            {
+              "trade_name": "ACETAMINOPHEN 120MG/5ML",
+              "generic_name": "6A0C METLAMINOPHEN SOLUTION ORAL 120 mg/5mL 60 mL",
+              "irc": "",
+              "page": 1
+            },
+            {
+              "trade_name": "ACETAMINOPHEN 120MG/5ML",
+              "generic_name": "6A0CMETLA OMRIANNOGPEH FELNA SVOOLRUTION ORAL 120 mg/5mL 60 mL",
+              "irc": "",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "generic_code": "160",
+          "row_count": 13,
+          "distinct_signature_count": 5,
+          "forms": [
+            "OINTMENT"
+          ],
+          "routes": [
+            "PARENTERAL",
+            "TOPICAL"
+          ],
+          "strengths": [
+            "15 g",
+            "500 g"
+          ],
+          "packs": [
+            "15 g",
+            "500 g"
+          ],
+          "examples": [
+            {
+              "trade_name": "BETAMETHASONE BEHSA 0.1%1",
+              "generic_name": "5BGE TTAOMPIECTAHLA SONE OINTMENT TOPICAL 0.1 % 15 g",
+              "irc": "",
+              "page": 8
+            },
+            {
+              "trade_name": "BETAMETHASONE 0.1% -15G -T",
+              "generic_name": "OBPEITCAAML OETINHTAMSOENNTE AOLIUNMTMINEINUTM T OTUPIBCEAL 0.1 % 15 g",
+              "irc": "",
+              "page": 8
+            },
+            {
+              "trade_name": "BETAMETHASONE-NAJO 0.1% 1",
+              "generic_name": "5BGE TAMETHASONE OINTMENT TOPICAL 0.1 % 15 g",
+              "irc": "",
+              "page": 8
+            },
+            {
+              "trade_name": "BETAMETHASONE-EMAD 0.1% 1",
+              "generic_name": "5B EGT TAOMPEITCHAAL SONE OINTMENT TOPICAL 0.1 % 15 g",
+              "irc": "",
+              "page": 8
+            },
+            {
+              "trade_name": "BETAMETHASONE-GILARANCO 0",
+              "generic_name": ".B1E%TA-TMOEPTICHAALS O15N GE ROAINMT MENT TOPICAL 0.1 % 15 g",
+              "irc": "",
+              "page": 8
+            },
+            {
+              "trade_name": "BETAMETHASONE 0.1% 15G TO",
+              "generic_name": "PBICEATAL METHASONE OINTMENT TOPICAL 0.1 % 15 g",
+              "irc": "",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "generic_code": "4989",
+          "row_count": 11,
+          "distinct_signature_count": 5,
+          "forms": [
+            "POWDER",
+            "SUSPENSION"
+          ],
+          "routes": [
+            "ORAL"
+          ],
+          "strengths": [
+            "15 mL",
+            "200 mg",
+            "22.5 mL",
+            "30 mL",
+            "5mL"
+          ],
+          "packs": [
+            "15 mL",
+            "22.5 mL",
+            "30 mL",
+            "5mL"
+          ],
+          "examples": [
+            {
+              "trade_name": "ZIMEXIR 200 MG/5ML 30ML SH",
+              "generic_name": "EALFZ ILTIHFER-O2M YEYACRINS POWDER, FOR SUSPENSION ORAL 200 mg/5mL 30 mL",
+              "irc": "",
+              "page": 11
+            },
+            {
+              "trade_name": "ZITHROMAX 200MG/5ML BOTTL",
+              "generic_name": "EA Z1I5T HMRLOMYCIN POWDER, FOR SUSPENSION ORAL 200 mg/5mL 15 mL",
+              "irc": "",
+              "page": 84
+            },
+            {
+              "trade_name": "AZIX 200MG/5ML 15ML",
+              "generic_name": "AZITHROMYCIN POWDER, FOR SUSPENSION ORAL 200 mg/5mL 15 mL",
+              "irc": "",
+              "page": 84
+            },
+            {
+              "trade_name": "AZITHROMYCIN 200MG/5ML-15",
+              "generic_name": "AMZLIT HROMYCIN POWDER, FOR SUSPENSION ORAL 200 mg/5mL 15 mL",
+              "irc": "",
+              "page": 84
+            },
+            {
+              "trade_name": "ZITHROCHEM® 200MG/5ML 30",
+              "generic_name": "MALZ SITUHSRPO MYCIN POWDER, FOR SUSPENSION ORAL 200 mg/5mL 15 mL",
+              "irc": "",
+              "page": 84
+            },
+            {
+              "trade_name": "ZITHROCHEM® 200MG/5ML 15",
+              "generic_name": "MALZ SITUHSRPO MYCIN POWDER, FOR SUSPENSION ORAL 200 mg/5mL 15 mL",
+              "irc": "",
+              "page": 84
+            }
+          ]
+        },
+        {
+          "generic_code": "7",
+          "row_count": 19,
+          "distinct_signature_count": 4,
+          "forms": [
+            "CAPSULE",
+            "TABLET"
+          ],
+          "routes": [
+            "ORAL"
+          ],
+          "strengths": [
+            "325 mg"
+          ],
+          "packs": [],
+          "examples": [
+            {
+              "trade_name": "ACETAMINOPHEN 325 MG",
+              "generic_name": "ACETAMINOPHEN TABLET ORAL 325 mg",
+              "irc": "",
+              "page": 1
+            },
+            {
+              "trade_name": "ACETAMINOPHEN-SHAFA 325 P",
+              "generic_name": "AACCKEATGAIMNGIN 3O0PHEN TABLET ORAL 325 mg",
+              "irc": "",
+              "page": 1
+            },
+            {
+              "trade_name": "ACETAMINOPHEN ARYA 325 BO",
+              "generic_name": "XA OCFE T3A0MINOPHEN TABLET ORAL 325 mg",
+              "irc": "",
+              "page": 1
+            },
+            {
+              "trade_name": "ACETAMINOPHEN 325 SOHA",
+              "generic_name": "ACETAMINOPHEN TABLET ORAL 325 mg",
+              "irc": "",
+              "page": 1
+            },
+            {
+              "trade_name": "ACETAMIN 325 MG 30 TAB",
+              "generic_name": "ACETAMINOPHEN TABLET ORAL 325 mg",
+              "irc": "",
+              "page": 1
+            },
+            {
+              "trade_name": "ACETAMIN 325MG",
+              "generic_name": "ACETAMINOPHEN TABLET ORAL 325 mg",
+              "irc": "",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "generic_code": "2043",
+          "row_count": 16,
+          "distinct_signature_count": 4,
+          "forms": [
+            "INJECTION"
+          ],
+          "routes": [
+            "PARENTERAL"
+          ],
+          "strengths": [
+            "0.4 mL",
+            "1 mL",
+            "100 mg",
+            "1mL",
+            "40 mg"
+          ],
+          "packs": [
+            "0.4 mL",
+            "1 mL",
+            "1mL"
+          ],
+          "examples": [
+            {
+              "trade_name": "ENOXIR 4000 IU/0.4 ML PRE-FIL",
+              "generic_name": "LEENDO SXYARPINAGRIEN S SHOELDFI ULIMFE I-N2J YEECATRIOSN PARENTERAL 100 mg/1mL 0.4 mL",
+              "irc": "",
+              "page": 48
+            },
+            {
+              "trade_name": "ROLEXAN 4000 BOX OF 10",
+              "generic_name": "ENOXAPARIN SODIUM INJECTION PARENTERAL 40 mg/1mL 1 mL",
+              "irc": "",
+              "page": 69
+            },
+            {
+              "trade_name": "ROLEXAN 4000 BOX OF 2",
+              "generic_name": "ENOXAPARIN SODIUM INJECTION PARENTERAL 40 mg/1mL 1 mL",
+              "irc": "",
+              "page": 69
+            },
+            {
+              "trade_name": "ENOXAPARIN SODIUM (CASPIA",
+              "generic_name": "NE) N1O00XMAPGA/RMINL( 4SO00D0IUU)M0. I4NMJELC ATMIOPN PARENTERAL 40 mg/1mL 1 mL",
+              "irc": "",
+              "page": 69
+            },
+            {
+              "trade_name": "NOXPRIN 40MG/0.4ML",
+              "generic_name": "ENOXAPARIN SODIUM INJECTION PARENTERAL 100 mg/1mL 0.4 mL",
+              "irc": "",
+              "page": 69
+            },
+            {
+              "trade_name": "ENOXAPARIN 4000IU",
+              "generic_name": "ENOXAPARIN SODIUM INJECTION PARENTERAL 100 mg/1mL 0.4 mL",
+              "irc": "",
+              "page": 69
+            }
+          ]
+        },
+        {
+          "generic_code": "2292",
+          "row_count": 16,
+          "distinct_signature_count": 4,
+          "forms": [
+            "INJECTION"
+          ],
+          "routes": [
+            "PARENTERAL"
+          ],
+          "strengths": [
+            "0.6 mL",
+            "1 mL",
+            "100 mg",
+            "1mL"
+          ],
+          "packs": [
+            "0.6 mL",
+            "1 mL",
+            "1mL"
+          ],
+          "examples": [
+            {
+              "trade_name": "ENOXIR 6000 IU/0.6 ML PRE-FIL",
+              "generic_name": "LEENDO SXYARPINAGRIEN S SHOELDFI ULIMFE I-N2J YEECATRIOSN PARENTERAL 100 mg/1mL 0.6 mL",
+              "irc": "",
+              "page": 48
+            },
+            {
+              "trade_name": "ENOXAPARIN SODIUM (CASPIA",
+              "generic_name": "NE) N1O00XMAPGA/RMINL( 6SO00D0IUU)M0. I6NMJELC ATMIOPN PARENTERAL 6000 [iU] 1 mL",
+              "irc": "",
+              "page": 74
+            },
+            {
+              "trade_name": "CLEXAPARIN 6000 PRE-FILLED S",
+              "generic_name": "YERNINOGX APARIN SODIUM INJECTION PARENTERAL 6000 [iU] 1 mL",
+              "irc": "",
+              "page": 74
+            },
+            {
+              "trade_name": "ROLEXAN 6000 BOX OF 10",
+              "generic_name": "ENOXAPARIN SODIUM INJECTION PARENTERAL 100 mg/1mL 0.6 mL",
+              "irc": "",
+              "page": 74
+            },
+            {
+              "trade_name": "ENOXARIN 6000 (CG )-2",
+              "generic_name": "ENOXAPARIN SODIUM INJECTION PARENTERAL 100 mg/1mL 0.6 mL",
+              "irc": "",
+              "page": 74
+            },
+            {
+              "trade_name": "CLEXANE 6000 IU/0.6ML PRE-FI",
+              "generic_name": "LELENDO SXYARPIANRGIEN SODIUM INJECTION PARENTERAL 100 mg/1mL 0.6 mL",
+              "irc": "",
+              "page": 74
+            }
+          ]
+        },
+        {
+          "generic_code": "14254",
+          "row_count": 10,
+          "distinct_signature_count": 4,
+          "forms": [
+            "INJECTION",
+            "SOLUTION"
+          ],
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "strengths": [
+            "10 mg",
+            "100 mL",
+            "1mL"
+          ],
+          "packs": [
+            "100 mL",
+            "1mL"
+          ],
+          "examples": [
+            {
+              "trade_name": "SAMOCETAMOL",
+              "generic_name": "ACETAMINOPHEN INJECTION INTRAVENOUS 10 mg/1mL 100 mL",
+              "irc": "",
+              "page": 117
+            },
+            {
+              "trade_name": "ACETAMINOPHEN 10 MG/ML",
+              "generic_name": "ACETAMINOPHEN INJECTION INTRAVENOUS 10 mg/1mL 100 mL",
+              "irc": "",
+              "page": 117
+            },
+            {
+              "trade_name": "PARACETAMOL-GENERIS 10MG/",
+              "generic_name": "MACLE VTIAAML 1IN0O0 PMHLEN INJECTION INTRAVENOUS 10 mg/1mL 100 mL",
+              "irc": "",
+              "page": 117
+            },
+            {
+              "trade_name": "APOTEL 1GRAM",
+              "generic_name": "ACETAMINOPHEN INJECTION INTRAVENOUS 10 mg/1mL 100 mL",
+              "irc": "",
+              "page": 117
+            },
+            {
+              "trade_name": "PARACETAMOL KABI 10MG/ML",
+              "generic_name": "VAIACEL T1A0M0 IMNLOPHEN INJECTION INTRAVENOUS 10 mg/1mL 100 mL",
+              "irc": "",
+              "page": 117
+            },
+            {
+              "trade_name": "PARACETAMOL B.BRAUN 10MG/",
+              "generic_name": "MACLE 1T0A0MMINL OPLPAHSETNIC I NBOJETCTTLIEON INTRAVENOUS 10 mg/1mL 100 mL",
+              "irc": "",
+              "page": 117
+            }
+          ]
+        },
+        {
+          "generic_code": "2230",
+          "row_count": 10,
+          "distinct_signature_count": 4,
+          "forms": [
+            "CREAM"
+          ],
+          "routes": [
+            "TOPICAL",
+            "VAGINAL"
+          ],
+          "strengths": [
+            "20 g",
+            "50 g"
+          ],
+          "packs": [
+            "20 g",
+            "50 g"
+          ],
+          "examples": [
+            {
+              "trade_name": "CLOTRIMAZOLE (MEDIPHARM)",
+              "generic_name": "2C%L O20TGRI VMAAGZ OCRLEE ACMRE AM TOPICAL 1 %",
+              "irc": "",
+              "page": 72
+            },
+            {
+              "trade_name": "CLO-GYN 2% 50 G VAGINAL",
+              "generic_name": "CLOTRIMAZOLE CREAM VAGINAL 2 % 20 g",
+              "irc": "",
+              "page": 72
+            },
+            {
+              "trade_name": "CLOTRIMAZOLE 2% VAGINAL 50",
+              "generic_name": "CGL SOHTERLIFM LAFZEO 3LE CREAM VAGINAL 2 % 20 g",
+              "irc": "",
+              "page": 73
+            },
+            {
+              "trade_name": "CLOTRIMAZOLE-BEHVAZAN 2%",
+              "generic_name": "2C0LGO VTARIGMINAAZLO SLHE ECLRFE LAIMFE V 2AYGEAINRASL 2 % 20 g",
+              "irc": "",
+              "page": 73
+            },
+            {
+              "trade_name": "CLOTRIMAZOLE BEHSA 2% 20G",
+              "generic_name": "VCALGO TRIMAZOLE CREAM VAGINAL 2 % 20 g",
+              "irc": "",
+              "page": 73
+            },
+            {
+              "trade_name": "CANAZOLE 2% 20G VAGINAL 3 A",
+              "generic_name": "PCPLOLITCRAITMOARZSO/NLEE WCR FEOARMM VUALGAITNIOALN 2 % 20 g",
+              "irc": "",
+              "page": 73
+            }
+          ]
+        },
+        {
+          "generic_code": "1112",
+          "row_count": 9,
+          "distinct_signature_count": 4,
+          "forms": [
+            "SYRUP"
+          ],
+          "routes": [
+            "ORAL"
+          ],
+          "strengths": [
+            "120 mL",
+            "2 mg",
+            "2L",
+            "5mL"
+          ],
+          "packs": [
+            "120 mL",
+            "2L",
+            "5mL"
+          ],
+          "examples": [
+            {
+              "trade_name": "SALBUTAMOL 2MG/5ML 120ML",
+              "generic_name": "SALBUTAMOL SYRUP ORAL 2 mg/5mL 120 mL",
+              "irc": "",
+              "page": 45
+            },
+            {
+              "trade_name": "SALBUTAMOL 2MG/5ML - 120M",
+              "generic_name": "SLA GLLBAUSTSA BMOOTTL LSEYRUP ORAL 2 mg/5mL 120 mL",
+              "irc": "",
+              "page": 45
+            },
+            {
+              "trade_name": "SALBUTAMOL 2MG/5ML 120ML",
+              "generic_name": "SALBUTAMOL SYRUP ORAL 2 mg/5mL 120 mL",
+              "irc": "",
+              "page": 45
+            },
+            {
+              "trade_name": "SALBUTAMOL 2MG/5ML",
+              "generic_name": "SALBUTAMOL SYRUP ORAL 2 mg/5mL 120 mL",
+              "irc": "",
+              "page": 45
+            },
+            {
+              "trade_name": "SALBUTAMOL 2 MG/5 ML 120 M",
+              "generic_name": "LS ALBUTAMOL SYRUP ORAL 2 mg/5mL 120 mL",
+              "irc": "",
+              "page": 45
+            },
+            {
+              "trade_name": "SALBUTAMOL-EMAD 2MG/5ML",
+              "generic_name": "1S2A0LMBUL TCAHMAONGL ES YTRHUEP F OORRAMLU 2L mATgI/O5NmL 120 mL",
+              "irc": "",
+              "page": 45
+            }
+          ]
+        },
+        {
+          "generic_code": "1141",
+          "row_count": 9,
+          "distinct_signature_count": 4,
+          "forms": [
+            "INJECTION",
+            "SOLUTION"
+          ],
+          "routes": [
+            "PARENTERAL"
+          ],
+          "strengths": [
+            "1000 mL"
+          ],
+          "packs": [
+            "1000 mL"
+          ],
+          "examples": [
+            {
+              "trade_name": "SODIUM CHLORIDE 0.9% (SHIRA",
+              "generic_name": "SZO SDERIUUMM )C 1HLL IONRFI DP-EB IONTJETCLET ION, SOLUTION PARENTERAL",
+              "irc": "",
+              "page": 46
+            },
+            {
+              "trade_name": "SODIUM CHLORIDE 0.9% 1000",
+              "generic_name": "MSLO IDRIRUIGMA CTHIOLNO RIDE INJECTION, SOLUTION PARENTERAL",
+              "irc": "",
+              "page": 46
+            },
+            {
+              "trade_name": "SODIUM CHLORIDE 0.9% (SHIRA",
+              "generic_name": "SZO SDERIUUMM )C 1HLL IORRRIIDGEA ITNIOJENC TPI-OBON,T STOLEL UTION PARENTERAL",
+              "irc": "",
+              "page": 46
+            },
+            {
+              "trade_name": "SODIUM CHLORIDE 0.9% (SHIRA",
+              "generic_name": "SZO SDERIUUMM )C 0H.L5OL RIRIDRIEG IANTJEIOCTNI OP-NB,O STOTLLUE TION PARENTERAL",
+              "irc": "",
+              "page": 46
+            },
+            {
+              "trade_name": "SODIUM CHLORIDE 0.9% 1000M",
+              "generic_name": "SLO PDPI-UCOMN CTHALINOERRIDE INJECTION, SOLUTION PARENTERAL 0.9 % 1000 mL",
+              "irc": "",
+              "page": 46
+            },
+            {
+              "trade_name": "SODIUM CHLORIDE 0.9% 1L P-",
+              "generic_name": "BSAOGD IUM CHLORIDE INJECTION, SOLUTION PARENTERAL 0.9 % 1000 mL",
+              "irc": "",
+              "page": 46
+            }
+          ]
+        },
+        {
+          "generic_code": "10188",
+          "row_count": 7,
+          "distinct_signature_count": 4,
+          "forms": [
+            "SOLUTION"
+          ],
+          "routes": [
+            "ORAL"
+          ],
+          "strengths": [
+            "120 mL",
+            "200 mL",
+            "240 mL",
+            "300 mL",
+            "5mL",
+            "75 mg"
+          ],
+          "packs": [
+            "120 mL",
+            "200 mL",
+            "240 mL",
+            "300 mL",
+            "5mL"
+          ],
+          "examples": [
+            {
+              "trade_name": "RANITIDINE (ORBIS UK) 75MG/5",
+              "generic_name": "MRALN 1I5T0IDMINL ES YSROULPU TION ORAL 75 mg/5mL 300 mL",
+              "irc": "",
+              "page": 110
+            },
+            {
+              "trade_name": "RANITIDINE 75MG/5ML 120ML",
+              "generic_name": "RANITIDINE SOLUTION ORAL 75 mg/5mL 120 mL",
+              "irc": "",
+              "page": 110
+            },
+            {
+              "trade_name": "RANITAC",
+              "generic_name": "RANITIDINE SOLUTION ORAL 75 mg/5mL 120 mL",
+              "irc": "",
+              "page": 110
+            },
+            {
+              "trade_name": "RANITIDINE 75MG/5M",
+              "generic_name": "RANITIDINE SOLUTION ORAL 75 mg/5mL 200 mL",
+              "irc": "",
+              "page": 110
+            },
+            {
+              "trade_name": "RANITIDINE SOHA 75MG/5ML 2",
+              "generic_name": "4R0AMNLIT OIDRIANLE SOLUTION ORAL 75 mg/5mL 240 mL",
+              "irc": "",
+              "page": 110
+            },
+            {
+              "trade_name": "RANITIDINE 75MG/5ML-240ML",
+              "generic_name": "RANITIDINE SOLUTION ORAL 75 mg/5mL 240 mL",
+              "irc": "",
+              "page": 110
+            }
+          ]
+        },
+        {
+          "generic_code": "410",
+          "row_count": 7,
+          "distinct_signature_count": 4,
+          "forms": [
+            "INJECTION",
+            "SOLUTION"
+          ],
+          "routes": [
+            "INTRAVENOUS",
+            "PARENTERAL"
+          ],
+          "strengths": [
+            "10 g",
+            "100 mL",
+            "1000 mL",
+            "250 mL",
+            "500 mL"
+          ],
+          "packs": [
+            "10 g",
+            "100 mL",
+            "1000 mL",
+            "250 mL",
+            "500 mL"
+          ],
+          "examples": [
+            {
+              "trade_name": "فDEXTROSE 10% INF P-BOTTLE 1",
+              "generic_name": "0D0E0XMTLR OSE INJECTION, SOLUTION INTRAVENOUS 10 % 1000 mL",
+              "irc": "",
+              "page": 19
+            },
+            {
+              "trade_name": "DEXTROSE 10% 1000 ML",
+              "generic_name": "DEXTROSE INJECTION, SOLUTION INTRAVENOUS 10 % 1000 mL",
+              "irc": "",
+              "page": 19
+            },
+            {
+              "trade_name": "فDEXTROSE 10% 1L INF P-BOTTLE",
+              "generic_name": "DEXTROSE INJECTION, SOLUTION INTRAVENOUS 10 % 1000 mL",
+              "irc": "",
+              "page": 19
+            },
+            {
+              "trade_name": "DEXTROSE 10% 250 ML",
+              "generic_name": "DEXTROSE INJECTION, SOLUTION PARENTERAL 10 g/100 mL 250 mL",
+              "irc": "",
+              "page": 19
+            },
+            {
+              "trade_name": "فDEXTROSE (IPP) 10% 250ML INF",
+              "generic_name": "DP-EBXOTRTTOLSEE INJECTION, SOLUTION PARENTERAL 10 g/100 mL 250 mL",
+              "irc": "",
+              "page": 19
+            },
+            {
+              "trade_name": "DEXTROSE 5% 500ML",
+              "generic_name": "DEXTROSE INJECTION, SOLUTION INTRAVENOUS 5 % 500 mL",
+              "irc": "",
+              "page": 19
+            }
+          ]
+        },
+        {
+          "generic_code": "6599",
+          "row_count": 7,
+          "distinct_signature_count": 4,
+          "forms": [
+            "OINTMENT"
+          ],
+          "routes": [
+            "TOPICAL"
+          ],
+          "strengths": [
+            "30 g"
+          ],
+          "packs": [
+            "30 g"
+          ],
+          "examples": [
+            {
+              "trade_name": "MODUPROC 0.1% 30G",
+              "generic_name": "TACROLIMUS OINTMENT TOPICAL 0.1 %",
+              "irc": "",
+              "page": 94
+            },
+            {
+              "trade_name": "PROTOPIC 0.1% TUBE 30 G",
+              "generic_name": "TACROLIMUS OINTMENT TOPICAL 0.1 %",
+              "irc": "",
+              "page": 94
+            },
+            {
+              "trade_name": "PROTOPIC 0.1% TUBE 30 G PERS",
+              "generic_name": "ITAANC/REONLGILMISUHS POAICNKTAMGEENT TOPICAL 0.1 %",
+              "irc": "",
+              "page": 94
+            },
+            {
+              "trade_name": "PROTOPIC 0.1% TUBE 30G",
+              "generic_name": "TACROLIMUS OINTMENT TOPICAL 0.1 % 30 g",
+              "irc": "",
+              "page": 94
+            },
+            {
+              "trade_name": "TACRIL 0.1% 30G TOPICAL USP",
+              "generic_name": "TACROLIMUS OINTMENT TOPICAL 0.1 % 30 g",
+              "irc": "",
+              "page": 94
+            },
+            {
+              "trade_name": "TACRIL 0.1% 30G TOPICAL INHO",
+              "generic_name": "UTASECROLIMUS OINTMENT TOPICAL 0.1 % 30 g",
+              "irc": "",
+              "page": 94
+            }
+          ]
+        },
+        {
+          "generic_code": "1862",
+          "row_count": 6,
+          "distinct_signature_count": 4,
+          "forms": [
+            "GEL"
+          ],
+          "routes": [
+            "TOPICAL"
+          ],
+          "strengths": [
+            "15 g",
+            "3 G"
+          ],
+          "packs": [
+            "15 g",
+            "3 G"
+          ],
+          "examples": [
+            {
+              "trade_name": "CLINDAMYCIN-MEDIPHARM® 1",
+              "generic_name": "%C 1LI5NGD TAOMPY GCEINL GEL TOPICAL 1 % 15 g",
+              "irc": "",
+              "page": 59
+            },
+            {
+              "trade_name": "CLINDAMYCIN-BEHVAZAN 1% 1",
+              "generic_name": "5CGL ITNODPAICMAYLC IN GEL TOPICAL 1 % 15 g",
+              "irc": "",
+              "page": 59
+            },
+            {
+              "trade_name": "CLINDAMYCIN-BEHVAZAN 1% 1",
+              "generic_name": "5CGL ITNODPAICMAYLC NINEW G EFLO TROMPUICLAALT I1O %N 15 g",
+              "irc": "",
+              "page": 59
+            },
+            {
+              "trade_name": "CLINDAMYCIN 1% 15G TOPICAL",
+              "generic_name": "SCHLIENLDF ALIMFEY C5I YNE GAERL TOPICAL 1 % 15 g",
+              "irc": "",
+              "page": 59
+            },
+            {
+              "trade_name": "CLINDAPHARM 1%- 15 GR TOPI",
+              "generic_name": "CCALLI NSHDEALMF YLICFIEN 3 G YEELA TROSPICAL 1 % 15 g",
+              "irc": "",
+              "page": 59
+            },
+            {
+              "trade_name": "CLINDAMYCIN-NAJO 1% 15 G TO",
+              "generic_name": "CPLICINADL AMYCIN GEL TOPICAL 1 % 15 g",
+              "irc": "",
+              "page": 59
+            }
+          ]
+        },
+        {
+          "generic_code": "22333",
+          "row_count": 6,
+          "distinct_signature_count": 4,
+          "forms": [
+            "SPRAY",
+            "SUSPENSION"
+          ],
+          "routes": [
+            "NASAL"
+          ],
+          "strengths": [
+            "14 mL",
+            "20 mL"
+          ],
+          "packs": [
+            "14 mL",
+            "20 mL"
+          ],
+          "examples": [
+            {
+              "trade_name": "Mominex 0.05",
+              "generic_name": "MOMETASONE FUROATE 0.05% 120DOSE NASAL SPRAY",
+              "irc": "",
+              "page": 129
+            },
+            {
+              "trade_name": "NASONEX 0.05% 120 PUFF",
+              "generic_name": "MOMETASONE FUROATE SPRAY, SUSPENSION NASAL 0.05 % 120 {dose}",
+              "irc": "",
+              "page": 129
+            },
+            {
+              "trade_name": "MOMENIX 0.05% 120PUFF NAS",
+              "generic_name": "AML OMETASONE FUROATE SPRAY, SUSPENSION NASAL 0.05 % 120 {dose}",
+              "irc": "",
+              "page": 129
+            },
+            {
+              "trade_name": "MOMETOMEX 0.05% NASAL",
+              "generic_name": "MOMETASONE FUROATE SPRAY, SUSPENSION NASAL 0.05 % 120 {dose}",
+              "irc": "",
+              "page": 129
+            },
+            {
+              "trade_name": "RESTANEX 0.05% 20ML NASAL",
+              "generic_name": "MOMETASONE FUROATE SPRAY, SUSPENSION NASAL 0.05 % 20 mL",
+              "irc": "",
+              "page": 129
+            },
+            {
+              "trade_name": "VIVANELLA 0.05%",
+              "generic_name": "MOMETASONE FUROATE SPRAY, SUSPENSION NASAL 0.05 % 14 mL",
+              "irc": "",
+              "page": 129
+            }
+          ]
+        },
+        {
+          "generic_code": "393",
+          "row_count": 6,
+          "distinct_signature_count": 4,
+          "forms": [
+            "INJECTION",
+            "SOLUTION"
+          ],
+          "routes": [
+            "INTRAVENOUS"
+          ],
+          "strengths": [
+            "500 mL"
+          ],
+          "packs": [
+            "500 mL"
+          ],
+          "examples": [
+            {
+              "trade_name": "DEXTROSE NACL 5% 0.9% (DP) 0",
+              "generic_name": ".D5LE XINTRFO PS-BEO/ NTTALCEL INJECTION, SOLUTION INTRAVENOUS",
+              "irc": "",
+              "page": 18
+            },
+            {
+              "trade_name": "فDEXTROSE NACL 5% 0.9% 0.5L I",
+              "generic_name": "NDFE PX-TBROOTSTEL/E NACL INJECTION, SOLUTION INTRAVENOUS",
+              "irc": "",
+              "page": 18
+            },
+            {
+              "trade_name": "DEXTROSE NACL 5% 0.9% (SHIR",
+              "generic_name": "ADZ ESXETRRUOMS)E /0 .N5AL CINL FIN PJ-EBCOTTIOTLNE, SOLUTION INTRAVENOUS",
+              "irc": "",
+              "page": 18
+            },
+            {
+              "trade_name": "DEXTROSE 5% & SODIUM CHLO",
+              "generic_name": "RDIDEEX T0R.9O%SE 5/0 N0AMCLL PIN-BJOECTTTILOEN , SOLUTION INTRAVENOUS 5 %/0.9 % 500 mL",
+              "irc": "",
+              "page": 18
+            },
+            {
+              "trade_name": "DEXTROSE 5% & SODIUM CHLO",
+              "generic_name": "RDIDEEX T0R.9O%SE 5/0 N0AMCLL INJECTION, SOLUTION INTRAVENOUS 5 %/0.9 % 500 mL",
+              "irc": "",
+              "page": 18
+            },
+            {
+              "trade_name": "فDEXTROSE 5% & SODIUM CHLO",
+              "generic_name": "RDIDEEX T0R.9O%SE P/- NBOACTTL LIEN 5JE0C0TMIOLN , SOLUTION INTRAVENOUS 5 %/0.9 % 500 mL",
+              "irc": "",
+              "page": 18
+            }
+          ]
+        },
+        {
+          "generic_code": "1901",
+          "row_count": 5,
+          "distinct_signature_count": 4,
+          "forms": [
+            "DROPS",
+            "SOLUTION"
+          ],
+          "routes": [
+            "OPHTHALMIC"
+          ],
+          "strengths": [
+            "1mL",
+            "2.5 mL",
+            "5 mL",
+            "5L"
+          ],
+          "packs": [
+            "1mL",
+            "2.5 mL",
+            "5 mL",
+            "5L"
+          ],
+          "examples": [
+            {
+              "trade_name": "LATAPROST 50MCG/1ML 2.5ML",
+              "generic_name": "OLAPTHATNHOAPLMROICS T3 SYOEALURTSI SOHNE/L DF RLIOFPES OPHTHALMIC 50 ug/1mL 2.5 mL",
+              "irc": "",
+              "page": 61
+            },
+            {
+              "trade_name": "XALATAN 50MCG/ML BOTTLE 2.",
+              "generic_name": "5L MATLANOPROST SOLUTION/ DROPS OPHTHALMIC 50 ug/1mL 2.5 mL",
+              "irc": "",
+              "page": 61
+            },
+            {
+              "trade_name": "XALABIOST OPHATHALMIC",
+              "generic_name": "LATANOPROST SOLUTION/ DROPS OPHTHALMIC 50 ug/1mL 2.5 mL",
+              "irc": "",
+              "page": 61
+            },
+            {
+              "trade_name": "LATAPROST 50MCG/1ML 2.5ML",
+              "generic_name": "OLAPTHATNHOAPLMROICS T SOLUTION/ DROPS OPHTHALMIC 50 ug/1mL 2.5 mL",
+              "irc": "",
+              "page": 61
+            },
+            {
+              "trade_name": "LATANOPROST 50 MCG/ML 5 M",
+              "generic_name": "LL OAPTAHNTAOLPMROICS T SOLUTION/ DROPS OPHTHALMIC 50 ug/1mL 5 mL",
+              "irc": "",
+              "page": 61
+            }
+          ]
+        },
+        {
+          "generic_code": "2101",
+          "row_count": 5,
+          "distinct_signature_count": 4,
+          "forms": [
+            "CAPSULE"
+          ],
+          "routes": [
+            "ORAL"
+          ],
+          "strengths": [
+            "500MG"
+          ],
+          "packs": [],
+          "examples": [
+            {
+              "trade_name": "GLOMET® 500MG EXTENDED RE",
+              "generic_name": "LMEAESTEF OTARBMIN HCL 500MG TAB",
+              "irc": "",
+              "page": 71
+            },
+            {
+              "trade_name": "Glucosamine Sulfate-500 mg-CA",
+              "generic_name": "P#SRUELFE!-CAPSULE-ORAL",
+              "irc": "",
+              "page": 71
+            },
+            {
+              "trade_name": "Vitamin B Complex",
+              "generic_name": "#REF!",
+              "irc": "",
+              "page": 71
+            },
+            {
+              "trade_name": "ferro Fort Gyn",
+              "generic_name": "#REF!",
+              "irc": "",
+              "page": 71
+            },
+            {
+              "trade_name": "GLUCOSAMINE SULFATE/CHON",
+              "generic_name": "DGRLOUITCIONS SAUMLIFNAET ES U-5L0F0A/T4E0/C0H MOGN-DCAROPSITUILNE -SCUALPFSAUTLEE C-OAPRSAUL LE ORAL",
+              "irc": "",
+              "page": 71
+            }
+          ]
+        },
+        {
+          "generic_code": "00610730",
+          "row_count": 4,
+          "distinct_signature_count": 4,
+          "forms": [
+            "INJECTION",
+            "POWDER",
+            "SOLUTION"
+          ],
+          "routes": [
+            "PARENTERAL"
+          ],
+          "strengths": [
+            "1L"
+          ],
+          "packs": [
+            "1L"
+          ],
+          "examples": [
+            {
+              "trade_name": "COLISTIMETHATE SODIUM 1000",
+              "generic_name": "0C0O0L IISUT-IEMXIERT HSHAETLEF S LOIFDEI U2M YE IANRJESC-LTIIVOZNO,N P OSOWUDRECRE, FOR SOLUTION PARENTERAL 1e",
+              "irc": "",
+              "page": 37
+            },
+            {
+              "trade_name": "COLISTIMETHATE SODIUM 1000",
+              "generic_name": "0C0O0L IISUT IMETHATE SODIUM INJECTION, POWDER, FOR SOLUTION PARENTERAL 1e",
+              "irc": "",
+              "page": 111
+            },
+            {
+              "trade_name": "COLISTIMETHATE SODIUM HIKM",
+              "generic_name": "CAO 1L,I0S0T0IM,0E0T0H IAUT E SODIUM INJECTION, POWDER, FOR SOLUTION PARENTERAL 1e",
+              "irc": "",
+              "page": 111
+            },
+            {
+              "trade_name": "COLISTIMETHATE SODIUM HIKM",
+              "generic_name": "CAO 1L,I0S0T0IM,0E0T0H IAUT 1E VSOIADLI /U BMO IXNJECTION, POWDER, FOR SOLUTION PARENTERAL 1e",
+              "irc": "",
+              "page": 111
+            }
+          ]
+        },
+        {
+          "generic_code": "1696",
+          "row_count": 4,
+          "distinct_signature_count": 4,
+          "forms": [
+            "LOTION"
+          ],
+          "routes": [
+            "TOPICAL"
+          ],
+          "strengths": [
+            "15 mL",
+            "3 G"
+          ],
+          "packs": [
+            "15 mL",
+            "3 G"
+          ],
+          "examples": [
+            {
+              "trade_name": "TRETINOIN 0.05%-TOPICAL 15M",
+              "generic_name": "TLR ETINOIN LOTION TOPICAL 0.05 % 15 mL",
+              "irc": "",
+              "page": 56
+            },
+            {
+              "trade_name": "TRETINOIN-MEDIPHARM® 0.05",
+              "generic_name": "%T 1R5ETGI NTOOPIN G GELE L TOPICAL 0.05 %",
+              "irc": "",
+              "page": 56
+            },
+            {
+              "trade_name": "TRETINOIN MEDIPHARM 0.05%",
+              "generic_name": "STHREELTFIN LOIFIEN 3 G YEELA TROPICAL 0.05 %",
+              "irc": "",
+              "page": 56
+            },
+            {
+              "trade_name": "TRETINOIN 0.05% -15 G SHELF L",
+              "generic_name": "ITFREE 3TI YNEOAIRNS -GAELLU TMOIPNIICUAML 0 T.U05B E%",
+              "irc": "",
+              "page": 56
+            }
+          ]
+        },
+        {
+          "generic_code": "1911",
+          "row_count": 32,
+          "distinct_signature_count": 3,
+          "forms": [
+            "TABLET"
+          ],
+          "routes": [
+            "ORAL"
+          ],
+          "strengths": [
+            "20 mg"
+          ],
+          "packs": [],
+          "examples": [
+            {
+              "trade_name": "ATORVASTATIN-EXIR® 20MG TA",
+              "generic_name": "BA TORVASTATIN TABLET ORAL 20 mg",
+              "irc": "",
+              "page": 11
+            },
+            {
+              "trade_name": "LIPITOR 20MG",
+              "generic_name": "ATORVASTATIN TABLET ORAL 20 mg",
+              "irc": "",
+              "page": 62
+            },
+            {
+              "trade_name": "دATORVASTATIN 20 MG",
+              "generic_name": "ATORVASTATIN TABLET ORAL 20 mg",
+              "irc": "",
+              "page": 62
+            },
+            {
+              "trade_name": "ATORVASTATIN 20MG TAB",
+              "generic_name": "ATORVASTATIN TABLET ORAL 20 mg",
+              "irc": "",
+              "page": 62
+            },
+            {
+              "trade_name": "ATORVASTATIN 20 MG",
+              "generic_name": "ATORVASTATIN TABLET ORAL 20 mg",
+              "irc": "",
+              "page": 62
+            },
+            {
+              "trade_name": "ATOSTROL 20 (USP)",
+              "generic_name": "ATORVASTATIN TABLET ORAL 20 mg",
+              "irc": "",
+              "page": 62
+            }
+          ]
+        },
+        {
+          "generic_code": "22428",
+          "row_count": 31,
+          "distinct_signature_count": 3,
+          "forms": [
+            "TABLET"
+          ],
+          "routes": [
+            "ORAL"
+          ],
+          "strengths": [
+            "50 mg"
+          ],
+          "packs": [],
+          "examples": [
+            {
+              "trade_name": "DIABETOSE 50 MG TOFIGH DAR",
+              "generic_name": "US I&T AVGIWLIIPTTIN TABLET ORAL 50 mg",
+              "irc": "",
+              "page": 109
+            },
+            {
+              "trade_name": "SITAGLIPTIN 50MG",
+              "generic_name": "SITAGLIPTIN TABLET ORAL 50 mg",
+              "irc": "",
+              "page": 129
+            },
+            {
+              "trade_name": "SITAGLIPTIN 50 MG",
+              "generic_name": "SITAGLIPTIN TABLET ORAL 50 mg",
+              "irc": "",
+              "page": 129
+            },
+            {
+              "trade_name": "ZIPTIN 50 MG HDPE BOTTLE - M",
+              "generic_name": "OSRITEAPGENLIPTIN TABLET ORAL 50 mg",
+              "irc": "",
+              "page": 129
+            },
+            {
+              "trade_name": "SITAGLIPTIN (AVICENNA) 50MG",
+              "generic_name": "TSAITBA GLIPTIN TABLET ORAL 50 mg",
+              "irc": "",
+              "page": 129
+            },
+            {
+              "trade_name": "DIAPTIN 50",
+              "generic_name": "SITAGLIPTIN TABLET ORAL 50 mg",
+              "irc": "",
+              "page": 129
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

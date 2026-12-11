@@ -1,0 +1,8 @@
+# Known prescription combinations / strengths that look supplement-like.
+# One normalized name prefix per line. Blank lines and lines beginning with #
+# are ignored. A matching row is NOT classified as a supplement.
+FOLIC ACID 1 MG TABLET
+FOLIC ACID 5 MG TABLET
+FOLIC ACID 0.5 MG TABLET
+CALCIUM FOLINATE
+LEUCOVORIN

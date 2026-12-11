@@ -1,0 +1,61 @@
+{
+  "by_role": {
+    "child_in_group_with_parent": {
+      "rows": 1104,
+      "informative_share": 0.3867753623188406,
+      "srvBimSw_counts": {
+        "<EMPTY>": 677,
+        "2": 366,
+        "1": 61
+      }
+    },
+    "child_in_group_without_parent": {
+      "rows": 12730,
+      "informative_share": 0.13762765121759624,
+      "srvBimSw_counts": {
+        "<EMPTY>": 10953,
+        "1": 932,
+        "2": 820,
+        "0": 25
+      }
+    },
+    "null_gSrvCode": {
+      "rows": 3175,
+      "informative_share": 0.6834645669291338,
+      "srvBimSw_counts": {
+        "1": 2165,
+        "<EMPTY>": 1005,
+        "2": 5
+      }
+    },
+    "parent_row(ws==g)": {
+      "rows": 42359,
+      "informative_share": 0.7169668783493472,
+      "srvBimSw_counts": {
+        "2": 30264,
+        "<EMPTY>": 11989,
+        "1": 106
+      }
+    }
+  },
+  "children_in_parented_groups": 1104,
+  "pairs_both_informative": 427,
+  "agreement_rate": 0.927400468384075,
+  "confusion": {
+    "child=1|parent=1": 46,
+    "child=1|parent=2": 15,
+    "child=2|parent=1": 16,
+    "child=2|parent=2": 350
+  },
+  "children_empty_with_informative_parent_(fillable)": 668,
+  "fill_value_distribution": {
+    "2": 523,
+    "1": 145
+  },
+  "sibling_unanimity_rate_(groups>=2_informative_children)": 0.9224806201550387,
+  "groups_total": 45752,
+  "groups_with_parent_row": 42359,
+  "decision": "not_supported",
+  "decision_reason": "agreement 0.927 < 0.98 over 427 pairs",
+  "semantic_warning": "Empty srvBimSw/covStatus means 'Tamin did not declare', which is NOT the same as 'covered'. Even when the data test passes, treat inherited values as inferred and confirm the rule with the insurer."
+}

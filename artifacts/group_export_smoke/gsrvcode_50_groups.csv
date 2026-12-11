@@ -1,0 +1,657 @@
+wsSrvCode,gSrvCode,name,srvBimSw,covStatus,group_row_count,group_distinct_signature_count,stratum_label
+00394,00394,"DEXTROSE / ETHANOL 5 %/5 % 1000 mL INJECTION, SOLUTION INTRAVENOUS",2,بدون پوشش,2,1,single_row_or_single_signature
+71039,00394,"DEXTROSE / ETHANOL 5 %/5 % 1000 mL INJECTION, SOLUTION INTRAVENOUS",,خالی (تأمین اعلام نکرده),2,1,single_row_or_single_signature
+01310,01310,WATER 2 mL INJECTION PARENTERAL,2,بدون پوشش,2,1,single_row_or_single_signature
+71940,01310,WATER 2 mL INJECTION PARENTERAL,,خالی (تأمین اعلام نکرده),2,1,single_row_or_single_signature
+62701,01388,AMYL NITRITE 0.3 mL INHALANT RESPIRATORY,,خالی (تأمین اعلام نکرده),2,1,single_row_or_single_signature
+68149,01388,AMYL NITRITE INHALANT RESPIRATORY 0.3 mL 0.3 mL,,خالی (تأمین اعلام نکرده),2,1,single_row_or_single_signature
+01599,01599,MORPHINE SULFATE 10 mg TABLET ORAL,2,بدون پوشش,2,1,single_row_or_single_signature
+71042,01599,MORPHINE SULFATE 10 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),2,1,single_row_or_single_signature
+01637,01637,PHENYTOIN SODIUM 50 mg CAPSULE ORAL,2,بدون پوشش,2,1,single_row_or_single_signature
+71927,01637,PHENYTOIN SODIUM 50 mg CAPSULE ORAL,,خالی (تأمین اعلام نکرده),2,1,single_row_or_single_signature
+02098,02098,SILDENAFIL (AS CITRATE) 25 mg TABLET ORAL,2,بدون پوشش,2,1,single_row_or_single_signature
+70682,02098,SILDENAFIL (AS CITRATE) 25 mg TABLET ORAL,2,بدون پوشش,2,1,single_row_or_single_signature
+02164,02164,"MITOMYCIN 5 mg INJECTION, POWDER, FOR SOLUTION PARENTERAL",2,بدون پوشش,2,1,single_row_or_single_signature
+72182,02164,"MITOMYCIN 5 mg INJECTION, POWDER, FOR SOLUTION PARENTERAL",,خالی (تأمین اعلام نکرده),2,1,single_row_or_single_signature
+07058,07058,HEPATITIS B VIRUS 10 {dose} 5 mL INJECTION PARENTERAL,2,بدون پوشش,2,1,single_row_or_single_signature
+64689,07058,HEPATITIS B VIRUS 10 {dose} 5 mL INJECTION PARENTERAL,,خالی (تأمین اعلام نکرده),2,1,single_row_or_single_signature
+08000,08000,ETHANOL 70% 1 L SOLUTION NOT APPLICABLE,2,بدون پوشش,2,1,single_row_or_single_signature
+64952,08000,ETHANOL 70% 1 L SOLUTION NOT APPLICABLE,,خالی (تأمین اعلام نکرده),2,1,single_row_or_single_signature
+23358,23358,"MEGLUMINE COMPOUND 66 %/10 % INJECTION, SOLUTION PARENTERAL",2,بدون پوشش,2,1,single_row_or_single_signature
+72449,23358,"MEGLUMINE COMPOUND 66 %/10 % INJECTION, SOLUTION PARENTERAL",,خالی (تأمین اعلام نکرده),2,1,single_row_or_single_signature
+00228,00228,"CEFIXIME 50 mg/5 mL 30 mL POWDER, FOR SUSPENSION ORAL",2,بدون پوشش,6,5,low_medium_fanout_2_5
+71627,00228,"CEFIXIME 50 mg/5 mL 30 mL POWDER, FOR SUSPENSION ORAL",,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+71790,00228,"CEFIXIME 50 mg/5 mL 30 mL POWDER, FOR SUSPENSION ORAL [QCEPH-50]",,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+71795,00228,"CEFIXIME 50 mg/5 mL 30 mL POWDER, FOR SUSPENSION ORAL [E-CEF]",,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+71825,00228,"CEFIXIME 50 mg/5 mL 30 mL POWDER, FOR SUSPENSION ORAL [OMNATAX]",,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+71826,00228,"CEFIXIME 50 mg/5 mL 30 mL POWDER, FOR SUSPENSION ORAL [SAFEXIM]",,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+65264,09801,VALSARTAN 40 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+65265,09801,VALSARTAN 40 mg TABLET ORAL [ADOVAN],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+65266,09801,VALSARTAN 40 mg TABLET ORAL [VASARAN],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+69362,09801,VALSARTAN 40 mg TABLET ORAL [RENIVAN],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+72346,09801,VALSARTAN 40 mg TABLET ORAL [VASCURAN],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+73713,09801,VALSARTAN 40 mg/1 TABLET ORAL [VASCURAN],1,تحت پوشش,6,5,low_medium_fanout_2_5
+65459,11607,"MYCOPHENOLIC ACID 360 mg TABLET, DELAYED RELEASE ORAL [MYFORTIC]",,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+67718,11607,"MYCOPHENOLIC ACID 360 mg TABLET, DELAYED RELEASE ORAL",,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+68942,11607,"MYCOPHENOLIC ACID 360 mg TABLET, DELAYED RELEASE ORAL [MEROLIC]",,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+68946,11607,"MYCOPHENOLIC ACID 360 mg TABLET, DELAYED RELEASE ORAL [MOFECON-S]",,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+72649,11607,"MYCOPHENOLIC ACID 360 mg TABLET, DELAYED RELEASE ORAL [MYNALIC]",,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+73712,11607,"MYCOPHENOLIC ACID 360 mg/1 TABLET, DELAYED RELEASE ORAL [MYFORTIC]",1,تحت پوشش,6,5,low_medium_fanout_2_5
+20943,20943,"ERIBULIN (AS MESYLATE) 0.44 mg/1mL 2 mL INJECTION, SOLUTION PARENTERAL",2,بدون پوشش,6,5,low_medium_fanout_2_5
+66373,20943,"ERIBULIN (AS MESYLATE) 0.44 mg/1mL 2 mL INJECTION, SOLUTION PARENTERAL",,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+66374,20943,"ERIBULIN (AS MESYLATE) 0.44 mg/1mL 2 mL INJECTION, SOLUTION PARENTERAL [HALAVEN]",,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+72596,20943,"ERIBULIN (AS MESYLATE) 0.44 mg/1mL 2 mL INJECTION, SOLUTION PARENTERAL [EMBREMMA]",,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+72597,20943,"ERIBULIN (AS MESYLATE) 0.44 mg/1mL 2 mL INJECTION, SOLUTION PARENTERAL [TECERIS]",,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+73278,20943,"ERIBULIN (AS MESYLATE) 0.44 mg/1mL 2 mL INJECTION, SOLUTION PARENTERAL [NIBULIN]",2,بدون پوشش,6,5,low_medium_fanout_2_5
+66395,21302,"SAPROPTERIN DIHYDROCHLORIDE 100 mg TABLET, SOLUBLE ORAL",,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+66396,21302,"SAPROPTERIN DIHYDROCHLORIDE 100 mg TABLET, SOLUBLE ORAL [DITERIN]",,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+66397,21302,"SAPROPTERIN DIHYDROCHLORIDE 100 mg TABLET, SOLUBLE ORAL [KUVAN]",,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+71275,21302,"SAPROPTERIN DIHYDROCHLORIDE 100 mg TABLET, SOLUBLE ORAL [TIRAVA]",,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+73661,21302,"SAPROPTERIN DIHYDROCHLORIDE 100 mg TABLET, SOLUBLE ORAL [SENTIDA]",1,تحت پوشش,6,5,low_medium_fanout_2_5
+73743,21302,"SAPROPTERIN DIHYDROCHLORIDE 100 mg/1 TABLET, SOLUBLE ORAL [SENTIDA]",1,تحت پوشش,6,5,low_medium_fanout_2_5
+21978,21978,IBUPROFEN (AS LYSINE) 200 mg TABLET ORAL,2,بدون پوشش,6,5,low_medium_fanout_2_5
+66455,21978,IBUPROFEN (AS LYSINE) 200 mg TABLET ORAL [ADVALGIN FLASH],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+66456,21978,IBUPROFEN (AS LYSINE) 200 mg TABLET ORAL [IBIOFEN-L],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+66457,21978,IBUPROFEN (AS LYSINE) 200 mg TABLET ORAL [IBUFAST],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+66458,21978,IBUPROFEN (AS LYSINE) 200 mg TABLET ORAL [LYSOFEN],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+67483,21978,IBUPROFEN (AS LYSINE) 200 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+21979,21979,IBUPROFEN (AS LYSINE) 400 mg TABLET ORAL,2,بدون پوشش,6,5,low_medium_fanout_2_5
+66459,21979,IBUPROFEN (AS LYSINE) 400 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+66460,21979,IBUPROFEN (AS LYSINE) 400 mg TABLET ORAL [ADVALGIN],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+66461,21979,IBUPROFEN (AS LYSINE) 400 mg TABLET ORAL [IBIOFEN-L],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+66462,21979,IBUPROFEN (AS LYSINE) 400 mg TABLET ORAL [IBUFAST],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+66463,21979,IBUPROFEN (AS LYSINE) 400 mg TABLET ORAL [LYSOFEN],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+52730,52730,BISOPROLOL FUMARATE / HYDROCHLOROTHIAZIDE 2.5 mg/6.25 mg TABLET ORAL,1,تحت پوشش,6,5,low_medium_fanout_2_5
+62194,52730,BISOPROLOL FUMARATE / HYDROCHLOROTHIAZIDE 2.5 mg/6.25 mg TABLET ORAL [XIBETAL HCT],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+70625,52730,BISOPROLOL FUMARATE / HYDROCHLOROTHIAZIDE 2.5 mg/6.25 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+70719,52730,BISOPROLOL FUMARATE / HYDROCHLOROTHIAZIDE 2.5 mg/6.25 mg TABLET ORAL [BISOTA HCT],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+71373,52730,BISOPROLOL FUMARATE / HYDROCHLOROTHIAZIDE 2.5 mg/6.25 mg TABLET ORAL [ZEBERAL-H],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+72678,52730,BISOPROLOL FUMARATE / HYDROCHLOROTHIAZIDE 2.5 mg/6.25 mg TABLET ORAL [BIXOPROL-H],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+52813,52813,CYPROHEPTADINE HYDROCHLORIDE 2 mg/5mL 200 mL SOLUTION ORAL,1,تحت پوشش,6,5,low_medium_fanout_2_5
+60271,52813,CYPROHEPTADINE HYDROCHLORIDE 2 mg/5mL 200 mL SOLUTION ORAL,1,تحت پوشش,6,5,low_medium_fanout_2_5
+69935,52813,CYPROHEPTADINE HYDROCHLORIDE 2 mg/5mL 200 mL SOLUTION ORAL [CYPOTA],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+70750,52813,CYPROHEPTADINE HYDROCHLORIDE 2 mg/5mL 200 mL SOLUTION ORAL [BECOACTIN],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+70751,52813,CYPROHEPTADINE HYDROCHLORIDE 2 mg/5mL 200 mL SOLUTION ORAL [RACIP],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+71396,52813,CYPROHEPTADINE HYDROCHLORIDE 2 mg/5mL 200 mL SOLUTION ORAL [CYPRACTIN],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+52831,52831,AMLODIPINE (AS BESILATE) / BISOPROLOL FUMARATE 10 mg/5 mg TABLET ORAL,1,تحت پوشش,6,5,low_medium_fanout_2_5
+69946,52831,AMLODIPINE (AS BESILATE) / BISOPROLOL FUMARATE 10 mg/5 mg TABLET ORAL [XIBETAL A],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+70023,52831,AMLODIPINE (AS BESILATE) / BISOPROLOL FUMARATE 10 mg/5 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+71953,52831,AMLODIPINE (AS BESILATE) / BISOPROLOL FUMARATE 10 mg/5 mg TABLET ORAL [BIXOPROL-A],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+72675,52831,AMLODIPINE (AS BESILATE) / BISOPROLOL FUMARATE 10 mg/5 mg TABLET ORAL [SALVICORD],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+73677,52831,AMLODIPINE (AS BESILATE) / BISOPROLOL FUMARATE 10 mg/5 mg TABLET ORAL [BISOTA A],1,تحت پوشش,6,5,low_medium_fanout_2_5
+52854,52854,BUDESONIDE / FORMOTEROL FUMARATE 320 ug/9 ug CAPSULE RESPIRATORY,1,تحت پوشش,6,5,low_medium_fanout_2_5
+69961,52854,BUDESONIDE / FORMOTEROL FUMARATE 320 ug/9 ug CAPSULE RESPIRATORY [ROVETON],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+71033,52854,BUDESONIDE / FORMOTEROL FUMARATE 320 ug/9 ug CAPSULE RESPIRATORY,,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+71378,52854,BUDESONIDE / FORMOTEROL FUMARATE 320 ug/9 ug CAPSULE RESPIRATORY [ROVEHALER ROVECORT],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+74207,52854,BUDESONIDE / FORMOTEROL FUMARATE 320 ug/9 ug CAPSULE RESPIRATORY [STRILA],1,تحت پوشش,6,5,low_medium_fanout_2_5
+74344,52854,BUDESONIDE / FORMOTEROL FUMARATE 320 ug/9 ug CAPSULE RESPIRATORY [TASKORT],1,تحت پوشش,6,5,low_medium_fanout_2_5
+53071,53071,AZITHROMYCIN 200 mg/5mL 15 mL SUSPENSION ORAL,2,بدون پوشش,6,5,low_medium_fanout_2_5
+71662,53071,AZITHROMYCIN 200 mg/5mL 15 mL SUSPENSION ORAL,,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+71791,53071,AZITHROMYCIN 200 mg/5mL 15 mL SUSPENSION ORAL [EZECURE],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+71798,53071,AZITHROMYCIN 200 mg/5mL 15 mL SUSPENSION ORAL [Z1],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+71804,53071,AZITHROMYCIN 200 mg/5mL 15 mL SUSPENSION ORAL [AZIKEM],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+71829,53071,AZITHROMYCIN 200 mg/5mL 15 mL SUSPENSION ORAL [AZITOUGH],,خالی (تأمین اعلام نکرده),6,5,low_medium_fanout_2_5
+53168,53168,MINOCYCLINE (AS HYDROCHLORIDE) 100 mg TABLET ORAL,2,بدون پوشش,6,5,low_medium_fanout_2_5
+72743,53168,MINOCYCLINE (AS HYDROCHLORIDE) 100 mg TABLET ORAL,2,بدون پوشش,6,5,low_medium_fanout_2_5
+72812,53168,MINOCYCLINE (AS HYDROCHLORIDE) 100 mg TABLET ORAL [CALLECTER],2,بدون پوشش,6,5,low_medium_fanout_2_5
+73644,53168,MINOCYCLINE (AS HYDROCHLORIDE) 100 mg TABLET ORAL [MINDROX],2,بدون پوشش,6,5,low_medium_fanout_2_5
+74455,53168,MINOCYCLINE (AS HYDROCHLORIDE) 100 mg TABLET ORAL [BEHACNOMIN],2,بدون پوشش,6,5,low_medium_fanout_2_5
+74876,53168,MINOCYCLINE (AS HYDROCHLORIDE) 100 mg TABLET ORAL [ACNOCYCLINE],2,بدون پوشش,6,5,low_medium_fanout_2_5
+60026,00012,"ACETAZOLAMIDE 500 mg INJECTION, POWDER, FOR SOLUTION PARENTERAL [DIAMOX]",,خالی (تأمین اعلام نکرده),5,5,low_medium_fanout_2_5
+60027,00012,"ACETAZOLAMIDE 500 mg INJECTION, POWDER, FOR SOLUTION PARENTERAL [ZOLADIN]",,خالی (تأمین اعلام نکرده),5,5,low_medium_fanout_2_5
+66967,00012,"ACETAZOLAMIDE 500 mg INJECTION, POWDER, FOR SOLUTION PARENTERAL",,خالی (تأمین اعلام نکرده),5,5,low_medium_fanout_2_5
+72319,00012,"ACETAZOLAMIDE 500 mg INJECTION, POWDER, FOR SOLUTION PARENTERAL [ZOMIDE]",,خالی (تأمین اعلام نکرده),5,5,low_medium_fanout_2_5
+73338,00012,"ACETAZOLAMIDE 500 mg INJECTION, POWDER, FOR SOLUTION PARENTERAL [MEZOL]",1,تحت پوشش,5,5,low_medium_fanout_2_5
+60029,00017,ACITRETIN 10 mg CAPSULE ORAL,,خالی (تأمین اعلام نکرده),5,5,low_medium_fanout_2_5
+60030,00017,ACITRETIN 10 mg CAPSULE ORAL [NEOTIGASON],1,تحت پوشش,5,5,low_medium_fanout_2_5
+60031,00017,ACITRETIN 10 mg CAPSULE ORAL [NOVATRETIN],,خالی (تأمین اعلام نکرده),5,5,low_medium_fanout_2_5
+74310,00017,ACITRETIN 10 mg CAPSULE ORAL [TRUSTRETIN],1,تحت پوشش,5,5,low_medium_fanout_2_5
+74311,00017,ACITRETIN 10 mg CAPSULE ORAL [ACIRET],1,تحت پوشش,5,5,low_medium_fanout_2_5
+63158,01923,"TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL",,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+63159,01923,"TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [MAXULOSIN]",,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+63160,01923,"TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [MODALUSIN]",,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+63161,01923,"TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [OMNIC]",,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+63162,01923,"OMNICIN CAPSULE, EXTENDED RELEASE ORAL 0.4 mg",,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+63163,01923,"TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [PROSTAM]",,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+63164,01923,"TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [PROTRAL]",,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+63165,01923,"TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [TAMOLIX]",,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+63166,01923,"TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [TAMSOVER]",,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+63167,01923,"TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [TAMSUTEK]",,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+63168,01923,"TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [TAMUSIN]",,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+63169,01923,"TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [TAMZO]",,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+63170,01923,"TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [TEDALOSIN]",,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+68769,01923,"TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [OMNICINE]",,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+68770,01923,"TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [TAMSUKIM]",,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+70152,01923,"TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [URITERAL]",,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+71688,01923,"TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [OMNILOSE]",,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+71759,01923,"TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [URIHANCE]",,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+72547,01923,"TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [TAMSUPELET]",,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+74435,01923,"TAMSULOSIN HYDROCHLORIDE 0.4 mg CAPSULE, EXTENDED RELEASE ORAL [TLOCIN]",1,تحت پوشش,20,20,medium_high_fanout_6_20
+65921,16303,SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+65922,16303,SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [BIOSITAL],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+65923,16303,SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [DIABETOSE],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+65924,16303,SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [DIAPTIN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+65925,16303,SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [GLIPLESS],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+65926,16303,SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [JANUPTIN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+65927,16303,SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [JANUSAD],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+65928,16303,SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [JANUVEX],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+65929,16303,SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [SITABET],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+65930,16303,SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [SITAGLYX],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+65931,16303,SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [SITAGMIN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+65932,16303,SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [SITALVI],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+65933,16303,SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [SITANORM],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+65934,16303,SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [SITAVIX],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+65935,16303,SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [VARIO-GLIPTIN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+65936,16303,SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [ZIPTIN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+69407,16303,SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [GLYSTA],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+69696,16303,SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [SANOPTIN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+70117,16303,SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [SITAGLIBAN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+71554,16303,SITAGLIPTIN (AS PHOSPHATE) 100 mg TABLET ORAL [JANOREN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+66056,17597,RIVAROXABAN 10 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+66057,17597,RIVAROXABAN 10 mg TABLET ORAL [AXABIN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+66058,17597,RIVAROXABAN 10 mg TABLET ORAL [CLOTOVER],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+66059,17597,RIVAROXABAN 10 mg TABLET ORAL [CLOTOX],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+66060,17597,RIVAROXABAN 10 mg TABLET ORAL [PREXABAN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+66061,17597,RIVAROXABAN 10 mg TABLET ORAL [RIVADAX],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+66062,17597,RIVAROXABAN 10 mg TABLET ORAL [RIVALBAN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+66063,17597,RIVAROXABAN 10 mg TABLET ORAL [RIVIX],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+66064,17597,RIVAROXABAN 10 mg TABLET ORAL [RIXAN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+66065,17597,RIVAROXABAN 10 mg TABLET ORAL [XALERBAN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+66066,17597,RIVAROXABAN 10 mg TABLET ORAL [XARELTO],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+66067,17597,RIVAROXABAN 10 mg TABLET ORAL [XAREXA],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+66068,17597,RIVAROXABAN 10 mg TABLET ORAL [XERALTIN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+66069,17597,RIVAROXABAN 10 mg TABLET ORAL [ZABITA],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+68263,17597,RIVAROXABAN 10 mg TABLET ORAL [XAROLFAN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+69416,17597,RIVAROXABAN 10 mg TABLET ORAL [RIVALTO],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+69705,17597,RIVAROXABAN 10 mg TABLET ORAL [UNCLOT-IH],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+69706,17597,RIVAROXABAN 10 mg TABLET ORAL [XARIVAN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+70131,17597,RIVAROXABAN 10 mg TABLET ORAL [ARELETO],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+71533,17597,RIVAROXABAN 10 mg TABLET ORAL [RIVAQUEEN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+66656,50005,RIVAROXABAN 15 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+66657,50005,RIVAROXABAN 15 mg TABLET ORAL [AXABIN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+66658,50005,RIVAROXABAN 15 mg TABLET ORAL [CLOTOVER],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+66659,50005,RIVAROXABAN 15 mg TABLET ORAL [CLOTOX],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+66660,50005,RIVAROXABAN 15 mg TABLET ORAL [PREXABAN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+66666,50005,RIVAROXABAN 15 mg TABLET ORAL [XARELTO],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+66667,50005,RIVAROXABAN 15 mg TABLET ORAL [XAREXA],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+66668,50005,RIVAROXABAN 15 mg TABLET ORAL [XERALTIN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+69460,50005,RIVAROXABAN 15 mg TABLET ORAL [RIVALTO],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+69461,50005,RIVAROXABAN 15 mg TABLET ORAL [XAROLFAN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+69726,50005,RIVAROXABAN 15 mg TABLET ORAL [UNCLOT-IH],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+69727,50005,RIVAROXABAN 15 mg TABLET ORAL [XARIVAN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+70317,50005,RIVAROXABAN 15 mg TABLET ORAL [ARELETO],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+70318,50005,RIVAROXABAN 15 mg TABLET ORAL [ZABITA],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+71534,50005,RIVAROXABAN 15 mg TABLET ORAL [RIVAQUEEN],,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+98635,50005,RIVADAX TABLET ORAL 15 mg,,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+98636,50005,RIVALBAN TABLET ORAL 15 mg,,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+98637,50005,RIVIX TABLET ORAL 15 mg,,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+98638,50005,RIXAN TABLET ORAL 15 mg,,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+98639,50005,XALERBAN TABLET ORAL 15 mg,,خالی (تأمین اعلام نکرده),20,20,medium_high_fanout_6_20
+61364,15478,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/1000 mg TABLET ORAL [SITAFORMIN],,خالی (تأمین اعلام نکرده),20,19,medium_high_fanout_6_20
+65832,15478,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/1000 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),20,19,medium_high_fanout_6_20
+65833,15478,JANUMIX TABLET ORAL 50 mg/1000 mg,,خالی (تأمین اعلام نکرده),20,19,medium_high_fanout_6_20
+65834,15478,METGLIPT TABLET ORAL 50 mg/1000 mg,,خالی (تأمین اعلام نکرده),20,19,medium_high_fanout_6_20
+65835,15478,METJAN TABLET ORAL 50 mg/1000 mg,,خالی (تأمین اعلام نکرده),20,19,medium_high_fanout_6_20
+65836,15478,SITALVI-M TABLET ORAL 50 mg/1000 mg,,خالی (تأمین اعلام نکرده),20,19,medium_high_fanout_6_20
+65837,15478,SITAPLUS TABLET ORAL 50 mg/1000 mg,,خالی (تأمین اعلام نکرده),20,19,medium_high_fanout_6_20
+68222,15478,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/1000 mg TABLET ORAL [JANUMIX],,خالی (تأمین اعلام نکرده),20,19,medium_high_fanout_6_20
+68223,15478,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/1000 mg TABLET ORAL [METGLIPT],,خالی (تأمین اعلام نکرده),20,19,medium_high_fanout_6_20
+68224,15478,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/1000 mg TABLET ORAL [METJAN],,خالی (تأمین اعلام نکرده),20,19,medium_high_fanout_6_20
+68225,15478,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/1000 mg TABLET ORAL [SITALVI-M],,خالی (تأمین اعلام نکرده),20,19,medium_high_fanout_6_20
+68226,15478,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/1000 mg TABLET ORAL [SITAPLUS],,خالی (تأمین اعلام نکرده),20,19,medium_high_fanout_6_20
+68227,15478,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/1000 mg TABLET ORAL [ZIPMET],,خالی (تأمین اعلام نکرده),20,19,medium_high_fanout_6_20
+68918,15478,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/1000 mg TABLET ORAL [SITFOMIN],,خالی (تأمین اعلام نکرده),20,19,medium_high_fanout_6_20
+69399,15478,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/1000 mg TABLET ORAL [DICEMIA],,خالی (تأمین اعلام نکرده),20,19,medium_high_fanout_6_20
+69400,15478,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/1000 mg TABLET ORAL [SIGOMET],,خالی (تأمین اعلام نکرده),20,19,medium_high_fanout_6_20
+70110,15478,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/1000 mg TABLET ORAL [JANUMET],,خالی (تأمین اعلام نکرده),20,19,medium_high_fanout_6_20
+70111,15478,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/1000 mg TABLET ORAL [RAHAMET-S],,خالی (تأمین اعلام نکرده),20,19,medium_high_fanout_6_20
+73341,15478,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/1000 mg TABLET ORAL [JANODUO],1,تحت پوشش,20,19,medium_high_fanout_6_20
+73754,15478,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/1000 mg/1 TABLET ORAL [RAHAMET-S],1,تحت پوشش,20,19,medium_high_fanout_6_20
+64282,05966,HEMOPHILUS INFLUENZAE TYPE B VACCINE INJECTION PARENTERAL 1 {dose},,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+64283,05966,AGRIPPAL VACCINE INJECTION PARENTERAL 1 {dose},,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+64284,05966,FLUAD VACCINE INJECTION PARENTERAL 1 {dose},,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+64285,05966,GC FLU QUADRIVALENT VACCINE INJECTION PARENTERAL 1 {dose},,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+64286,05966,GC FLU VACCINE INJECTION PARENTERAL 1 {dose},,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+64287,05966,GRIPPOL PLUS VACCINE INJECTION PARENTERAL 1 {dose},,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+64288,05966,INFLUVAC TETRA VACCINE INJECTION PARENTERAL 1 {dose},,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+64289,05966,INFLUVAC VACCINE INJECTION PARENTERAL 1 {dose},,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+64290,05966,VAXIGRIP TETRA INJECTION PARENTERAL 1 {dose},,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+64291,05966,VAXIGRIP INJECTION PARENTERAL 1 {dose},,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+68536,05966,"INFLUENZA VACCINE, INACTIVATED, TRIVALENT 1 {dose} INJECTION PARENTERAL",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+68540,05966,"INFLUENZA VACCINE, INACTIVATED, TRIVALENT 1 {dose} INJECTION PARENTERAL [AGRIPPAL VACCINE]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+68541,05966,"INFLUENZA VACCINE, INACTIVATED, TRIVALENT 1 {dose} INJECTION PARENTERAL [FLUAD VACCINE]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+68542,05966,"INFLUENZA VACCINE, INACTIVATED, TRIVALENT 1 {dose} INJECTION PARENTERAL [VAXIGRIP]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+68543,05966,"INFLUENZA VACCINE, INACTIVATED, TRIVALENT 1 {dose} INJECTION PARENTERAL [GC FLU VACCINE]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+68545,05966,"INFLUENZA VACCINE, INACTIVATED, TRIVALENT 1 {dose} INJECTION PARENTERAL [GRIPPOL PLUS VACCINE]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+68547,05966,"INFLUENZA VACCINE, INACTIVATED, TRIVALENT 1 {dose} INJECTION PARENTERAL [INFLUVAC VACCINE]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+70817,05966,"INFLUENZA VACCINE, INACTIVATED, TRIVALENT 1 {dose} INJECTION PARENTERAL [SKYCELLFLU]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+74211,05966,"INFLUENZA VACCINE, INACTIVATED, TRIVALENT 1 {dose} INJECTION PARENTERAL [VAXIGRIP TRIVALENT]",1,تحت پوشش,19,19,medium_high_fanout_6_20
+65725,13974,"ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+65726,13974,"ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [BESTPRAZOLE]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+65727,13974,"ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [EMOZUL]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+65728,13974,"ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [ESO-CAP]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+65729,13974,"ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [ESOMAN]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+65730,13974,"ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [EZONIUM ABIDI]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+65731,13974,"ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [NEXIOSE]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+65732,13974,"ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [NEXIPHARM]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+65733,13974,"ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [NEXIVE]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+68969,13974,"ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [NEXITOR]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+69389,13974,"ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [ESOMPERANIL]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+69390,13974,"ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [S-OMEPRASIN]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+69908,13974,"ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [MEGLOZEK]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+70094,13974,"ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [GASTONIKA]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+70095,13974,"ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [PAXIGA]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+71444,13974,"ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [ES OMPICARE]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+72339,13974,"ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [ESOMEPRAKIM]",,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+73100,13974,"ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [NEXIREN]",2,بدون پوشش,19,19,medium_high_fanout_6_20
+74613,13974,"ESOMEPRAZOLE 40 mg CAPSULE, DELAYED RELEASE ORAL [ESACINA]",2,بدون پوشش,19,19,medium_high_fanout_6_20
+66510,22429,SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66511,22429,SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [BIOSITAL],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66512,22429,SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [DIABETOSE],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66513,22429,SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [GLIPLESS],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66514,22429,SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [JANUPTIN],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66515,22429,SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [JANUSAD],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66516,22429,SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [JANUVEX],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66517,22429,SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [JANUVIA],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66518,22429,SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [SANOPTIN],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66519,22429,SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [SITABET],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66520,22429,SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [SITAGLYX],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66521,22429,SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [SITAGMIN],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66522,22429,SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [SITALVI],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66523,22429,SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [SITANORM],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66524,22429,SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [SITAVIX],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66525,22429,SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [VARIO-GLIPTIN],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66526,22429,SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [ZIPTIN],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+69067,22429,SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [SITAGLIBAN],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+69451,22429,SITAGLIPTIN (AS PHOSPHATE) 25 mg TABLET ORAL [GLYSTA],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66546,22856,RIVAROXABAN 20 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66547,22856,RIVAROXABAN 20 mg TABLET ORAL [AXABIN],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66548,22856,RIVAROXABAN 20 mg TABLET ORAL [CLOTOVER],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66549,22856,RIVAROXABAN 20 mg TABLET ORAL [CLOTOX],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66550,22856,RIVAROXABAN 20 mg TABLET ORAL [PREXABAN],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66551,22856,RIVAROXABAN 20 mg TABLET ORAL [RIVADAX],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66552,22856,RIVAROXABAN 20 mg TABLET ORAL [RIVIX],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66553,22856,RIVAROXABAN 20 mg TABLET ORAL [RIXAN],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66554,22856,RIVAROXABAN 20 mg TABLET ORAL [XALERBAN],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66555,22856,RIVAROXABAN 20 mg TABLET ORAL [XARELTO],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66556,22856,RIVAROXABAN 20 mg TABLET ORAL [XAREXA],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66557,22856,RIVAROXABAN 20 mg TABLET ORAL [XERALTIN],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+66558,22856,RIVAROXABAN 20 mg TABLET ORAL [ZABITA],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+69453,22856,RIVAROXABAN 20 mg TABLET ORAL [RIVALTO],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+69454,22856,RIVAROXABAN 20 mg TABLET ORAL [XAROLFAN],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+69722,22856,RIVAROXABAN 20 mg TABLET ORAL [UNCLOT-IH],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+69723,22856,RIVAROXABAN 20 mg TABLET ORAL [XARIVAN],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+70192,22856,RIVAROXABAN 20 mg TABLET ORAL [ARELETO],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+71536,22856,RIVAROXABAN 20 mg TABLET ORAL [RIVAQUEEN],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+60302,51883,LINAGLIPTIN 5 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+60303,51883,LINAGLIPTIN 5 mg TABLET ORAL [LIJENTIN],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+60304,51883,LINAGLIPTIN 5 mg TABLET ORAL [LINOGLUCO],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+60305,51883,LINAGLIPTIN 5 mg TABLET ORAL [LIRENTA],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+60306,51883,LINAGLIPTIN 5 mg TABLET ORAL [MELIJENT],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+60307,51883,LINAGLIPTIN 5 mg TABLET ORAL [TRAJENTA],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+68832,51883,LINAGLIPTIN 5 mg TABLET ORAL [GLIPTINO],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+68833,51883,LINAGLIPTIN 5 mg TABLET ORAL [TAGLIDA],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+69485,51883,LINAGLIPTIN 5 mg TABLET ORAL [DIAJENIX],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+70353,51883,LINAGLIPTIN 5 mg TABLET ORAL [JABTIN],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+70354,51883,LINAGLIPTIN 5 mg TABLET ORAL [TRAJEXIN],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+70840,51883,LINAGLIPTIN 5 mg TABLET ORAL [LENAKIM],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+71487,51883,LINAGLIPTIN 5 mg TABLET ORAL [DIPETA],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+71697,51883,LINAGLIPTIN 5 mg TABLET ORAL [LINOSENZA],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+72056,51883,LINAGLIPTIN 5 mg TABLET ORAL [VIANALIPTIN],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+72492,51883,LINAGLIPTIN 5 mg TABLET ORAL [LAGIPTA],,خالی (تأمین اعلام نکرده),19,19,medium_high_fanout_6_20
+73421,51883,LINAGLIPTIN 5 mg TABLET ORAL [TRADINA],1,تحت پوشش,19,19,medium_high_fanout_6_20
+73447,51883,LINAGLIPTIN 5 mg TABLET ORAL [PD LINALIP],1,تحت پوشش,19,19,medium_high_fanout_6_20
+74603,51883,LINAGLIPTIN 5 mg TABLET ORAL [JARIGLU],1,تحت پوشش,19,19,medium_high_fanout_6_20
+60052,00027,"ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL",,خالی (تأمین اعلام نکرده),20,18,medium_high_fanout_6_20
+60053,00027,"ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL [ALBIOMIN]",,خالی (تأمین اعلام نکرده),20,18,medium_high_fanout_6_20
+60054,00027,"ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL [ALBUMAN]",,خالی (تأمین اعلام نکرده),20,18,medium_high_fanout_6_20
+60055,00027,"ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL [ALBUNORM]",,خالی (تأمین اعلام نکرده),20,18,medium_high_fanout_6_20
+60056,00027,"ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL [ALBUREX]",,خالی (تأمین اعلام نکرده),20,18,medium_high_fanout_6_20
+60057,00027,"ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL [ALBUTEIN]",,خالی (تأمین اعلام نکرده),20,18,medium_high_fanout_6_20
+60058,00027,"ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL [FLEXBUMIN]",,خالی (تأمین اعلام نکرده),20,18,medium_high_fanout_6_20
+60059,00027,"ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL [OCTALBIN]",,خالی (تأمین اعلام نکرده),20,18,medium_high_fanout_6_20
+60060,00027,"ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL [PLASBUMIN]",1,تحت پوشش,20,18,medium_high_fanout_6_20
+60061,00027,"UMAN ALBUMIN INJECTION, SOLUTION PARENTERAL 20 % 50 mL",,خالی (تأمین اعلام نکرده),20,18,medium_high_fanout_6_20
+60062,00027,"ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL [VIALEBEX]",,خالی (تأمین اعلام نکرده),20,18,medium_high_fanout_6_20
+60063,00027,"ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL [ZENALB]",,خالی (تأمین اعلام نکرده),20,18,medium_high_fanout_6_20
+70224,00027,"ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL [ALBINUX]",,خالی (تأمین اعلام نکرده),20,18,medium_high_fanout_6_20
+71951,00027,"ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL [ALBUREL]",,خالی (تأمین اعلام نکرده),20,18,medium_high_fanout_6_20
+72486,00027,"ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL [ALBUCEL]",,خالی (تأمین اعلام نکرده),20,18,medium_high_fanout_6_20
+73395,00027,"ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL [ALBUJINE]",1,تحت پوشش,20,18,medium_high_fanout_6_20
+73528,00027,"ALBUMIN (HUMAN) 0.2/1 50 mL INJECTION, SOLUTION PARENTERAL [ALBUCEL]",1,تحت پوشش,20,18,medium_high_fanout_6_20
+73740,00027,"ALBUMIN (HUMAN) 20%/1 50 mL INJECTION, SOLUTION PARENTERAL [ALBUNORM]",1,تحت پوشش,20,18,medium_high_fanout_6_20
+74449,00027,"ALBUMIN (HUMAN) 20% 50 mL INJECTION, SOLUTION PARENTERAL [ALBUMEON]",1,تحت پوشش,20,18,medium_high_fanout_6_20
+98553,00027,"PLASBUMIN INJECTION, SOLUTION PARENTERAL 20 % 50 mL",,خالی (تأمین اعلام نکرده),20,18,medium_high_fanout_6_20
+60761,02497,URSODEOXYCHOLIC ACID 300 mg CAPSULE ORAL [BILDEX],,خالی (تأمین اعلام نکرده),19,18,medium_high_fanout_6_20
+63826,02497,URSODEOXYCHOLIC ACID 300 mg CAPSULE ORAL,,خالی (تأمین اعلام نکرده),19,18,medium_high_fanout_6_20
+63827,02497,URSODEOXYCHOLIC ACID 300 mg CAPSULE ORAL [CHOLICRAY],,خالی (تأمین اعلام نکرده),19,18,medium_high_fanout_6_20
+63828,02497,URSODEOXYCHOLIC ACID 300 mg CAPSULE ORAL [URSOBIL],,خالی (تأمین اعلام نکرده),19,18,medium_high_fanout_6_20
+63829,02497,URSODEOXYCHOLIC ACID 300 mg CAPSULE ORAL [URSOBILANE],,خالی (تأمین اعلام نکرده),19,18,medium_high_fanout_6_20
+63830,02497,URSODEOXYCHOLIC ACID 300 mg CAPSULE ORAL [URSODEX],,خالی (تأمین اعلام نکرده),19,18,medium_high_fanout_6_20
+63831,02497,URSODEOXYCHOLIC ACID 300 mg CAPSULE ORAL [URSOFLOR],,خالی (تأمین اعلام نکرده),19,18,medium_high_fanout_6_20
+63832,02497,URSODEOXYCHOLIC ACID 300 mg CAPSULE ORAL [URSOGARD],,خالی (تأمین اعلام نکرده),19,18,medium_high_fanout_6_20
+63833,02497,URSODEOXYCHOLIC ACID 300 mg CAPSULE ORAL [URSOKIM],,خالی (تأمین اعلام نکرده),19,18,medium_high_fanout_6_20
+63834,02497,URSODEOXYCHOLIC ACID 300 mg CAPSULE ORAL [URSOPHAR],,خالی (تأمین اعلام نکرده),19,18,medium_high_fanout_6_20
+68701,02497,URSODEOXYCHOLIC ACID 300 mg CAPSULE ORAL [CHOLICAVA],,خالی (تأمین اعلام نکرده),19,18,medium_high_fanout_6_20
+69293,02497,URSODEOXYCHOLIC ACID 300 mg CAPSULE ORAL [BILODIOL],,خالی (تأمین اعلام نکرده),19,18,medium_high_fanout_6_20
+69294,02497,URSODEOXYCHOLIC ACID 300 mg CAPSULE ORAL [UCIDROL],,خالی (تأمین اعلام نکرده),19,18,medium_high_fanout_6_20
+70946,02497,URSODEOXYCHOLIC ACID 300 mg CAPSULE ORAL [URSOCOLACID],,خالی (تأمین اعلام نکرده),19,18,medium_high_fanout_6_20
+71276,02497,URSODEOXYCHOLIC ACID 300 mg CAPSULE ORAL [URSOPARS],,خالی (تأمین اعلام نکرده),19,18,medium_high_fanout_6_20
+71720,02497,URSODEOXYCHOLIC ACID 300 mg CAPSULE ORAL [URSOCAP],,خالی (تأمین اعلام نکرده),19,18,medium_high_fanout_6_20
+72559,02497,URSODEOXYCHOLIC ACID 300 mg CAPSULE ORAL [URSYL],,خالی (تأمین اعلام نکرده),19,18,medium_high_fanout_6_20
+72560,02497,URSODEOXYCHOLIC ACID 300 mg CAPSULE ORAL [DORSOLIC],,خالی (تأمین اعلام نکرده),19,18,medium_high_fanout_6_20
+73525,02497,URSODEOXYCHOLIC ACID 300 mg/1 CAPSULE ORAL [URSODEX],1,تحت پوشش,19,18,medium_high_fanout_6_20
+63105,01911,ATORVASTATIN (AS CALCIUM) 20 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+63106,01911,ATORVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ATOKIM],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+63107,01911,ATORVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ATOREXIN],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+63108,01911,ATORVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ATOSTROL],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+63109,01911,ATORVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ATOVAST],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+63110,01911,ATORVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [BIOTOR],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+63111,01911,ATORVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [LIPASTIN],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+63112,01911,ATORVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [LIPI-CUT],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+63113,01911,ATORVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [LIPIMOD],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+63114,01911,ATORVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [LIPITOR],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+63115,01911,ATORVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [LIPOCHEM],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+63116,01911,ATORVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [LIPOFIX],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+63117,01911,ATORVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [LYPOTINE],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+63118,01911,ATORVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [TIDATOR],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+69265,01911,ATORVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ATORBAN],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+71770,01911,ATORVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [LIPICID],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+71956,01911,ATORVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ATORVASTANIL],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+74793,01911,ATORVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ATORANIK],1,تحت پوشش,18,18,medium_high_fanout_6_20
+63654,02336,"PANTOPRAZOLE (AS SODIUM) 40 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL",,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+63655,02336,"PANTOPRAZOLE (AS SODIUM) 40 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL [AFAPRAZOL]",,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+63656,02336,"PANTOPRAZOLE (AS SODIUM) 40 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL [DIPIPANTOX]",,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+63657,02336,"PANTOPRAZOLE (AS SODIUM) 40 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL [PANTOZOL IV]",,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+63658,02336,"PANTOPRAZOLE (AS SODIUM) 40 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL [PENTOMID]",,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+63659,02336,"PANTOPRAZOLE (AS SODIUM) 40 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL [PEPTICARE]",,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+63660,02336,"PANTOPRAZOLE (AS SODIUM) 40 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL [REMEFLUX]",,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+72553,02336,"PANTOPRAZOLE (AS SODIUM) 40 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL [PANTRAZOLE]",,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+72554,02336,"PANTOPRAZOLE (AS SODIUM) 40 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL [PANSALVE]",,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+72555,02336,"PANTOPRAZOLE (AS SODIUM) 40 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL [PRAMER]",,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+72976,02336,"PANTOPRAZOLE (AS SODIUM) 40 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL [BDGERD]",1,تحت پوشش,18,18,medium_high_fanout_6_20
+73122,02336,"PANTOPRAZOLE (AS SODIUM) 40 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL [PENTILCER]",1,تحت پوشش,18,18,medium_high_fanout_6_20
+73244,02336,"PANTOPRAZOLE (AS SODIUM) 40 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL [PANTOPAX]",1,تحت پوشش,18,18,medium_high_fanout_6_20
+73248,02336,"PANTOPRAZOLE (AS SODIUM) 40 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL [PRAMEL]",1,تحت پوشش,18,18,medium_high_fanout_6_20
+73386,02336,"PANTOPRAZOLE (AS SODIUM) 40 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL [PENTAXION]",1,تحت پوشش,18,18,medium_high_fanout_6_20
+74270,02336,"PANTOPRAZOLE (AS SODIUM) 40 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL [PEMROL]",1,تحت پوشش,18,18,medium_high_fanout_6_20
+74271,02336,"PANTOPRAZOLE (AS SODIUM) 40 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL [PANTOPRAZOLE NORMOGEN]",1,تحت پوشش,18,18,medium_high_fanout_6_20
+74992,02336,"PANTOPRAZOLE (AS SODIUM) 40 mg INJECTION, POWDER, LYOPHILIZED, FOR SOLUTION PARENTERAL [BEHPANTO]",2,بدون پوشش,18,18,medium_high_fanout_6_20
+60292,05951,ADULT COLD PREPARATIONS (4-3) 325 mg/5 mg/2 mg TABLET ORAL [RELICOL],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+64268,05951,CORIZAN TABLET ORAL 325 mg/5 mg/2 mg,,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+64269,05951,EXACOLD TABLET ORAL 325 mg/5 mg/2 mg,,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+64270,05951,GRIPHEN ADULT TABLET ORAL 325 mg/5 mg/2 mg,,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+64271,05951,MINACOLD TABLET ORAL 325 mg/5 mg/2 mg,,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+64272,05951,ZAGROCOLD TABLET ORAL 325 mg/5 mg/2 mg,,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+68391,05951,ADULT COLD PREPARATIONS (4-3) 325 mg/5 mg/2 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+68392,05951,ADULT COLD PREPARATIONS (4-3) 325 mg/5 mg/2 mg TABLET ORAL [ADULT FLU],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+68393,05951,ADULT COLD PREPARATIONS (4-3) 325 mg/5 mg/2 mg TABLET ORAL [CORIZAN],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+68394,05951,ADULT COLD PREPARATIONS (4-3) 325 mg/5 mg/2 mg TABLET ORAL [EXACOLD],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+68395,05951,ADULT COLD PREPARATIONS (4-3) 325 mg/5 mg/2 mg TABLET ORAL [GRIPHEN ADULT],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+68396,05951,ADULT COLD PREPARATIONS (4-3) 325 mg/5 mg/2 mg TABLET ORAL [MINACOLD],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+68397,05951,ADULT COLD PREPARATIONS (4-3) 325 mg/5 mg/2 mg TABLET ORAL [ZAGROCOLD],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+70450,05951,ADULT COLD PREPARATIONS (4-3) 325 mg/5 mg/2 mg TABLET ORAL [MEGAFEN ADULT COLD],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+71355,05951,ADULT COLD PREPARATIONS (4-3) 325 mg/5 mg/2 mg TABLET ORAL [ADIZAN],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+71844,05951,ADULT COLD PREPARATIONS (4-3) 325 mg/5 mg/2 mg TABLET ORAL [GRIPECUT COLD],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+72666,05951,ADULT COLD PREPARATIONS (4-3) 325 mg/5 mg/2 mg TABLET ORAL [MAHBACOLD],,خالی (تأمین اعلام نکرده),18,18,medium_high_fanout_6_20
+74599,05951,ADULT COLD PREPARATIONS (4-3) 325 mg/5 mg/2 mg TABLET ORAL [DORSOCOLD],1,تحت پوشش,18,18,medium_high_fanout_6_20
+60684,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [PAINOVA],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65090,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL,,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65091,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [ACIFEN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65092,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [AMIPHEN PLUS],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65093,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [ARYAFEN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65094,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [CAFIPAIN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65095,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [CODIMEX],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65096,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [DELTAFEN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65097,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [DIPIFEN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65098,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [DOROFEN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65099,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [EMDIFEN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65100,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [FARGESIC],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65101,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [GLADIFEN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65102,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [ICAFEN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65103,08979,KARNOFEN COMPOUND CAPSULE ORAL 325 mg/40 mg/200 mg,,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65104,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [LOMINOFEN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65105,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [MEGAFEN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65106,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [NEWFEN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65107,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [NOVAFEN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65108,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [PHARMAPAIN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65109,08979,RAHAFEN CAPSULE ORAL 325 mg/40 mg/200 mg,,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65110,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [RAXAL],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65111,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [RELIEFEN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65112,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [REYFEN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65113,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [SHAFAFEN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65114,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [TIDIFEN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+65115,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [TRINOPAIN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+68882,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [ACETAMIN COMPOUND],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+69174,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [PARAKFEN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+69347,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [COMPIFEN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+69348,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [PLUSFEN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+69349,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [RAHAFEN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+69672,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [PANATEK],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+70581,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [MEGAFEN PAIN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+71767,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [MAHBAPHEN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+72348,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [ZAGROPHEN],,خالی (تأمین اعلام نکرده),40,40,highest_fanout_20_plus
+73071,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [PINALGY],2,بدون پوشش,40,40,highest_fanout_20_plus
+73222,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [BEHESTAFEN],2,بدون پوشش,40,40,highest_fanout_20_plus
+73464,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [RIVERLIFEN],2,بدون پوشش,40,40,highest_fanout_20_plus
+74265,08979,ACETAMINOPHEN / CAFFEINE / IBUPROFEN 325 mg/40 mg/200 mg CAPSULE ORAL [ADEEVE EXTRA],2,بدون پوشش,40,40,highest_fanout_20_plus
+60784,15754,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/500 mg TABLET ORAL [RAHAMET-S],,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+65849,15754,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/500 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+65850,15754,ARASIMET TABLET ORAL 50 mg/500 mg,,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+65851,15754,BIOSITAL-M TABLET ORAL 50 mg/500 mg,,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+65852,15754,GLIBRA TABLET ORAL 50 mg/500 mg,,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+65853,15754,JANUMIX TABLET ORAL 50 mg/500 mg,,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+65854,15754,METGLIPT TABLET ORAL 50 mg/500 mg,,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+65855,15754,METJAN TABLET ORAL 50 mg/500 mg,,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+65856,15754,SITAFORBET TABLET ORAL 50 mg/500 mg,,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+65857,15754,SITAFORMIN TABLET ORAL 50 mg/500 mg,,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+65859,15754,SITAPLUS TABLET ORAL 50 mg/500 mg,,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+68229,15754,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/500 mg TABLET ORAL [ARASIMET],,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+68230,15754,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/500 mg TABLET ORAL [BIOSITAL-M],,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+68231,15754,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/500 mg TABLET ORAL [GLIBRA],,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+68232,15754,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/500 mg TABLET ORAL [JANUMIX],,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+68233,15754,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/500 mg TABLET ORAL [METGLIPT],,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+68234,15754,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/500 mg TABLET ORAL [METJAN],,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+68235,15754,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/500 mg TABLET ORAL [SITAFORBET],,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+68236,15754,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/500 mg TABLET ORAL [SITAFORMIN],,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+68237,15754,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/500 mg TABLET ORAL [SITALVI-M],,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+68238,15754,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/500 mg TABLET ORAL [SITAPLUS],,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+68239,15754,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/500 mg TABLET ORAL [ZIPMET],,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+69001,15754,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/500 mg TABLET ORAL [SITFOMIN],,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+69402,15754,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/500 mg TABLET ORAL [DICEMIA],,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+69403,15754,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/500 mg TABLET ORAL [SIGOMET],,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+69404,15754,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/500 mg TABLET ORAL [SITABET-PLUS],,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+70112,15754,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/500 mg TABLET ORAL [JANODIAX],,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+71724,15754,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/500 mg TABLET ORAL [JANUPHAGE],,خالی (تأمین اعلام نکرده),29,29,highest_fanout_20_plus
+73344,15754,SITAGLIPTIN (AS PHOSPHATE) / METFORMIN HYDROCHLORIDE 50 mg/500 mg TABLET ORAL [JANODUO],1,تحت پوشش,29,29,highest_fanout_20_plus
+64465,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64466,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [AMISTOR],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64467,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [ARYSTATIN],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64468,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [BIOROZ],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64469,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [CRESROS],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64470,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [CRESTOSAD],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64471,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [FARESTOR],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64472,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [LIPOMISS],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64473,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [LIPROZ],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64474,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [MINCOR],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64475,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [ROPIXON],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64476,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [ROSALVI],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64477,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [ROSAMEX],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64478,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [ROSESTROL],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64479,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [ROSEXCELL],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64480,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [ROSOCHOL],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64481,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [ROSTATIN],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64482,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [ROSUREXIN],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64483,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [ROSUTEX],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64484,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [ROSUTIN],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64485,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [ROSUVIC-IH],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64486,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [ROSUXIR],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64487,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [ROSUXON],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64488,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [ROUSANA],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+64489,06454,ROSUVASTATIN (AS CALCIUM) 10 mg TABLET ORAL [ROVOSTAT],,خالی (تأمین اعلام نکرده),25,25,highest_fanout_20_plus
+60598,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [EMABET],,خالی (تأمین اعلام نکرده),26,24,highest_fanout_20_plus
+60599,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [EMPADIANCE],,خالی (تأمین اعلام نکرده),26,24,highest_fanout_20_plus
+60600,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [EMPATUS],,خالی (تأمین اعلام نکرده),26,24,highest_fanout_20_plus
+60601,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [GLORIPA],,خالی (تأمین اعلام نکرده),26,24,highest_fanout_20_plus
+60602,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [JARDIANCE],,خالی (تأمین اعلام نکرده),26,24,highest_fanout_20_plus
+60603,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [JARDIPA],,خالی (تأمین اعلام نکرده),26,24,highest_fanout_20_plus
+60604,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [PAGLINO],,خالی (تأمین اعلام نکرده),26,24,highest_fanout_20_plus
+67335,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),26,24,highest_fanout_20_plus
+69512,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [EMIFLOZ],,خالی (تأمین اعلام نکرده),26,24,highest_fanout_20_plus
+69758,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [EMPAGLUCO],,خالی (تأمین اعلام نکرده),26,24,highest_fanout_20_plus
+69785,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [JAGLUZIN],,خالی (تأمین اعلام نکرده),26,24,highest_fanout_20_plus
+70381,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [EMPAGLOSE],,خالی (تأمین اعلام نکرده),26,24,highest_fanout_20_plus
+70382,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [EMPAVER],,خالی (تأمین اعلام نکرده),26,24,highest_fanout_20_plus
+70383,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [GLIDIANCE],,خالی (تأمین اعلام نکرده),26,24,highest_fanout_20_plus
+72004,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [GLYSANO],,خالی (تأمین اعلام نکرده),26,24,highest_fanout_20_plus
+72005,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [GLIJARD],,خالی (تأمین اعلام نکرده),26,24,highest_fanout_20_plus
+72282,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [JARIBET],,خالی (تأمین اعلام نکرده),26,24,highest_fanout_20_plus
+72631,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [MELIBYE],,خالی (تأمین اعلام نکرده),26,24,highest_fanout_20_plus
+72850,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [PAGLIANCE],1,تحت پوشش,26,24,highest_fanout_20_plus
+72869,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [GLUCOLIMPA],1,تحت پوشش,26,24,highest_fanout_20_plus
+73376,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [EMPAFO],1,تحت پوشش,26,24,highest_fanout_20_plus
+73411,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [EMPAGLIBET],1,تحت پوشش,26,24,highest_fanout_20_plus
+73420,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [GENOPA],1,تحت پوشش,26,24,highest_fanout_20_plus
+73542,52138,EMPAGLIFLOZIN 10 mg/1 TABLET ORAL [JARDIPA],1,تحت پوشش,26,24,highest_fanout_20_plus
+73545,52138,EMPAGLIFLOZIN 10 mg/1 TABLET ORAL [GLORIPA],1,تحت پوشش,26,24,highest_fanout_20_plus
+74604,52138,EMPAGLIFLOZIN 10 mg TABLET ORAL [PD EMPA],1,تحت پوشش,26,24,highest_fanout_20_plus
+64616,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+64617,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [AMISTOR],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+64618,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ARYSTATIN],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+64619,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [BIOROZ],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+64620,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [CRESROS],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+64621,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [CRESTOSAD],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+64622,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [FARESTOR],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+64623,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [LIPOMISS],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+64624,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [LIPROZ],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+64625,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [MINCOR],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+64626,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ROPIXON],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+64627,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ROSALVI],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+64628,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ROSESTROL],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+64629,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ROSEXCELL],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+64630,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ROSOCHOL],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+64631,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ROSTATIN],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+64632,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ROSUREXIN],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+64633,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ROSUTEX],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+64634,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ROSUTIN],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+64635,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ROSUVIC-IH],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+64636,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ROSUXON],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+64637,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ROUSANA],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+64638,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ROVOSTAT],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+68569,06788,ROSUVASTATIN (AS CALCIUM) 20 mg TABLET ORAL [ROSUXIR],,خالی (تأمین اعلام نکرده),24,24,highest_fanout_20_plus
+60591,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL [EMABET],,خالی (تأمین اعلام نکرده),24,23,highest_fanout_20_plus
+60592,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL [EMPADIANCE],,خالی (تأمین اعلام نکرده),24,23,highest_fanout_20_plus
+60593,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL [EMPATUS],,خالی (تأمین اعلام نکرده),24,23,highest_fanout_20_plus
+60594,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL [GLORIPA],,خالی (تأمین اعلام نکرده),24,23,highest_fanout_20_plus
+60595,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL [JARDIANCE],,خالی (تأمین اعلام نکرده),24,23,highest_fanout_20_plus
+60596,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL [JARDIPA],,خالی (تأمین اعلام نکرده),24,23,highest_fanout_20_plus
+60597,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL [PAGLINO],,خالی (تأمین اعلام نکرده),24,23,highest_fanout_20_plus
+67336,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),24,23,highest_fanout_20_plus
+69510,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL [EMIFLOZ],,خالی (تأمین اعلام نکرده),24,23,highest_fanout_20_plus
+69757,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL [EMPAGLUCO],,خالی (تأمین اعلام نکرده),24,23,highest_fanout_20_plus
+69784,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL [JAGLUZIN],,خالی (تأمین اعلام نکرده),24,23,highest_fanout_20_plus
+70378,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL [EMPAGLOSE],,خالی (تأمین اعلام نکرده),24,23,highest_fanout_20_plus
+70379,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL [EMPAVER],,خالی (تأمین اعلام نکرده),24,23,highest_fanout_20_plus
+70380,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL [GLIDIANCE],,خالی (تأمین اعلام نکرده),24,23,highest_fanout_20_plus
+72003,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL [GLYSANO],,خالی (تأمین اعلام نکرده),24,23,highest_fanout_20_plus
+72006,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL [GLIJARD],,خالی (تأمین اعلام نکرده),24,23,highest_fanout_20_plus
+72281,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL [JARIBET],,خالی (تأمین اعلام نکرده),24,23,highest_fanout_20_plus
+72632,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL [MELIBYE],,خالی (تأمین اعلام نکرده),24,23,highest_fanout_20_plus
+72851,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL [PAGLIANCE],1,تحت پوشش,24,23,highest_fanout_20_plus
+72867,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL [GLUCOLIMPA],1,تحت پوشش,24,23,highest_fanout_20_plus
+73382,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL [EMPAFO],1,تحت پوشش,24,23,highest_fanout_20_plus
+73414,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL [EMPAGLIBET],1,تحت پوشش,24,23,highest_fanout_20_plus
+73540,52137,EMPAGLIFLOZIN 25 mg/1 TABLET ORAL [JARDIPA],1,تحت پوشش,24,23,highest_fanout_20_plus
+74606,52137,EMPAGLIFLOZIN 25 mg TABLET ORAL [PD EMPA],1,تحت پوشش,24,23,highest_fanout_20_plus
+60934,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [MAHBAMET],1,تحت پوشش,23,23,highest_fanout_20_plus
+61975,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+61976,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [CHEMFORMIN],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+61977,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [GLOBETGUT],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+61978,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [GLUCANO],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+61979,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [GLUCODOR],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+61980,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [GLUCOFF],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+61981,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [GLUCOPHAGE],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+61982,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [METELIN],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+61983,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [METFORBET],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+61984,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [METFORSAM],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+61985,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [METFORTEX],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+61986,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [METGLINDINE],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+61987,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [METOVER],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+61988,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [NODIAX],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+61989,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [RAHAMET],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+61990,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [VARIO-MET],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+69599,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [NILFORMIN],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+71607,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [METFORMIN HEXAL],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+71616,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [APO-METFORMIN],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+71749,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [RIOPHAGE],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+72065,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [RONOPHAGE],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+72404,00817,METFORMIN HYDROCHLORIDE 500 mg TABLET ORAL [ROUMETZA],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+64205,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS,,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+64206,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [FLEBOGAMMA DIF],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+64207,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [FLEBOGOMMA],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+64208,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [IG VENA],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+64209,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [INTRATECT],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+64210,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [IV-GLOBULIN SN],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+64211,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [OCTAGAM],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+64212,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [TEGELINE],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+69318,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [NANOGAM],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+70046,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [FLEGAMMOPLEX],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+70448,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [IMMUNOREL],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+72042,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [IMMUNOGEN],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+72043,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [LAZERGLOB],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+72359,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [EMGLOBULIN],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+72564,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [GLOBUCEL VF],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+72565,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [V-IMMUNE],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+72566,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [IVTAX],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+72567,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [PROGLOB],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+72568,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [IMMUGLO],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+73770,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [GLOBUCEL],1,تحت پوشش,23,23,highest_fanout_20_plus
+74267,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [LIV-GAMMA SN],1,تحت پوشش,23,23,highest_fanout_20_plus
+74999,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [REPLINEX],2,بدون پوشش,23,23,highest_fanout_20_plus
+75000,05842,IMMUNE GLOBULIN 50 mg/1mL 100 mL INJECTION INTRAVENOUS [IMMUNOJINE],2,بدون پوشش,23,23,highest_fanout_20_plus
+61362,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL [PROFUM],1,تحت پوشش,23,23,highest_fanout_20_plus
+64714,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+64715,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL [BETALCO],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+64716,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL [BISOFAR],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+64717,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL [BISOTA],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+64718,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL [BIZOPEX],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+64719,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL [CONCOR],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+64720,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL [XIBETAL],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+64721,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL [ZEBACOR],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+64722,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL [ZEPROL],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+68743,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL [DELCOR],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+69656,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL [ARTIBET],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+69657,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL [PROLIZEX],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+70468,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL [BIBETA],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+70469,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL [CONQUEROLOL],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+70470,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL [ZEBERAL],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+71107,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL [BIXOPROL],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+71247,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL [ROBETA],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+72354,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL [ZEBTADOR],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+72570,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL [FANBISOL],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+72839,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL [BISOFUMARAY],1,تحت پوشش,23,23,highest_fanout_20_plus
+72906,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL [BISCORDINE],1,تحت پوشش,23,23,highest_fanout_20_plus
+74442,07125,BISOPROLOL FUMARATE 5 mg TABLET ORAL [BISOPRIN],1,تحت پوشش,23,23,highest_fanout_20_plus
+65071,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL,,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+65072,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL [BETALCO],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+65073,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL [BISOFAR],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+65074,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL [BISOTA],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+65075,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL [BIZOPEX],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+65076,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL [CONCOR],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+65077,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL [PROFUM],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+65078,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL [XIBETAL],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+65079,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL [ZEPROL],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+68744,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL [DELCOR],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+69667,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL [ARTIBET],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+69668,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL [PROLIZEX],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+70576,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL [BIBETA],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+70577,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL [BISOBLOC],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+70578,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL [CONQUEROLOL],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+70579,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL [ZEBERAL],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+71105,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL [BIXOPROL],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+71248,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL [ROBETA],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+72349,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL [ZEBTADOR],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+72575,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL [FANBISOL],,خالی (تأمین اعلام نکرده),23,23,highest_fanout_20_plus
+72840,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL [BISOFUMARAY],2,بدون پوشش,23,23,highest_fanout_20_plus
+72907,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL [BISCORDINE],2,بدون پوشش,23,23,highest_fanout_20_plus
+74498,08904,BISOPROLOL FUMARATE 10 mg TABLET ORAL [BISOPRIN],1,تحت پوشش,23,23,highest_fanout_20_plus

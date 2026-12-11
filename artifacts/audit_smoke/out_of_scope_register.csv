@@ -1,0 +1,3 @@
+﻿row_id,wsSrvCode,gSrvCode,name,scope_reason,matched_rule_name,scope_confidence,example_evidence
+2,1003,1003,2004 VISIT CEDAR EXTRACT SHAMPOO SOLUTION TOPICAL 400 mL,cosmetic,R5_cosmetic,0.9,EXTRACT
+3,1004,1004,ZIXAR SHAMPOO 400 mL,cosmetic,R5_cosmetic,0.9,SHAMPOO

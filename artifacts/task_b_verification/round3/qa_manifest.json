@@ -1,0 +1,454 @@
+{
+  "generated_at": "2026-12-03T21:46:32.636694+00:00",
+  "scope": {
+    "dataset": "Tamin-drugs.xlsx",
+    "sheet": "داروهای تأمین",
+    "source_rows": 59368,
+    "sakhad_untouched": true
+  },
+  "artifacts": {
+    "rows_audited": "out_v2_full/rows_audited.csv",
+    "groups_audit": "out_v2_full/groups_audit.csv",
+    "doctor_l2_catalog": "out_v2_full/deliverable/doctor_l2_catalog.csv",
+    "doctor_code_variants": "out_v2_full/deliverable/doctor_code_variants.csv",
+    "quarantine_and_review_queue": "out_v2_full/deliverable/quarantine_and_review_queue.csv",
+    "out_of_scope_register": "out_v2_full/out_of_scope_register.csv",
+    "scope_summary": "out_v2_full/scope_summary.json",
+    "qa_spotcheck_sheet": "out_v2_full/deliverable/qa_spotcheck_sheet.csv"
+  },
+  "overall_status": "PASS",
+  "self_referential_inheritance": {
+    "inherited": 2965,
+    "ambiguous": 0,
+    "untouched": 210,
+    "total_empty_before": 3175,
+    "precision_target": 0.99,
+    "coverage_columns_unchanged": true
+  },
+  "out_of_scope": {
+    "total": 15977,
+    "by_reason": {
+      "cleaning_product": 518,
+      "cosmetic": 13111,
+      "device": 45,
+      "food": 3,
+      "radiopharmaceutical": 0,
+      "supplement": 2300,
+      "unknown_non_drug": 0,
+      "vaccine_biologic": 0,
+      "veterinary": 0
+    },
+    "by_confidence_bucket": {
+      "0.9-1.0": 15977,
+      "0.5-0.9": 0,
+      "<0.5": 0,
+      "unknown": 0
+    },
+    "unknown_non_drug_ratio": 0.0
+  },
+  "hard_checks": [
+    {
+      "id": "row_count",
+      "description": "Doctor variants conserve every source row",
+      "status": "PASS",
+      "observed": {
+        "variants": 59368,
+        "source": 59368
+      },
+      "expected": {
+        "expected": 59368
+      }
+    },
+    {
+      "id": "row_ids_unique",
+      "description": "Doctor variant row_id values are unique",
+      "status": "PASS",
+      "observed": 0,
+      "expected": 0
+    },
+    {
+      "id": "row_ids_complete",
+      "description": "No source row_id is silently dropped or invented",
+      "status": "PASS",
+      "observed": {
+        "missing": 0,
+        "extra": 0
+      },
+      "expected": {
+        "missing": 0,
+        "extra": 0
+      }
+    },
+    {
+      "id": "delivery_partition",
+      "description": "delivery_status is a complete non-overlapping partition of all source rows",
+      "status": "PASS",
+      "observed": {
+        "sum": 59368,
+        "blank": 0,
+        "unknown": []
+      },
+      "expected": {
+        "sum": 59368,
+        "blank": 0,
+        "unknown": []
+      }
+    },
+    {
+      "id": "l2_refs_exist",
+      "description": "Every non-empty doctor variant l2_concept_id exists in the L2 catalog",
+      "status": "PASS",
+      "observed": 0,
+      "expected": 0
+    },
+    {
+      "id": "ready_l2_has_concept",
+      "description": "Every ready_l2_variant row has an L2 concept id",
+      "status": "PASS",
+      "observed": 0,
+      "expected": 0
+    },
+    {
+      "id": "l2_catalog_dedup",
+      "description": "L2 catalog has unique concept ids and one row per clinical L2 key",
+      "status": "PASS",
+      "observed": {
+        "duplicate_l2_ids": 0,
+        "duplicate_l2_keys": 0
+      },
+      "expected": {
+        "duplicate_l2_ids": 0,
+        "duplicate_l2_keys": 0
+      }
+    },
+    {
+      "id": "c_scores_valid",
+      "description": "Bucket C proposals contain no 0.0, -1, blank, or unparseable placeholder scores",
+      "status": "PASS",
+      "observed": 0,
+      "expected": 0
+    },
+    {
+      "id": "tfidf_not_auto",
+      "description": "No constrained TF-IDF proposal is auto-accepted",
+      "status": "PASS",
+      "observed": {
+        "variant_auto": 0,
+        "proposal_auto": 0
+      },
+      "expected": {
+        "variant_auto": 0,
+        "proposal_auto": 0
+      }
+    },
+    {
+      "id": "raw_coverage_preserved",
+      "description": "Raw srvBimSw and covStatus are copied byte-for-byte per row_id",
+      "status": "PASS",
+      "observed": {
+        "srvBimSw": 0,
+        "covStatus": 0
+      },
+      "expected": {
+        "srvBimSw": 0,
+        "covStatus": 0
+      }
+    },
+    {
+      "id": "code_strings_preserved",
+      "description": "Zero-padded source codes are preserved with no .0 suffixes",
+      "status": "PASS",
+      "observed": {
+        "wsSrvCode": 0,
+        "gSrvCode": 0,
+        "srvBimSw": 0,
+        "dot_zero": 0
+      },
+      "expected": {
+        "wsSrvCode": 0,
+        "gSrvCode": 0,
+        "srvBimSw": 0,
+        "dot_zero": 0
+      }
+    },
+    {
+      "id": "inheritance_columns_present",
+      "description": "The self-referential inheritance pass wrote its resolution columns",
+      "status": "PASS",
+      "observed": {
+        "resolution_method": true,
+        "resolution_confidence": true,
+        "resolution_source_wsSrvCode": true
+      },
+      "expected": {
+        "resolution_method": true,
+        "resolution_confidence": true,
+        "resolution_source_wsSrvCode": true
+      }
+    },
+    {
+      "id": "inheritance_counts",
+      "description": "Inherited + ambiguous + untouched equals the pre-pass empty gSrvCode population",
+      "status": "PASS",
+      "observed": {
+        "inherited": 2965,
+        "ambiguous": 0,
+        "untouched": 210,
+        "total_empty_before": 3175
+      },
+      "expected": {
+        "inherited": ">0",
+        "sum_equals_total": true
+      }
+    },
+    {
+      "id": "inheritance_summary",
+      "description": "Inheritance summary matches recomputed counts and reports unchanged coverage columns",
+      "status": "PASS",
+      "observed": {
+        "summary_present": true,
+        "counts_match": true,
+        "coverage_columns_unchanged": true
+      },
+      "expected": {
+        "summary_present": true,
+        "counts_match": true,
+        "coverage_columns_unchanged": true
+      }
+    },
+    {
+      "id": "inheritance_codes",
+      "description": "Inherited rows have a code and ambiguous rows remain empty",
+      "status": "PASS",
+      "observed": {
+        "inherited_without_code": 0,
+        "ambiguous_with_code": 0
+      },
+      "expected": {
+        "inherited_without_code": 0,
+        "ambiguous_with_code": 0
+      }
+    },
+    {
+      "id": "inheritance_confidence",
+      "description": "Inherited rows use 0.99 confidence and ambiguous rows use 0.0",
+      "status": "PASS",
+      "observed": {
+        "bad_confidence_rows": 0,
+        "precision_target": 0.99
+      },
+      "expected": {
+        "bad_confidence_rows": 0
+      }
+    },
+    {
+      "id": "inheritance_methods",
+      "description": "Resolution methods are restricted to the documented inheritance values",
+      "status": "PASS",
+      "observed": {
+        "invalid": []
+      },
+      "expected": {
+        "invalid": []
+      }
+    },
+    {
+      "id": "inheritance_code_strings",
+      "description": "Inherited codes remain strings with no .0 suffix and carry a source wsSrvCode",
+      "status": "PASS",
+      "observed": {
+        "dot_zero": 0,
+        "blank_source": 0
+      },
+      "expected": {
+        "dot_zero": 0,
+        "blank_source": 0
+      }
+    },
+    {
+      "id": "scope_disposition_closed",
+      "description": "Every doctor row has a scope_disposition in the closed set",
+      "status": "PASS",
+      "observed": {
+        "invalid": [],
+        "blank": 0
+      },
+      "expected": {
+        "invalid": [],
+        "blank": 0
+      }
+    },
+    {
+      "id": "scope_disposition_partition",
+      "description": "in_scope_drug_with_L2_concept + in_scope_drug_without_L2_concept + out_of_scope + needs_review conserves every source row",
+      "status": "PASS",
+      "observed": {
+        "sum": 59368,
+        "counts": {
+          "in_scope_drug_with_L2_concept": 17270,
+          "in_scope_drug_without_L2_concept": 15020,
+          "out_of_scope": 15977,
+          "needs_review": 11101
+        }
+      },
+      "expected": {
+        "sum": 59368,
+        "keys": [
+          "in_scope_drug_with_L2_concept",
+          "in_scope_drug_without_L2_concept",
+          "out_of_scope",
+          "needs_review"
+        ]
+      }
+    },
+    {
+      "id": "scope_reason_closed",
+      "description": "Every out_of_scope row has a reason in the closed taxonomy",
+      "status": "PASS",
+      "observed": {
+        "invalid": [],
+        "blank": 0
+      },
+      "expected": {
+        "invalid": [],
+        "blank": 0
+      }
+    },
+    {
+      "id": "scope_unknown_ratio",
+      "description": "unknown_non_drug is under 2% of the out-of-scope total",
+      "status": "PASS",
+      "observed": {
+        "total_out_of_scope": 15977,
+        "unknown_non_drug": 0,
+        "ratio": 0.0
+      },
+      "expected": {
+        "ratio": "<0.02"
+      }
+    },
+    {
+      "id": "scope_rule_sanity",
+      "description": "Cleaning, cosmetic, and supplement rules each fire on more than 500 real rows",
+      "status": "PASS",
+      "observed": {
+        "cleaning_product": 518,
+        "cosmetic": 13111,
+        "supplement": 2300
+      },
+      "expected": {
+        "cleaning_product": ">500",
+        "cosmetic": ">500",
+        "supplement": ">500"
+      }
+    },
+    {
+      "id": "out_of_scope_register",
+      "description": "Out-of-scope register matches dispositions and every row has evidence",
+      "status": "PASS",
+      "observed": {
+        "register_rows": 15977,
+        "out_rows": 15977,
+        "missing": 0,
+        "extra": 0,
+        "blank_evidence": 0
+      },
+      "expected": {
+        "missing": 0,
+        "extra": 0,
+        "blank_evidence": 0
+      }
+    },
+    {
+      "id": "quarantine_coverage",
+      "description": "Quarantine/review queue contains every non-ready, non-out-of-scope row and no out-of-scope row",
+      "status": "PASS",
+      "observed": {
+        "queue_rows": 26307,
+        "expected_review_rows": 26307,
+        "missing": 0,
+        "extra": 0,
+        "out_of_scope_in_queue": 0
+      },
+      "expected": {
+        "missing": 0,
+        "extra": 0,
+        "out_of_scope_in_queue": 0
+      }
+    },
+    {
+      "id": "selftest",
+      "description": "drug_audit_v2.py selftest passes",
+      "status": "PASS",
+      "observed": {
+        "passed": 67,
+        "failed": 0,
+        "total": 67,
+        "returncode": 0
+      },
+      "expected": {
+        "failed": 0,
+        "returncode": 0
+      }
+    }
+  ],
+  "selftest": {
+    "status": "PASS",
+    "returncode": 0,
+    "passed": 67,
+    "failed": 0,
+    "total": 67,
+    "output": "selftest: all 67 checks passed"
+  },
+  "deliverable_counts": {
+    "catalog_total": 3609,
+    "catalog_ready_for_search": 3236,
+    "catalog_needs_clinical_review": 373,
+    "variant_rows": 59368,
+    "delivery_status": {
+      "unverified_bucket_U": 25607,
+      "ready_l2_variant": 17084,
+      "out_of_scope": 15977,
+      "quarantined_bucket_B": 319,
+      "held_bucket_D": 186,
+      "needs_review_c_unresolved": 148,
+      "needs_review_c_medium": 29,
+      "ready_c_high_proposal": 15,
+      "needs_review_c_tfidf": 3
+    },
+    "scope_disposition": {
+      "in_scope_drug_with_L2_concept": 17270,
+      "in_scope_drug_without_L2_concept": 15020,
+      "out_of_scope": 15977,
+      "needs_review": 11101
+    },
+    "quarantine_review_records": 26397,
+    "delivery_status_notes": {
+      "unverified_bucket_U_source_bucket_U": 10587,
+      "unverified_bucket_U_unanchored_bucket_A_without_l2": 15020,
+      "ready_c_high_proposal_review_records": 15,
+      "bucket_B_group_summaries": 49,
+      "held_bucket_D_set_summaries": 41
+    },
+    "spotcheck_rows": 446,
+    "spotcheck_strata": {
+      "series7_merge": 170,
+      "ready_l2_variant": 100,
+      "bucket_B_group": 49,
+      "bucket_D_true": 40,
+      "bucket_D_held": 40,
+      "bucket_C_medium": 29,
+      "bucket_C_high": 15,
+      "bucket_C_review": 3
+    },
+    "in_scope_drug_with_L2_concept": 17270,
+    "in_scope_drug_without_L2_concept": 15020
+  },
+  "limitations": [
+    "Structural, conservation, provenance, and regression invariants are enforced automatically.",
+    "Clinical and semantic accuracy of raw insurer strings is not automatable end-to-end.",
+    "Targeted human sign-off on qa_spotcheck_sheet.csv is required before final doctor-facing release."
+  ],
+  "in_scope_drug_with_L2_concept": 17270,
+  "in_scope_drug_without_L2_concept": 15020
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ABHAYRAB VACCINE INJECTION, POWDER, FOR SUSPENSION PARENTERAL 2.5 [iU] 0.5 mL",
+  "row_id": "174",
+  "wsSrvCode": "65743",
+  "gSrvCode": "14051",
+  "scope": "vaccine_biologic",
+  "bucket": "A",
+  "scope_disposition": "in_scope_drug",
+  "scope_reason": null,
+  "matched_rule_name": null,
+  "source_file": "out_v2_full/rows_audited.csv"
+}
